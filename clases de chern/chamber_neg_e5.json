@@ -1,0 +1,4608 @@
+{
+  "n": 75,
+  "rays": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      0
+    ],
+    [
+      -1,
+      -1
+    ]
+  ],
+  "c1": [
+    -1,
+    0,
+    1
+  ],
+  "c2": 1,
+  "rows": [
+    {
+      "H": [
+        1,
+        2,
+        4
+      ],
+      "hw": [
+        4,
+        1,
+        1,
+        1,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 11,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        2,
+        5
+      ],
+      "hw": [
+        5,
+        1,
+        1,
+        2,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 15,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        2,
+        6
+      ],
+      "hw": [
+        6,
+        1,
+        1,
+        3,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 19,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        3,
+        6
+      ],
+      "hw": [
+        6,
+        1,
+        2,
+        1,
+        3
+      ],
+      "c1H": 1,
+      "Hsq": 23,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        3,
+        4,
+        6
+      ],
+      "hw": [
+        6,
+        3,
+        1,
+        1,
+        4
+      ],
+      "c1H": 3,
+      "Hsq": 31,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        2,
+        7
+      ],
+      "hw": [
+        7,
+        1,
+        1,
+        4,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 23,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        3,
+        7
+      ],
+      "hw": [
+        7,
+        1,
+        2,
+        2,
+        3
+      ],
+      "c1H": 1,
+      "Hsq": 29,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        3,
+        4,
+        7
+      ],
+      "hw": [
+        7,
+        3,
+        1,
+        2,
+        4
+      ],
+      "c1H": 3,
+      "Hsq": 39,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        2,
+        8
+      ],
+      "hw": [
+        8,
+        1,
+        1,
+        5,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 27,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        3,
+        8
+      ],
+      "hw": [
+        8,
+        1,
+        2,
+        3,
+        3
+      ],
+      "c1H": 1,
+      "Hsq": 35,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        4,
+        8
+      ],
+      "hw": [
+        8,
+        1,
+        3,
+        1,
+        4
+      ],
+      "c1H": 1,
+      "Hsq": 39,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        3,
+        4,
+        8
+      ],
+      "hw": [
+        8,
+        3,
+        1,
+        3,
+        4
+      ],
+      "c1H": 3,
+      "Hsq": 47,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        3,
+        5,
+        8
+      ],
+      "hw": [
+        8,
+        3,
+        2,
+        1,
+        5
+      ],
+      "c1H": 3,
+      "Hsq": 51,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        5,
+        6,
+        8
+      ],
+      "hw": [
+        8,
+        5,
+        1,
+        1,
+        6
+      ],
+      "c1H": 5,
+      "Hsq": 59,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "chico"
+    },
+    {
+      "H": [
+        1,
+        2,
+        50
+      ],
+      "hw": [
+        50,
+        1,
+        1,
+        47,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 195,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "c0,1 chicas"
+    },
+    {
+      "H": [
+        33,
+        46,
+        115
+      ],
+      "hw": [
+        115,
+        33,
+        13,
+        56,
+        46
+      ],
+      "c1H": 33,
+      "Hsq": 8295,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        19,
+        21,
+        125
+      ],
+      "hw": [
+        125,
+        19,
+        2,
+        102,
+        21
+      ],
+      "c1H": 19,
+      "Hsq": 4805,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        73,
+        104,
+        139
+      ],
+      "hw": [
+        139,
+        73,
+        31,
+        4,
+        104
+      ],
+      "c1H": 73,
+      "Hsq": 17135,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        35,
+        73,
+        147
+      ],
+      "hw": [
+        147,
+        35,
+        38,
+        36,
+        73
+      ],
+      "c1H": 35,
+      "Hsq": 14689,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        99,
+        122,
+        148
+      ],
+      "hw": [
+        148,
+        99,
+        23,
+        3,
+        122
+      ],
+      "c1H": 99,
+      "Hsq": 20699,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        27,
+        43,
+        149
+      ],
+      "hw": [
+        149,
+        27,
+        16,
+        90,
+        43
+      ],
+      "c1H": 27,
+      "Hsq": 10709,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        51,
+        106,
+        162
+      ],
+      "hw": [
+        162,
+        51,
+        55,
+        1,
+        106
+      ],
+      "c1H": 51,
+      "Hsq": 20083,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        23,
+        30,
+        181
+      ],
+      "hw": [
+        181,
+        23,
+        7,
+        144,
+        30
+      ],
+      "c1H": 23,
+      "Hsq": 9911,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        3,
+        75,
+        284
+      ],
+      "hw": [
+        284,
+        3,
+        72,
+        137,
+        75
+      ],
+      "c1H": 3,
+      "Hsq": 31791,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        1,
+        2,
+        300
+      ],
+      "hw": [
+        300,
+        1,
+        1,
+        297,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 1195,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "c0,1 chicas"
+    },
+    {
+      "H": [
+        89,
+        147,
+        318
+      ],
+      "hw": [
+        318,
+        89,
+        58,
+        113,
+        147
+      ],
+      "c1H": 89,
+      "Hsq": 68519,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        137,
+        167,
+        318
+      ],
+      "hw": [
+        318,
+        137,
+        30,
+        121,
+        167
+      ],
+      "c1H": 137,
+      "Hsq": 77423,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        21,
+        90,
+        322
+      ],
+      "hw": [
+        322,
+        21,
+        69,
+        163,
+        90
+      ],
+      "c1H": 21,
+      "Hsq": 45099,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        143,
+        192,
+        326
+      ],
+      "hw": [
+        326,
+        143,
+        49,
+        85,
+        192
+      ],
+      "c1H": 143,
+      "Hsq": 85919,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        109,
+        124,
+        332
+      ],
+      "hw": [
+        332,
+        109,
+        15,
+        193,
+        124
+      ],
+      "c1H": 109,
+      "Hsq": 66735,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        217,
+        228,
+        352
+      ],
+      "hw": [
+        352,
+        217,
+        11,
+        113,
+        228
+      ],
+      "c1H": 217,
+      "Hsq": 108407,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        147,
+        204,
+        397
+      ],
+      "hw": [
+        397,
+        147,
+        57,
+        136,
+        204
+      ],
+      "c1H": 147,
+      "Hsq": 117111,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        11,
+        54,
+        413
+      ],
+      "hw": [
+        413,
+        11,
+        43,
+        316,
+        54
+      ],
+      "c1H": 11,
+      "Hsq": 39839,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        13,
+        155,
+        423
+      ],
+      "hw": [
+        423,
+        13,
+        142,
+        126,
+        155
+      ],
+      "c1H": 13,
+      "Hsq": 86941,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        43,
+        185,
+        424
+      ],
+      "hw": [
+        424,
+        43,
+        142,
+        97,
+        185
+      ],
+      "c1H": 43,
+      "Hsq": 102491,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        7,
+        54,
+        436
+      ],
+      "hw": [
+        436,
+        7,
+        47,
+        335,
+        54
+      ],
+      "c1H": 7,
+      "Hsq": 41963,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        255,
+        260,
+        442
+      ],
+      "hw": [
+        442,
+        255,
+        5,
+        177,
+        260
+      ],
+      "c1H": 255,
+      "Hsq": 162215,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        217,
+        286,
+        449
+      ],
+      "hw": [
+        449,
+        217,
+        69,
+        94,
+        286
+      ],
+      "c1H": 217,
+      "Hsq": 170271,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        237,
+        266,
+        461
+      ],
+      "hw": [
+        461,
+        237,
+        29,
+        166,
+        266
+      ],
+      "c1H": 237,
+      "Hsq": 173655,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        99,
+        269,
+        462
+      ],
+      "hw": [
+        462,
+        99,
+        170,
+        23,
+        269
+      ],
+      "c1H": 99,
+      "Hsq": 147295,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        79,
+        158,
+        530
+      ],
+      "hw": [
+        530,
+        79,
+        79,
+        293,
+        158
+      ],
+      "c1H": 79,
+      "Hsq": 136275,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        19,
+        164,
+        542
+      ],
+      "hw": [
+        542,
+        19,
+        145,
+        233,
+        164
+      ],
+      "c1H": 19,
+      "Hsq": 129855,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        187,
+        230,
+        554
+      ],
+      "hw": [
+        554,
+        187,
+        43,
+        281,
+        230
+      ],
+      "c1H": 187,
+      "Hsq": 200091,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        427,
+        450,
+        560
+      ],
+      "hw": [
+        560,
+        427,
+        23,
+        87,
+        450
+      ],
+      "c1H": 427,
+      "Hsq": 300971,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        427,
+        480,
+        574
+      ],
+      "hw": [
+        574,
+        427,
+        53,
+        41,
+        480
+      ],
+      "c1H": 427,
+      "Hsq": 317831,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        21,
+        49,
+        577
+      ],
+      "hw": [
+        577,
+        21,
+        28,
+        500,
+        49
+      ],
+      "c1H": 21,
+      "Hsq": 53361,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        1,
+        69,
+        594
+      ],
+      "hw": [
+        594,
+        1,
+        68,
+        457,
+        69
+      ],
+      "c1H": 1,
+      "Hsq": 72587,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        329,
+        462,
+        625
+      ],
+      "hw": [
+        625,
+        329,
+        133,
+        30,
+        462
+      ],
+      "c1H": 329,
+      "Hsq": 346367,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        97,
+        344,
+        632
+      ],
+      "hw": [
+        632,
+        97,
+        247,
+        41,
+        344
+      ],
+      "c1H": 97,
+      "Hsq": 255471,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        537,
+        588,
+        644
+      ],
+      "hw": [
+        644,
+        537,
+        51,
+        5,
+        588
+      ],
+      "c1H": 537,
+      "Hsq": 408999,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        65,
+        269,
+        698
+      ],
+      "hw": [
+        698,
+        65,
+        204,
+        225,
+        269
+      ],
+      "c1H": 65,
+      "Hsq": 261547,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        393,
+        544,
+        701
+      ],
+      "hw": [
+        701,
+        393,
+        151,
+        6,
+        544
+      ],
+      "c1H": 393,
+      "Hsq": 443951,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        531,
+        586,
+        704
+      ],
+      "hw": [
+        704,
+        531,
+        55,
+        63,
+        586
+      ],
+      "c1H": 531,
+      "Hsq": 478667,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        205,
+        432,
+        740
+      ],
+      "hw": [
+        740,
+        205,
+        227,
+        81,
+        432
+      ],
+      "c1H": 205,
+      "Hsq": 401207,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        89,
+        258,
+        747
+      ],
+      "hw": [
+        747,
+        89,
+        169,
+        320,
+        258
+      ],
+      "c1H": 89,
+      "Hsq": 290327,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        143,
+        399,
+        780
+      ],
+      "hw": [
+        780,
+        143,
+        256,
+        125,
+        399
+      ],
+      "c1H": 143,
+      "Hsq": 397703,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        607,
+        657,
+        853
+      ],
+      "hw": [
+        853,
+        607,
+        50,
+        146,
+        657
+      ],
+      "c1H": 607,
+      "Hsq": 686693,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        475,
+        587,
+        865
+      ],
+      "hw": [
+        865,
+        475,
+        112,
+        166,
+        587
+      ],
+      "c1H": 475,
+      "Hsq": 658397,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        85,
+        471,
+        869
+      ],
+      "hw": [
+        869,
+        85,
+        386,
+        12,
+        471
+      ],
+      "c1H": 85,
+      "Hsq": 447761,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        353,
+        399,
+        883
+      ],
+      "hw": [
+        883,
+        353,
+        46,
+        438,
+        399
+      ],
+      "c1H": 353,
+      "Hsq": 543317,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        761,
+        771,
+        888
+      ],
+      "hw": [
+        888,
+        761,
+        10,
+        107,
+        771
+      ],
+      "c1H": 761,
+      "Hsq": 774755,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        5,
+        200,
+        891
+      ],
+      "hw": [
+        891,
+        5,
+        195,
+        496,
+        200
+      ],
+      "c1H": 5,
+      "Hsq": 278375,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        439,
+        611,
+        894
+      ],
+      "hw": [
+        894,
+        439,
+        172,
+        111,
+        611
+      ],
+      "c1H": 439,
+      "Hsq": 689563,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        105,
+        278,
+        898
+      ],
+      "hw": [
+        898,
+        105,
+        173,
+        447,
+        278
+      ],
+      "c1H": 105,
+      "Hsq": 392075,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        95,
+        186,
+        901
+      ],
+      "hw": [
+        901,
+        95,
+        91,
+        624,
+        186
+      ],
+      "c1H": 95,
+      "Hsq": 292295,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        261,
+        376,
+        912
+      ],
+      "hw": [
+        912,
+        261,
+        115,
+        421,
+        376
+      ],
+      "c1H": 261,
+      "Hsq": 531223,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        9,
+        325,
+        930
+      ],
+      "hw": [
+        930,
+        9,
+        316,
+        289,
+        325
+      ],
+      "c1H": 9,
+      "Hsq": 399019,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        301,
+        416,
+        935
+      ],
+      "hw": [
+        935,
+        301,
+        115,
+        404,
+        416
+      ],
+      "c1H": 301,
+      "Hsq": 591639,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        519,
+        678,
+        943
+      ],
+      "hw": [
+        943,
+        519,
+        159,
+        106,
+        678
+      ],
+      "c1H": 519,
+      "Hsq": 793743,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        241,
+        575,
+        956
+      ],
+      "hw": [
+        956,
+        241,
+        334,
+        47,
+        575
+      ],
+      "c1H": 241,
+      "Hsq": 657219,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        175,
+        552,
+        965
+      ],
+      "hw": [
+        965,
+        175,
+        377,
+        36,
+        552
+      ],
+      "c1H": 175,
+      "Hsq": 618527,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        421,
+        615,
+        985
+      ],
+      "hw": [
+        985,
+        421,
+        194,
+        176,
+        615
+      ],
+      "c1H": 421,
+      "Hsq": 795689,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        623,
+        779,
+        992
+      ],
+      "hw": [
+        992,
+        623,
+        156,
+        57,
+        779
+      ],
+      "c1H": 623,
+      "Hsq": 914359,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        825,
+        849,
+        992
+      ],
+      "hw": [
+        992,
+        825,
+        24,
+        119,
+        849
+      ],
+      "c1H": 825,
+      "Hsq": 963039,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "aleatorio"
+    },
+    {
+      "H": [
+        1,
+        2,
+        999
+      ],
+      "hw": [
+        999,
+        1,
+        1,
+        996,
+        2
+      ],
+      "c1H": 1,
+      "Hsq": 3991,
+      "n_loci": 4,
+      "betti": {
+        "0": 1,
+        "2": 2,
+        "4": 1
+      },
+      "P_t": "1 + 2t^2 + t^4",
+      "b2": 2,
+      "pal": true,
+      "maxd": 3,
+      "converged": true,
+      "moduli": "F_2",
+      "reason": "",
+      "a": 2,
+      "fan": {
+        "ok": true,
+        "rays": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "self_intersections": [
+          0,
+          2,
+          0,
+          -2
+        ],
+        "identification": "F_2",
+        "a": 2,
+        "n_rays": 4
+      },
+      "tag": "c0,1 chicas"
+    }
+  ]
+}

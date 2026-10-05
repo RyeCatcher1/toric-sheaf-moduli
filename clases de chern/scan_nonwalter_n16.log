@@ -1,0 +1,76 @@
+73 non-Walter surfaces with n <= 16
+[1/73] n=13 s*=+0.100 samples=10 b0={1: 30937} hits=0 anomalies=0 full=12/bad=0 119s
+[2/73] n=14 s*=+0.189 samples=10 b0={1: 58868} hits=0 anomalies=0 full=12/bad=0 264s
+[3/73] n=14 s*=+0.310 samples=10 b0={1: 58941} hits=0 anomalies=0 full=12/bad=0 265s
+[4/73] n=15 s*=+0.333 samples=10 b0={1: 110413} hits=0 anomalies=0 full=12/bad=0 613s
+[5/73] n=15 s*=+0.400 samples=10 b0={0: 4, 1: 110842} hits=0 anomalies=0 full=12/bad=0 616s
+[6/73] n=15 s*=+0.389 samples=10 b0={0: 2, 1: 110585} hits=0 anomalies=0 full=12/bad=0 617s
+[7/73] n=15 s*=+0.250 samples=10 b0={0: 7, 1: 110488} hits=0 anomalies=0 full=12/bad=0 620s
+[8/73] n=15 s*=+0.239 samples=10 b0={0: 9, 1: 110657} hits=0 anomalies=0 full=12/bad=0 620s
+[9/73] n=15 s*=+0.200 samples=10 b0={0: 19, 1: 110570} hits=0 anomalies=0 full=12/bad=0 625s
+[10/73] n=15 s*=+0.125 samples=10 b0={1: 109946} hits=0 anomalies=0 full=12/bad=0 636s
+[11/73] n=15 s*=+0.167 samples=10 b0={0: 6, 1: 110241} hits=0 anomalies=0 full=12/bad=0 636s
+[12/73] n=15 s*=+0.353 samples=10 b0={0: 26, 1: 111730} hits=0 anomalies=0 full=12/bad=0 637s
+[13/73] n=15 s*=+0.167 samples=10 b0={0: 57, 1: 111278} hits=0 anomalies=0 full=12/bad=0 638s
+[14/73] n=15 s*=+0.327 samples=10 b0={0: 54, 1: 111224} hits=0 anomalies=0 full=12/bad=0 639s
+[15/73] n=15 s*=+0.200 samples=10 b0={0: 6, 1: 110807} hits=0 anomalies=0 full=12/bad=0 645s
+[16/73] n=15 s*=+0.333 samples=10 b0={0: 8, 1: 109592} hits=0 anomalies=0 full=12/bad=0 711s
+[17/73] n=15 s*=+0.389 samples=10 b0={0: 14, 1: 110980} hits=0 anomalies=0 full=12/bad=0 870s
+[18/73] n=15 s*=+0.250 samples=10 b0={0: 65, 1: 111297} hits=0 anomalies=0 full=12/bad=0 898s
+[19/73] n=15 s*=+0.250 samples=10 b0={0: 5, 1: 111017} hits=0 anomalies=0 full=12/bad=0 1214s
+[20/73] n=15 s*=+0.667 samples=10 b0={1: 110672} hits=0 anomalies=0 full=12/bad=0 1238s
+[21/73] n=15 s*=+0.339 samples=10 b0={0: 40, 1: 111632} hits=0 anomalies=0 full=12/bad=0 1239s
+[22/73] n=15 s*=+0.167 samples=10 b0={0: 13, 1: 109668} hits=0 anomalies=0 full=12/bad=0 1240s
+[23/73] n=15 s*=+0.143 samples=10 b0={0: 93, 1: 109996} hits=0 anomalies=0 full=12/bad=0 1244s
+[24/73] n=15 s*=+0.429 samples=10 b0={0: 50, 1: 111300} hits=0 anomalies=0 full=12/bad=0 1250s
+[25/73] n=15 s*=+0.200 samples=10 b0={0: 66, 1: 111489} hits=0 anomalies=0 full=12/bad=0 1262s
+[26/73] n=16 s*=+0.227 samples=10 b0={1: 204507} hits=0 anomalies=0 full=12/bad=0 2047s
+[27/73] n=16 s*=+0.200 samples=10 b0={0: 276, 1: 204025} hits=0 anomalies=0 full=12/bad=0 2109s
+[28/73] n=16 s*=+0.429 samples=10 b0={0: 217, 1: 206013} hits=0 anomalies=0 full=12/bad=0 2111s
+[29/73] n=16 s*=+0.125 samples=10 b0={0: 332, 1: 205382} hits=0 anomalies=0 full=12/bad=0 2143s
+[30/73] n=16 s*=+0.125 samples=10 b0={0: 351, 1: 206536} hits=0 anomalies=0 full=12/bad=0 2151s
+[31/73] n=16 s*=+0.300 samples=10 b0={0: 333, 1: 205701} hits=0 anomalies=0 full=12/bad=0 2176s
+[32/73] n=16 s*=+0.466 samples=10 b0={0: 3, 1: 205211} hits=0 anomalies=0 full=12/bad=0 2301s
+[33/73] n=16 s*=+0.250 samples=10 b0={0: 235, 1: 206488} hits=0 anomalies=0 full=12/bad=0 2332s
+[34/73] n=16 s*=+0.346 samples=10 b0={0: 16, 1: 205718} hits=0 anomalies=0 full=12/bad=0 2610s
+[35/73] n=16 s*=+0.333 samples=10 b0={0: 4, 1: 204154} hits=0 anomalies=0 full=12/bad=0 2643s
+[36/73] n=16 s*=+0.333 samples=10 b0={0: 24, 1: 205088} hits=0 anomalies=0 full=12/bad=0 2646s
+[37/73] n=16 s*=+0.500 samples=10 b0={0: 16, 1: 205254} hits=0 anomalies=0 full=12/bad=0 2680s
+[38/73] n=16 s*=+0.302 samples=10 b0={0: 49, 1: 206052} hits=0 anomalies=0 full=12/bad=0 2699s
+[39/73] n=16 s*=+0.235 samples=10 b0={0: 347, 1: 206929} hits=0 anomalies=0 full=12/bad=0 2738s
+[40/73] n=16 s*=+0.429 samples=10 b0={0: 17, 1: 204640} hits=0 anomalies=0 full=12/bad=0 3424s
+[41/73] n=16 s*=+0.214 samples=10 b0={0: 2621, 1: 219961} hits=0 anomalies=0 full=12/bad=0 3430s
+[42/73] n=16 s*=+0.217 samples=10 b0={0: 56, 1: 204278} hits=0 anomalies=0 full=12/bad=0 3515s
+[43/73] n=16 s*=+0.333 samples=10 b0={0: 29, 1: 203267} hits=0 anomalies=0 full=12/bad=0 3547s
+[44/73] n=16 s*=+0.333 samples=10 b0={0: 221, 1: 207154} hits=0 anomalies=0 full=12/bad=0 3602s
+[45/73] n=16 s*=+0.288 samples=10 b0={0: 323, 1: 208077} hits=0 anomalies=0 full=12/bad=0 3614s
+[46/73] n=16 s*=+0.429 samples=10 b0={0: 242, 1: 207792} hits=0 anomalies=0 full=12/bad=0 3755s
+[47/73] n=16 s*=+0.533 samples=10 b0={0: 94, 1: 206551} hits=0 anomalies=0 full=12/bad=0 3760s
+[48/73] n=16 s*=+0.271 samples=10 b0={0: 172, 1: 205659} hits=0 anomalies=0 full=12/bad=0 4040s
+[49/73] n=16 s*=+0.531 samples=10 b0={0: 37, 1: 205224} hits=0 anomalies=0 full=12/bad=0 4094s
+[50/73] n=16 s*=+0.333 samples=10 b0={0: 277, 1: 205833} hits=0 anomalies=0 full=12/bad=0 4097s
+[51/73] n=16 s*=+0.368 samples=10 b0={0: 322, 1: 207353} hits=0 anomalies=0 full=12/bad=0 4101s
+[52/73] n=16 s*=+0.522 samples=10 b0={0: 8, 1: 205094} hits=0 anomalies=0 full=12/bad=0 4109s
+[53/73] n=16 s*=+0.250 samples=10 b0={0: 1814, 1: 221288} hits=0 anomalies=0 full=12/bad=0 4276s
+[54/73] n=16 s*=+0.200 samples=10 b0={0: 1116, 1: 219438} hits=0 anomalies=0 full=12/bad=0 4739s
+[55/73] n=16 s*=+0.143 samples=10 b0={0: 91, 1: 204440} hits=0 anomalies=0 full=12/bad=0 4847s
+[56/73] n=16 s*=+0.250 samples=10 b0={0: 315, 1: 208001} hits=0 anomalies=0 full=12/bad=0 5007s
+[57/73] n=16 s*=+0.290 samples=10 b0={0: 285, 1: 207117} hits=0 anomalies=0 full=12/bad=0 5033s
+[58/73] n=16 s*=+0.429 samples=10 b0={0: 248, 1: 208091} hits=0 anomalies=0 full=12/bad=0 5077s
+[59/73] n=16 s*=+0.643 samples=10 b0={1: 205029} hits=0 anomalies=0 full=12/bad=0 5131s
+[60/73] n=16 s*=+0.485 samples=10 b0={0: 22, 1: 205039} hits=0 anomalies=0 full=12/bad=0 5141s
+[61/73] n=16 s*=+0.500 samples=10 b0={0: 11, 1: 205457} hits=0 anomalies=0 full=12/bad=0 5422s
+[62/73] n=16 s*=+0.517 samples=10 b0={0: 16, 1: 204073} hits=0 anomalies=0 full=12/bad=0 5436s
+[63/73] n=16 s*=+0.329 samples=10 b0={0: 10, 1: 203952} hits=0 anomalies=0 full=12/bad=0 5448s
+[64/73] n=16 s*=+0.500 samples=10 b0={0: 25, 1: 205240} hits=0 anomalies=0 full=12/bad=0 5483s
+[65/73] n=16 s*=+0.250 samples=10 b0={0: 616, 1: 220182} hits=0 anomalies=0 full=12/bad=0 5491s
+[66/73] n=16 s*=+0.500 samples=10 b0={0: 94, 1: 206491} hits=0 anomalies=0 full=12/bad=0 5513s
+[67/73] n=16 s*=+0.380 samples=10 b0={0: 2709, 1: 220847} hits=0 anomalies=0 full=12/bad=0 5592s
+[68/73] n=16 s*=+0.643 samples=10 b0={0: 161, 1: 206649} hits=0 anomalies=0 full=12/bad=0 5651s
+[69/73] n=16 s*=+0.500 samples=10 b0={0: 136, 1: 206337} hits=0 anomalies=0 full=12/bad=0 5999s
+[70/73] n=16 s*=+0.359 samples=10 b0={0: 202, 1: 208268} hits=0 anomalies=0 full=12/bad=0 6120s
+[71/73] n=16 s*=+0.597 samples=10 b0={0: 24, 1: 204489} hits=0 anomalies=0 full=12/bad=0 6189s
+[72/73] n=16 s*=+0.316 samples=10 b0={0: 266, 1: 206548} hits=0 anomalies=0 full=12/bad=0 6240s
+[73/73] n=16 s*=+0.250 samples=10 b0={0: 11639, 1: 235888} hits=0 anomalies=0 full=12/bad=0 8370s
+
+DONE surfaces=73 cases=12592941 hits=0 anomalies=0 fullchecks=876 bad=0

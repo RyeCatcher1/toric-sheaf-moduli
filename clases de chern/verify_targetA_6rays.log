@@ -1,0 +1,66 @@
+[loci_cache] MISS -> computing (c1=[0, 0, 0, 1] c2=3 md=4) ...
+Planning: stable bundles (c2 of layers d=0..3) ...
+  H.D_i = [1, 1, 1, 3, 4, 1]
+    Found 24054 total (8.8s)
+Plan ready in 9s: d=0: 64 VBs -> 64 loci, d=1: 22 VBs -> 261 loci, d=2: 5 VBs -> 416 loci, d=3: 0 VBs -> 0 loci   TOTAL 741 Ext^1 computations
+  [Ext^1] 0/741 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+Layer d=0 (c2=3): 64 VBs, 64 loci
+  [Ext^1] 58/741 (  7.8%)  elapsed 10s  ETA 1m59s  (5.73/s)  (layer d=0)
+  Layer d=0: 64 loci
+Layer d=1 (c2=2): 22 VBs, 261 loci
+  [Ext^1] 132/741 ( 17.8%)  elapsed 20s  ETA 1m33s  (6.55/s)  (layer d=1)
+  [Ext^1] 206/741 ( 27.8%)  elapsed 30s  ETA 1m19s  (6.80/s)  (layer d=1)
+  [Ext^1] 273/741 ( 36.8%)  elapsed 40s  ETA 1m09s  (6.76/s)  (layer d=1)
+  Layer d=1: 261 loci
+Layer d=2 (c2=1): 5 VBs, 416 loci
+  [Ext^1] 338/741 ( 45.6%)  elapsed 50s  ETA 1m00s  (6.71/s)  (layer d=2)
+  [Ext^1] 413/741 ( 55.7%)  elapsed 1m00s  ETA 48s  (6.83/s)  (layer d=2)
+  [Ext^1] 495/741 ( 66.8%)  elapsed 1m10s  ETA 35s  (7.02/s)  (layer d=2)
+  [Ext^1] 558/741 ( 75.3%)  elapsed 1m21s  ETA 26s  (6.92/s)  (layer d=2)
+  [Ext^1] 627/741 ( 84.6%)  elapsed 1m31s  ETA 16s  (6.91/s)  (layer d=2)
+  [Ext^1] 688/741 ( 92.8%)  elapsed 1m41s  ETA 8s  (6.82/s)  (layer d=2)
+  Layer d=2: 416 loci
+Layer d=3 (c2=0): 0 VBs, 0 loci
+  Layer d=3: 0 loci
+  [Ext^1] 741/741 (100.0%)  elapsed 1m50s  ETA 0s  (6.71/s)  done
+[loci_cache] wrote 6c51357836811703.pkl  (741 loci, 120s)
+  >> predicted boundaries of 55 components ...
+  << predicted boundaries of 55 components  (0s)
+  >> T2/T4 parent search (66 discarded x 55 kept) ...
+  << T2/T4 parent search (66 discarded x 55 kept)  (0s)
+  >> T5 boundary matching (66 line-type strata) ...
+  [T5 matching] 0/66 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [T5 matching] 66/66 (100.0%)  elapsed 0s  ETA 0s  (592771.01/s)  done
+  << T5 boundary matching (66 line-type strata)  (0s)
+  >> choosing 30 generic lambdas (56 distinct weights) ...
+  << choosing 30 generic lambdas (56 distinct weights)  (0s)
+  >> T1 lambda-independence (30 generic lambdas) ...
+  [T1 lambdas] 0/30 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [T1 lambdas] 30/30 (100.0%)  elapsed 0s  ETA 0s  (462.07/s)  done
+  << T1 lambda-independence (30 generic lambdas)  (0s)
+
+==========================================================================
+dim M = 10   strata = 741   (isolated 620 | kept 55 | discarded 66)
+generic lambdas tested: 30
+==========================================================================
+  [PASS] T3 no (b-3)+n_free > n_0                             0 violations
+  [PASS] T2 every discarded stratum is a predicted boundary point 0 orphans
+  [PASS] T4 n_+, n_0 locally constant on each component       0 strata violate local constancy
+  [PASS] T5 discarded strata exactly fill every component's boundary line need=66 got=66, 0 components unsaturated, 0 Hecke-boundary, 0 unplaced
+  [FAIL] T1 P_t independent of the 1-PS lambda                25/30 lambdas disagree
+  [PASS] T0 n_0 independent of lambda                         0 strata vary
+  [PASS] Tref reference lambda reproduces stored n_+, n_0     0 strata differ
+
+  --- components and their boundaries (first 0 of 55) ---
+    ... 55 more components (use --show-components)
+
+  component census (b = #blocks of the generic pattern):
+    b=3  dim=0  count=33   P_t == (1+t^2)^0: 33   P_t != (1+t^2)^0: 0
+    b=4  dim=1  count=22   P_t == (1+t^2)^1: 22   P_t != (1+t^2)^1: 0
+
+  BB-assembled P_t = 1 + 5t^2 + 20t^4 + 65t^6 + 151t^8 + 237t^10 + 161t^12 + 66t^14 + 20t^16 + 5t^18 + 1t^20   chi=732  palindromic=False
+  old/raw      P_t = 1 + 5t^2 + 20t^4 + 68t^6 + 166t^8 + 285t^10 + 209t^12 + 84t^14 + 26t^16 + 5t^18 + 1t^20   chi=870  palindromic=False
+  old/raw is lambda-independent: False  (26/30 disagree)
+      e.g. lambda=(48, -11) -> 1 + 4t^2 + 23t^4 + 66t^6 + 192t^8 + 282t^10 + 184t^12 + 85t^14 + 27t^16 + 5t^18 + 1t^20
+==========================================================================
+VERDICT: SOME TEST FAILED

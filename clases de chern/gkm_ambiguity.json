@@ -1,0 +1,41 @@
+[
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "ok",
+  "unique": true,
+  "n_fixed": 2,
+  "n_completions": 1,
+  "n_distinct_KC": 1,
+  "n_multi": 0,
+  "n_no_partner": 0,
+  "too_many": false,
+  "KC_multisets": [
+   {

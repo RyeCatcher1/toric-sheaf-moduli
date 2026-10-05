@@ -1,0 +1,4 @@
+﻿Finding toric fixed points for c2=1...
+Found 2 fixed points
+    Dual bases: [((-1, 0), (0, -1)), ((0, 1), (-1, 0)), ((1, 0), (0, 1)), ((0, -1), (1, 0))]
+    Unique denom monos: [(-1, 0), (0, -1), (0, 1), (1, 0)] (4 factors)

@@ -1,0 +1,1573 @@
+[
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 9,
+  "n_fixed": 9,
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "dim": 4
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 9,
+  "n_fixed": 9,
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   3
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "dim": 4
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 22,
+  "n_fixed": 22,
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 22,
+  "n_fixed": 22,
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 22,
+  "n_fixed": 22,
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 4,
+  "n_edges": 6,
+  "rho": 1,
+  "index": 4,
+  "volume": "64",
+  "volume_is_int": true,
+  "KC_min": -4,
+  "KC_max": -4,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1,
+   "4": 1,
+   "6": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 22,
+  "n_fixed": 22,
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 4,
+  "n_edges": 6,
+  "rho": 1,
+  "index": 4,
+  "volume": "64",
+  "volume_is_int": true,
+  "KC_min": -4,
+  "KC_max": -4,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1,
+   "4": 1,
+   "6": 1
+  },
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: positive-dimensional fixed loci",
+  "n_bad": 4,
+  "n_fixed": 24,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 3,
+  "n_edges": 3,
+  "rho": 1,
+  "index": 3,
+  "volume": "9",
+  "volume_is_int": true,
+  "KC_min": -3,
+  "KC_max": -3,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1,
+   "4": 1
+  },
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 2
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 31,
+  "n_fixed": 31,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "dim": 6
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 13,
+  "n_fixed": 13,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 4
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 3,
+  "n_edges": 3,
+  "rho": 1,
+  "index": 3,
+  "volume": "9",
+  "volume_is_int": true,
+  "KC_min": -3,
+  "KC_max": -3,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1,
+   "4": 1
+  },
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 2
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 31,
+  "n_fixed": 31,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "dim": 6
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 3,
+  "n_fixed": 5,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 4
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: positive-dimensional fixed loci",
+  "n_bad": 4,
+  "n_fixed": 24,
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 3,
+  "n_fixed": 4,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 3
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 20,
+  "n_fixed": 20,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 3,
+  "n_fixed": 4,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 3
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 20,
+  "n_fixed": 20,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 2,
+  "n_edges": 1,
+  "rho": 1,
+  "index": 2,
+  "volume": "2",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 1
+  },
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 20,
+  "n_fixed": 20,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 5
+ },
+ {
+  "status": "empty",
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 1
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 2,
+  "n_fixed": 4,
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "dim": 5
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 4,
+  "n_edges": 4,
+  "rho": 2,
+  "index": 1,
+  "volume": "8",
+  "volume_is_int": true,
+  "KC_min": -3,
+  "KC_max": -1,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 2,
+   "4": 1
+  },
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 2
+ },
+ {
+  "status": "not-GKM: positive-dimensional fixed loci",
+  "n_bad": 5,
+  "n_fixed": 54,
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 6
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 4,
+  "n_edges": 4,
+  "rho": 2,
+  "index": 2,
+  "volume": "8",
+  "volume_is_int": true,
+  "KC_min": -2,
+  "KC_max": -2,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 2,
+   "4": 1
+  },
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 2
+ },
+ {
+  "status": "not-GKM: positive-dimensional fixed loci",
+  "n_bad": 16,
+  "n_fixed": 62,
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 6
+ },
+ {
+  "status": "ok",
+  "cls": "ample",
+  "fano": true,
+  "n_fixed": 4,
+  "n_edges": 4,
+  "rho": 2,
+  "index": 1,
+  "volume": "8",
+  "volume_is_int": true,
+  "KC_min": -3,
+  "KC_max": -1,
+  "palindromic": true,
+  "betti": {
+   "0": 1,
+   "2": 2,
+   "4": 1
+  },
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "dim": 2
+ },
+ {
+  "status": "not-GKM: positive-dimensional fixed loci",
+  "n_bad": 5,
+  "n_fixed": 54,
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "dim": 6
+ },
+ {
+  "status": "not-GKM: dependent tangent weights",
+  "n_bad": 16,
+  "n_fixed": 18,
+  "surface": "dP7",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 4
+ }
+]

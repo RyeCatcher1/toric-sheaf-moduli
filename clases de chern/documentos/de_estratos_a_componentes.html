@@ -1,0 +1,669 @@
+<title>De estratos a componentes</title>
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)'], ['$', '$']],
+      displayMath: [['\\[', '\\]'], ['$$', '$$']],
+      processEscapes: true,
+      macros: {
+        Ext: '\\operatorname{Ext}',
+        Hom: '\\operatorname{Hom}',
+        PGL: '\\operatorname{PGL}',
+        rk: '\\operatorname{rk}',
+        codim: '\\operatorname{codim}'
+      }
+    },
+    options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<style>
+  :root {
+    --ink:        #171a21;
+    --ink-soft:   #4d5666;
+    --ink-faint:  #8b93a3;
+    --paper:      #fbfbfd;
+    --panel:      #f1f3f8;
+    --rule:       #dce0ea;
+    --green:      #0d6e5c;
+    --rust:       #a93f2b;
+    --blue:       #35418c;
+
+    --serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+    --sans:  'IBM Plex Sans', system-ui, sans-serif;
+    --mono:  'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink:       #e6e9f0;
+      --ink-soft:  #a8b0c0;
+      --ink-faint: #6e7686;
+      --paper:     #14161c;
+      --panel:     #1d2029;
+      --rule:      #2c313d;
+      --green:     #5fc4ac;
+      --rust:      #e08c76;
+      --blue:      #8f9bdd;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink:       #e6e9f0;
+    --ink-soft:  #a8b0c0;
+    --ink-faint: #6e7686;
+    --paper:     #14161c;
+    --panel:     #1d2029;
+    --rule:      #2c313d;
+    --green:     #5fc4ac;
+    --rust:      #e08c76;
+    --blue:      #8f9bdd;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 17px;
+    line-height: 1.62;
+    margin: 0;
+  }
+
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding-inline: 20px;
+    padding-block: 3.5rem 6rem;
+  }
+
+  header { margin-bottom: 3rem; }
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--green);
+    margin: 0 0 .9rem;
+  }
+  h1 {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -.02em;
+    margin: 0 0 1rem;
+    text-wrap: balance;
+  }
+  .standfirst {
+    font-size: 1.12rem;
+    color: var(--ink-soft);
+    margin: 0;
+    text-wrap: pretty;
+  }
+
+  section { margin-top: 3.2rem; }
+  h2 {
+    font-family: var(--sans);
+    font-size: 1.16rem;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    margin: 0 0 1.1rem;
+    padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule);
+    text-wrap: balance;
+  }
+  h2 .num {
+    font-family: var(--mono);
+    font-size: .82em;
+    font-weight: 400;
+    color: var(--ink-faint);
+    margin-right: .7em;
+  }
+  h3 {
+    font-family: var(--sans);
+    font-size: .95rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+    margin: 2rem 0 .7rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  ul, ol { margin: 0 0 1.1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .55rem; }
+  strong { font-weight: 600; }
+  code {
+    font-family: var(--mono);
+    font-size: .85em;
+    background: var(--panel);
+    padding: .1em .35em;
+    border-radius: 3px;
+  }
+  a { color: var(--green); }
+
+  .box {
+    background: var(--panel);
+    border-left: 3px solid var(--green);
+    padding: 1.15rem 1.35rem;
+    margin: 1.6rem 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .box.warn   { border-left-color: var(--rust); }
+  .box.aside  { border-left-color: var(--ink-faint); }
+  .box .label {
+    font-family: var(--sans);
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--green);
+    display: block;
+    margin-bottom: .55rem;
+  }
+  .box.warn  .label { color: var(--rust); }
+  .box.aside .label { color: var(--ink-faint); }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+
+  .tablewrap { overflow-x: auto; margin: 1.5rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td {
+    text-align: left;
+    padding: .55rem .8rem;
+    border-bottom: 1px solid var(--rule);
+    vertical-align: top;
+  }
+  th {
+    font-family: var(--sans);
+    font-size: .74rem;
+    font-weight: 600;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .algo {
+    counter-reset: step;
+    list-style: none;
+    padding-left: 0;
+    margin: 1.5rem 0;
+  }
+  .algo li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 2.6rem;
+    margin-bottom: .9rem;
+  }
+  .algo li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: .08em;
+    width: 1.75rem;
+    height: 1.75rem;
+    display: grid;
+    place-items: center;
+    background: var(--green);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: .8rem;
+    border-radius: 50%;
+  }
+
+  mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.3rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: .8rem;
+    color: var(--ink-faint);
+  }
+</style>
+
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Moduli de haces de rango 2 sobre superficies tóricas</p>
+  <h1>De estratos a componentes</h1>
+  <p class="standfirst">Cómo se calcula realmente \(P_t(\overline{M})\). La confusión habitual tiene una causa concreta: hay <em>dos</em> estratificaciones distintas en juego, y la regla \((b-3)+n_{\mathrm{free}}=n_0\) existe precisamente para pasar de una a la otra.</p>
+</header>
+
+<section>
+  <h2><span class="num">1</span>El teorema del que cuelga todo</h2>
+
+  <p>Sea \(\overline{M}\) liso y proyectivo con acción de un toro \(T\), y sea \(\xi\) un subgrupo uniparamétrico genérico, de modo que \(\overline{M}^{\,\xi}=\overline{M}^{\,T}\). Escribamos el locus fijo como unión de sus <strong>componentes conexas</strong>:</p>
+
+  \[\overline{M}^{\,T}=\bigsqcup_\alpha F_\alpha,\qquad F_\alpha \text{ liso y conexo.}\]
+
+  <p>Białynicki-Birula descompone \(\overline{M}\) según a dónde va el límite:</p>
+
+  \[\overline{M}=\bigsqcup_\alpha M_\alpha^+,\qquad M_\alpha^+=\Big\{x\in\overline{M}\ :\ \lim_{t\to0}t\cdot x\in F_\alpha\Big\}.\]
+
+  <p>Los dos hechos que hacen que esto sirva para calcular cohomología:</p>
+
+  <ul>
+    <li>cada \(M_\alpha^+\) es localmente cerrado y liso, y la aplicación límite \(p_\alpha:M_\alpha^+\to F_\alpha\) es una <strong>fibración afín</strong> Zariski-localmente trivial de rango \(n_+(\alpha)\), donde \(n_+(\alpha)=\rk\) del subfibrado de \(N_{F_\alpha/\overline{M}}\) de pesos positivos;</li>
+    <li>la descomposición es <strong>filtrable</strong>: los estratos se pueden ordenar de forma que cada unión inicial sea cerrada.</li>
+  </ul>
+
+  <p>Filtrable más fibraciones afines implica que las sucesiones exactas largas de la filtración escinden, y se obtiene la fórmula aditiva</p>
+
+  \[\boxed{\ P_t(\overline{M})=\sum_\alpha t^{\,2n_+(\alpha)}\,P_t(F_\alpha)\ }\]
+
+  <p>Dicho de otro modo: en el anillo de Grothendieck \([\overline{M}]=\sum_\alpha[F_\alpha]\,\mathbb{L}^{n_+(\alpha)}\), y como aquí todo es de tipo Tate (sin cohomología impar), eso se levanta a polinomios de Poincaré.</p>
+
+  <div class="box warn">
+    <span class="label">El punto que importa</span>
+    <p>La suma recorre <strong>componentes conexas</strong> \(F_\alpha\), no estratos, no puntos, no tipos combinatorios. Y \(n_+\) aparece ahí porque es <em>localmente constante</em> — o sea constante en cada \(F_\alpha\), que es lo que permite sacarlo de la suma como un solo \(t^{2n_+}\).</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">2</span>Lo que la enumeración produce, y por qué no es eso</h2>
+
+  <p>La descripción de Klyachko–Kool no enumera componentes conexas. Enumera <strong>tipos combinatorios</strong>: por cada rayo \(\rho\) del abanico un dato \((A_\rho,\Delta_\rho,L_\rho)\), un <em>patrón</em> de escisión, y una capa de torsión \(d\). Cada tipo combinatorio determina un subconjunto <strong>localmente cerrado</strong> de \(\overline{M}^{\,T}\), al que llamo estrato.</p>
+
+  <div class="box">
+    <span class="label">Aquí está la confusión</span>
+    <p>Hay <strong>dos estratificaciones por conjuntos localmente cerrados</strong>, y son de naturaleza distinta:</p>
+    <ul>
+      <li>la de <strong>BB</strong>, que estratifica \(\overline{M}\) entera en fibraciones afines \(M_\alpha^+\to F_\alpha\);</li>
+      <li>la de <strong>Klyachko</strong>, que estratifica el locus fijo \(\overline{M}^{\,T}\) en tipos combinatorios.</li>
+    </ul>
+    <p>La primera da la fórmula. La segunda da los datos. Los estratos de la segunda viven <em>dentro</em> de las \(F_\alpha\) de la primera: varios estratos pueden caer en una misma componente. Sumar sobre estratos sobrecuenta.</p>
+  </div>
+
+  <p>Así que el problema de verdad no es la fórmula BB, que es estándar. Es este: <strong>dada la lista de estratos, reconocer cuáles son componentes.</strong></p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Cómo se reconoce la componente desde el estrato</h2>
+
+  <h3>La dimensión de la componente se lee en los pesos</h3>
+
+  <p>El espacio tangente al moduli en \([E]\) es \(\Ext^1_X(E,E)\), y \(T\) actúa. Como \(\overline{M}^{\,T}\) es liso,</p>
+
+  \[T_{[E]}F_\alpha=\big(T_{[E]}\overline{M}\big)^T=\Ext^1_X(E,E)^T,\]
+
+  <p>o sea: <strong>\(n_0:=\#\{\text{pesos nulos de }\Ext^1\}=\dim F_\alpha\)</strong>. Igual que \(n_+\), es localmente constante, luego constante en la componente. Y \(n_+=\#\{\chi:\langle\chi,\xi\rangle>0\}\).</p>
+
+  <h3>La dimensión del estrato se lee en el patrón</h3>
+
+  <p>Fijado el tipo combinatorio, ¿qué queda libre? Dos cosas, y solo dos:</p>
+
+  <ul>
+    <li><strong>Las rectas.</strong> El patrón agrupa los rayos en \(b\) bloques, y cada bloque aporta una recta \(L_i\in\mathbb{P}(\mathbb{C}^2)=\mathbb{P}^1\). El dato de Klyachko está definido salvo el gauge \(\PGL_2\) del espacio vectorial de rango 2, así que las rectas se mueven en \((\mathbb{P}^1)^b/\!\!/\PGL_2\), de dimensión \(b-3\) (y \(0\) si \(b\le3\)).</li>
+    <li><strong>La torsión.</strong> Un cociente equivariante de longitud \(d\) soportado en un punto fijo \(p\) es una recta \(T\)-invariante de \(E_p^\vee\), o sea un punto de \(\mathbb{P}^1\). Si los dos caracteres de Klyachko en \(p\) son <em>distintos</em>, solo los 2 puntos coordenados son fijos: elección discreta. Si <em>coinciden</em>, \(T\) actúa trivialmente en ese \(\mathbb{P}^1\) y la recta de Hecke entera queda fija punto a punto. Eso aporta \(n_{\mathrm{free}}\) factores \(\mathbb{P}^1\).</li>
+  </ul>
+
+  <p>Luego \(\dim(\text{estrato})=\max(b-3,0)+n_{\mathrm{free}}\).</p>
+
+  <h3>La regla</h3>
+
+  <p>Un estrato está contenido en la componente que lo contiene, así que \(\dim(\text{estrato})\le\dim F_\alpha=n_0\), con igualdad exactamente cuando el estrato es <strong>abierto y denso</strong> en su componente. Como cada componente tiene un único estrato denso:</p>
+
+  \[\max(b-3,0)+n_{\mathrm{free}}=n_0\quad\Longleftrightarrow\quad\text{el estrato es el genérico de su componente.}\]
+
+  <p>Los estratos con desigualdad estricta son estratos de <em>borde</em> de alguna componente ya contada, y hay que descartarlos. Esto pone los estratos genéricos en biyección con las componentes conexas, que es justo lo que pide la fórmula BB.</p>
+
+  <div class="box warn">
+    <span class="label">Nunca agrupar por la capa de torsión \(d\)</span>
+    <p>Una misma componente conexa <strong>mezcla varios \(d\)</strong>: su miembro genérico es localmente libre (\(d=0\)), pero la envolvente reflexiva salta en un cerrado propio de \(F_\alpha\), y ahí aparecen puntos con \(d\ge1\). Agrupar por capas parte una componente en trozos y rompe el conteo. Los estratos con \(d\ge1\) de una componente tienen automáticamente patrón demasiado grueso, así que el test de dimensión ya los descarta — pero solo si se aplica <em>a través de todas las capas a la vez</em>.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span>Qué es \(F_\alpha\) concretamente, y su \(P_t\)</h2>
+
+  <p>Del análisis anterior, la componente es</p>
+
+  \[F_\alpha\ \cong\ \underbrace{(\mathbb{P}^1)^b/\!\!/_{\!w}\,\PGL_2}_{\text{espacio de polígonos}}\ \ \text{fibrado con fibra}\ (\mathbb{P}^1)^{n_{\mathrm{free}}}.\]
+
+  <p>Los pesos de la linealización son \(w_i=\sum_{\rho\in\text{bloque }i}(H\cdot D_\rho)\,\Delta_\rho\), y la estabilidad GIT de una colisión \(S\) es \(2w(S)\le W\) con \(W=\sum_i w_i\). Cuando \(c_1\cdot H\) es <strong>impar</strong> no hay semiestables estrictos, y el cociente es liso y proyectivo — que es la razón de fondo por la que esa hipótesis de paridad se impone en todo el proyecto.</p>
+
+  <p>Para el factor de Hecke basta Leray–Hirsch: un fibrado en \(\mathbb{P}^1\) Zariski-localmente trivial cumple \(P_t(E)=P_t(B)\cdot(1+t^2)\), sea o no trivial el fibrado. Por eso</p>
+
+  \[P_t(F_\alpha)=P_t\big((\mathbb{P}^1)^b/\!\!/_{\!w}\PGL_2\big)\cdot(1+t^2)^{n_{\mathrm{free}}}\]
+
+  <p>es legítimo sin tener que decidir si el producto es realmente directo.</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead>
+      <tr><th>\(b\)</th><th>Espacio de polígonos</th><th>\(P_t\)</th><th>Comentario</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">\(\le 3\)</td><td>punto</td><td class="num">\(1\)</td><td>\(\PGL_2\) es simplemente transitivo en ternas</td></tr>
+      <tr><td class="num">\(4\)</td><td>\(\mathbb{P}^1\)</td><td class="num">\(1+t^2\)</td><td>la razón doble</td></tr>
+      <tr><td class="num">\(5\)</td><td>\(\mathbb{P}^2\#k\overline{\mathbb{P}^2}\)</td><td class="num">\(1+(k{+}1)t^2+t^4\)</td><td><strong>no es un producto de rectas</strong></td></tr>
+      <tr><td class="num">\(\ge 6\)</td><td>Hausmann–Knutson</td><td class="num">fórmula combinatoria</td><td>depende de \(w\), no solo de \(b\)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Estabilidad, paredes y cámaras</h3>
+
+  <p>Un punto \((L_1,\dots,L_s)\in(\mathbb{P}^1)^s\) es semiestable para la linealización \(\mathcal{O}(w_1,\dots,w_s)\) exactamente cuando ningún punto de \(\mathbb{P}^1\) acumula más de la mitad del peso:</p>
+
+  \[\forall\, p\in\mathbb{P}^1:\quad \sum_{i\,:\,L_i=p} w_i\ \le\ \tfrac{W}{2},\qquad W=\textstyle\sum_i w_i,\]
+
+  <p>con desigualdad estricta para estable. Llamemos <strong>corto</strong> a un subconjunto \(S\) con \(2w(S)<W\) y <strong>largo</strong> si \(2w(S)>W\): un subconjunto puede colisionar si y solo si es corto.</p>
+
+  <p>Si ningún \(S\) cumple \(2w(S)=W\) —peso genérico— entonces estable \(=\) semiestable, el cociente es geométrico y \(M_w\) es liso y proyectivo de dimensión \(s-3\). Los hiperplanos \(2w(S)=W\) son las <strong>paredes</strong> del espacio de pesos \(\mathbb{R}^s_{>0}\); \(M_w\) solo depende de la <strong>cámara</strong>, y cruzar una pared es una cirugía birracional.</p>
+
+  <p>Esto es lo mismo que la condición \(2w(S)\le W\) que usamos en la sección 6 para decidir qué colisiones existen — es la misma estabilidad GIT vista desde el otro lado.</p>
+
+  <h3>La cámara de Deligne–Mumford</h3>
+
+  <p>Para todo peso genérico hay un morfismo birracional \(\overline{M}_{0,s}\to M_w\) (los espacios de Hassett de curvas estables con pesos interpolan entre los dos extremos). O sea que \(\overline{M}_{0,s}\) <strong>domina a todos</strong> los cocientes GIT y tiene los Betti más grandes; cada cámara es un blow-down suyo. La «cámara DM» es aquella en la que el cociente coincide con \(\overline{M}_{0,s}\).</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th class="num">\(s\)</th><th>en la cámara DM</th><th>fuera</th><th>estatus</th></tr></thead>
+    <tbody>
+      <tr><td class="num">4</td><td>\(\overline{M}_{0,4}=\mathbb{P}^1\)</td><td>igual: no hay otra cámara</td><td style="color:var(--green)">exacto</td></tr>
+      <tr><td class="num">5</td><td>\(\overline{M}_{0,5}=dP_5=\mathbb{P}^2\#4\overline{\mathbb{P}^2}\)</td><td>cada par largo contrae una \((-1)\)-curva</td><td style="color:var(--green)">exacto</td></tr>
+      <tr><td class="num">\(\ge6\)</td><td>\(\overline{M}_{0,s}\)</td><td>blow-down estricto, Betti menores</td><td style="color:var(--rust)">solo cota superior</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>El caso \(s=5\) es el que se ve entero. Con \(L=\#\{\text{pares }\{i,j\}\text{ largos}\}\):</p>
+
+  \[P_t(M_w)=1+(5-L)\,t^2+t^4,\]
+
+  <p>porque \(dP_5\) tiene \(b_2=5\) y cada par largo contrae exactamente una \((-1)\)-curva. Comprobado:</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>\(w\)</th><th class="num">\(W/2\)</th><th class="num">\(L\)</th><th class="num">\(b_2\)</th><th>qué es</th></tr></thead>
+    <tbody>
+      <tr><td class="num">\((1,1,1,1,1)\)</td><td class="num">5/2</td><td class="num">0</td><td class="num">5</td><td>\(\overline{M}_{0,5}=dP_5\)</td></tr>
+      <tr><td class="num">\((1,2,2,3,3)\)</td><td class="num">11/2</td><td class="num">1</td><td class="num">4</td><td>\(\mathbb{P}^2\#3\overline{\mathbb{P}^2}\)</td></tr>
+      <tr><td class="num">\((1,1,2,2,3)\)</td><td class="num">9/2</td><td class="num">2</td><td class="num">3</td><td>\(\mathbb{P}^2\#2\overline{\mathbb{P}^2}\)</td></tr>
+      <tr><td class="num">\((1,1,1,2,4)\)</td><td class="num">9/2</td><td class="num">4</td><td class="num">1</td><td>\(\mathbb{P}^2\)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>De dónde salen los Betti</h3>
+
+  <ul>
+    <li><strong>\(s\le5\):</strong> geometría explícita, exacta, en <code>polygon_space.py</code>.</li>
+    <li><strong>\(s\ge6\):</strong> el código sustituye \(b_i(\overline{M}_{0,s})\), que <code>poincare_m0n.py</code> calcula con la fórmula cerrada de Manin (polinomios de Bell parciales): \(1,16,16,1\) para \(s=6\); \(1,42,127,42,1\) para \(s=7\); \(1,99,715,715,99,1\) para \(s=8\). <strong>Es una cota superior, no el valor.</strong></li>
+    <li>El valor exacto por cámara requiere <strong>Hausmann–Knutson</strong>: los flujos de <em>bending</em> de Kapovich–Millson dan una función de Morse perfecta en \(M_w\) cuyos puntos críticos están indexados por los subconjuntos cortos/largos, con índice determinado combinatoriamente. Eso produce \(P_t(M_w)\) cámara por cámara. <strong>No está implementado.</strong></li>
+  </ul>
+
+  <h3>De dónde salen los Hodge</h3>
+
+  <div class="box">
+    <span class="label">No hay un cálculo aparte</span>
+    <p>\(M_w\) es de tipo Tate, luego</p>
+    \[h^{p,q}(M_w)=0\ \ (p\neq q),\qquad h^{p,p}(M_w)=b_{2p}(M_w).\]
+    <p>El diamante de Hodge son los Betti puestos en la diagonal, y nada más. Para el pentágono: \(h^{0,0}=1\), \(h^{1,1}=5-L\), \(h^{2,2}=1\).</p>
+  </div>
+
+  <p>La tateidad sale de la sobreyectividad de Kirwan: para peso genérico el cociente es geométrico y \(H^*_{\mathrm{PGL}_2}((\mathbb{P}^1)^s;\mathbb{Q})\twoheadrightarrow H^*(M_w;\mathbb{Q})\); la fuente está generada por clases algebraicas (las hiperplanas equivariantes de cada factor) y la sobreyección lo transporta. Para \(\overline{M}_{0,n}\) es aún más directo: la construcción de Keel como explosión iterada de \(\mathbb{P}^{n-3}\) a lo largo de subespacios lineales da una descomposición celular algebraica explícita.</p>
+
+  <p>Nótese la consecuencia práctica: <strong>la incertidumbre en \(b\ge6\) es solo sobre los Betti, no sobre los Hodge</strong>. Sea cual sea el valor correcto de \(b_{2p}\), sigue valiendo \(h^{p,q}=0\) fuera de la diagonal — que es lo único que usa el argumento de \(\chi(\mathcal{O}_M)=1\).</p>
+
+  <div class="box aside">
+    <span class="label">Sobre la intuición de Klyachko</span>
+    <p>La idea de que «a veces sale una fibra \((\mathbb{P}^1)^s\)» es correcta solo en parte. Es exacta para \(b=4\) (donde el espacio de polígonos <em>es</em> \(\mathbb{P}^1\)) y para el factor de Hecke (que sí es \((\mathbb{P}^1)^{n_{\mathrm{free}}}\)). Pero a partir de \(b=5\) el espacio de polígonos no es producto de rectas, y ahí la intuición falla.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">5</span>El algoritmo</h2>
+
+  <ol class="algo">
+    <li>Enumerar todos los estratos de \(\overline{M}^{\,T}\) (Klyachko–Kool), <strong>a través de todas las capas \(d\)</strong>.</li>
+    <li>Por cada estrato, calcular los pesos de \(\Ext^1\); de ahí \(n_+\) (pesos con \(\langle\chi,\xi\rangle>0\)) y \(n_0\) (pesos nulos).</li>
+    <li>Quedarse solo con los que cumplen \(\max(b-3,0)+n_{\mathrm{free}}=n_0\). Esos son las componentes.</li>
+    <li>Para cada uno, \(P_t(F_\alpha)=P_t\big(\text{polígono}(b,w)\big)\cdot(1+t^2)^{n_{\mathrm{free}}}\), con \(w_i=\sum_{\rho\in i}(H\cdot D_\rho)\Delta_\rho\).</li>
+    <li>Sumar: \(P_t(\overline{M})=\sum t^{2n_+}P_t(F_\alpha)\).</li>
+  </ol>
+
+  <p>Es <code>betti_bb.assemble_entries</code>, línea por línea.</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Un ejemplo trabajado, con verificación</h2>
+
+  <p>Todo lo anterior se ve de golpe en un caso concreto donde <em>sí</em> hay una componente de dimensión positiva.</p>
+
+  <div class="box">
+    <span class="label">El caso</span>
+    <p>Superficie de rayos \((1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)\), con</p>
+    <p style="font-family:var(--mono);font-size:.88rem;">c₁ = [1,0,0,0] &nbsp; c₂ = 1 &nbsp; H = [1,3,2,1] &nbsp;⟹&nbsp; c₁·H = 1 (impar)</p>
+    <p>\(\dim \overline{M}=4c_2-c_1^2-3=3\), y \(H\cdot D_\rho=(1,1,1,3,4,1)\). La enumeración da <strong>10 estratos</strong>.</p>
+  </div>
+
+  <h3>Los 10 estratos, y la regla</h3>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>#</th><th class="num">\(n_+\)</th><th class="num">\(n_0\)</th><th class="num">\(b\)</th><th class="num">\((b{-}3)+n_{\mathrm{free}}\)</th><th>patrón</th><th>veredicto</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td><code>{1,3},{4},{5}</code></td><td>borde → fuera</td></tr>
+      <tr><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td><code>{1,5},{3},{4}</code></td><td>borde → fuera</td></tr>
+      <tr><td class="num">2</td><td class="num">1</td><td class="num">1</td><td class="num">3</td><td class="num">0</td><td><code>{1},{3,5},{4}</code></td><td>borde → fuera</td></tr>
+      <tr><td class="num">3</td><td class="num">1</td><td class="num">1</td><td class="num">4</td><td class="num">1</td><td><code>{1},{3},{4},{5}</code></td><td><strong>genérico</strong></td></tr>
+      <tr><td class="num">4</td><td class="num">2</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,1,2},{3},{5}</code></td><td>punto aislado</td></tr>
+      <tr><td class="num">5</td><td class="num">2</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,1,5},{2},{3}</code></td><td>punto aislado</td></tr>
+      <tr><td class="num">6</td><td class="num">3</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,5},{1,2},{3}</code></td><td>punto aislado</td></tr>
+      <tr><td class="num">7</td><td class="num">1</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,1},{3},{4}</code></td><td>punto aislado</td></tr>
+      <tr><td class="num">8</td><td class="num">1</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,1,5},{3},{4}</code></td><td>punto aislado</td></tr>
+      <tr><td class="num">9</td><td class="num">0</td><td class="num">0</td><td class="num">3</td><td class="num">0</td><td><code>{0,1,5},{3},{4}</code></td><td>punto aislado</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Lo importante está en las cuatro primeras filas. Los estratos <strong>0, 1, 2 y 3 comparten todo</strong>: mismo \(A=(0,0,0,0,-1,-1)\), mismo \(\Delta=(0,1,0,1,1,1)\), mismos pesos de \(\Ext^1\) \(\{(-1,-2),(0,0),(1,1)\}\), mismo \(n_+=1\), mismo \(n_0=1\). Solo difieren en el <em>patrón</em>. Los cuatro viven en una única componente conexa</p>
+
+  \[F\;=\;(\mathbb{P}^1)^4/\!\!/_{\!w}\,\PGL_2\;=\;\overline{M}_{0,4}\;=\;\mathbb{P}^1,\qquad w=(1,3,4,1),\]
+
+  <p>y los tres estratos de borde son justo los tres puntos de ese \(\mathbb{P}^1\) donde dos de las cuatro rectas chocan. Contarlos como componentes aparte es exactamente el error de sumar sobre estratos.</p>
+
+  <h3>(V1) GIT predice <em>cuáles</em> colisiones existen</h3>
+
+  <p>Esto no es una comprobación de consistencia: es una predicción. Con \(w=(1,3,4,1)\) y \(W=9\), una colisión \(S\) es estable si \(2w(S)\le W\):</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>colisión</th><th class="num">\(2w(S)\)</th><th class="num">\(W\)</th><th>veredicto GIT</th></tr></thead>
+    <tbody>
+      <tr><td><code>{1}+{3}</code></td><td class="num">8</td><td class="num">9</td><td style="color:var(--green)">permitida</td></tr>
+      <tr><td><code>{1}+{4}</code></td><td class="num">10</td><td class="num">9</td><td style="color:var(--rust)">inestable, no existe</td></tr>
+      <tr><td><code>{1}+{5}</code></td><td class="num">4</td><td class="num">9</td><td style="color:var(--green)">permitida</td></tr>
+      <tr><td><code>{3}+{4}</code></td><td class="num">14</td><td class="num">9</td><td style="color:var(--rust)">inestable, no existe</td></tr>
+      <tr><td><code>{3}+{5}</code></td><td class="num">8</td><td class="num">9</td><td style="color:var(--green)">permitida</td></tr>
+      <tr><td><code>{4}+{5}</code></td><td class="num">10</td><td class="num">9</td><td style="color:var(--rust)">inestable, no existe</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>GIT predice exactamente tres colisiones — las que no involucran el bloque pesado \(\{4\}\), de peso 4. La enumeración, que no sabe nada de esto, encuentra <strong>exactamente esas tres</strong>: \(\{1,3\}\), \(\{1,5\}\), \(\{3,5\}\). Ni una más ni una menos.</p>
+
+  <div class="box warn">
+    <span class="label">GIT sola no basta: hace falta la no-adyacencia</span>
+    <p>En este ejemplo GIT acierta, pero es una coincidencia afortunada. La condición correcta es</p>
+    <p style="text-align:center"><strong>estable en GIT <em>y</em> los rayos de los bloques que colisionan son no adyacentes en el abanico.</strong></p>
+    <p>La razón es geométrica: si \(\rho,\rho'\) generan un cono maximal \(\sigma\), sus filtraciones determinan la estructura local de \(E\) en el punto fijo \(p_\sigma\). Si \(L_\rho=L_{\rho'}\) cambia la contribución local a \(c_2\), luego el haz degenerado <em>ya no está en \(M(2,c_1,c_2)\)</em>: cae en otro moduli. No es que sea inestable — es que no pertenece.</p>
+    <p>Aquí los tres pares permitidos por GIT resultan ser todos no adyacentes, así que las dos reglas coinciden y el ejemplo no las distingue. El caso de la sección 7 sí las distingue: allí GIT permite tres colisiones y solo una es no adyacente, y la enumeración encuentra esa una.</p>
+  </div>
+
+  <h3>(V2) Independencia de \(\xi\)</h3>
+
+  <p>Cambiando el subgrupo uniparamétrico, los \(n_+\) de cada estrato <em>sí</em> cambian — por ejemplo con \(\xi=(1,10^6)\) el vector es \((1,1,1,1,2,2,3,1,1,0)\) y con \(\xi=(1,-10^6{-}3)\) pasa a \((1,1,1,1,1,0,1,2,2,3)\) — pero el resultado no:</p>
+
+  \[P_t=1+3t^2+3t^4+t^6\quad\text{para los seis }\xi\text{ probados.}\]
+
+  <h3>(V3) Por qué los cuatro estratos son <em>una</em> componente: la clausura</h3>
+
+  <p>Este es el argumento de fondo, y es geometría, no contabilidad. El patrón \(\{1,3\},\{4\},\{5\}\) es un <strong>engrosamiento</strong> del patrón \(\{1\},\{3\},\{4\},\{5\}\): se obtiene haciendo colisionar las rectas \(L_1\) y \(L_3\). Luego</p>
+
+  \[\text{estrato }0\ \subset\ \overline{\text{estrato }3},\]
+
+  <p>e igual para los estratos 1 y 2. Junto con (V1), que dice que esas son <em>todas</em> las degeneraciones estables, se obtiene</p>
+
+  \[\overline{\text{estrato }3}=\text{estrato }3\ \cup\ \{3\text{ puntos}\}=\mathbb{P}^1,\]
+
+  <p>conexo. Eso es lo que obliga a que los cuatro estratos sean una sola \(F_\alpha\), y no cuatro. En el proyecto esto son los tests <code>T2</code> («todo estrato descartado es un punto de borde predicho») y <code>T5</code> («los estratos descartados llenan exactamente el borde de cada componente») de <code>verify_bb.py</code>.</p>
+
+  <p>Como consecuencia numérica, \(\chi(\overline{M})=\chi(\overline{M}^{\,T})=6\cdot1+1\cdot2=8\):</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>método</th><th>\(P_t\)</th><th class="num">\(\chi\)</th><th>veredicto</th></tr></thead>
+    <tbody>
+      <tr><td><strong>ensamblado</strong> (sobre componentes)</td><td>\(1+3t^2+3t^4+t^6\)</td><td class="num">8</td><td style="color:var(--green)">correcto</td></tr>
+      <tr><td>ingenuo (sobre estratos)</td><td>\(1+6t^2+6t^4+t^6\)</td><td class="num">14</td><td style="color:var(--rust)">incompatible</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="box warn">
+    <span class="label">Cuidado con dos atajos tentadores</span>
+    <p><strong>\(\chi\) no es un control externo.</strong> Para saber que \(\chi(\overline{M}^{\,T})=8\) hay que saber ya que los cuatro estratos forman <em>una</em> \(\mathbb{P}^1\), que es precisamente lo que está en discusión: la suma ingenua es internamente consistente con su propia afirmación de que hay cuatro componentes, y entonces \(\chi=14\). El árbitro es la relación de clausura (V3), no el número \(\chi\); este solo la resume.</p>
+    <p><strong>(V4) La palindromicidad tampoco arbitra aquí.</strong> Los dos resultados son palindrómicos — también el que sabemos falso. Es control <em>necesario pero no suficiente</em>, y este ejemplo lo demuestra.</p>
+    <p>El único control genuinamente predictivo de los cuatro es <strong>(V1)</strong>: GIT dice de antemano cuáles tres colisiones existen, sin mirar la enumeración.</p>
+  </div>
+
+  <p>Se reproduce todo con <code>python worked_example_bb.py</code>, que corre las cuatro verificaciones y devuelve código de salida 0 solo si las cuatro pasan.</p>
+</section>
+
+<section>
+  <h2><span class="num">7</span>Base y fibra, ambas de dimensión positiva</h2>
+
+  <p>El ejemplo de la sección 6 tiene base \(\mathbb{P}^1\) pero fibra trivial (\(n_{\mathrm{free}}=0\)), y todos sus haces son localmente libres (\(d=0\)). El caso realmente exigente es el que ejercita <em>las dos</em> mitades de la fórmula \(P_t(F_\alpha)=P_t(B)\cdot(1+t^2)^{n_{\mathrm{free}}}\) a la vez, y además con haces no localmente libres. Existe:</p>
+
+  <div class="box">
+    <span class="label">El caso</span>
+    <p>Misma superficie y mismo \(H\) que antes, pero \(c_1=[0,0,0,1]\), \(c_2=3\), luego \(\dim\overline{M}=10\).</p>
+    <p style="font-family:var(--mono);font-size:.88rem;line-height:1.75;">
+      d = 1 &nbsp;→&nbsp; <strong>haz NO localmente libre</strong><br>
+      A = [0,0,0,0,−1,−1] &nbsp; Δ = [0,1,1,1,1,0]<br>
+      patrón {1},{2},{3},{4} &nbsp;→&nbsp; b = 4, base = M̄₀,₄ = P¹<br>
+      torsión en el cono 5, carácter (1,0) &nbsp;→&nbsp; n_free = 1, fibra = P¹<br>
+      (b−3) + n_free = 1 + 1 = 2 = n₀ &nbsp;✓
+    </p>
+    <p>\(F_\alpha\) es un fibrado en \(\mathbb{P}^1\) sobre \(\mathbb{P}^1\), de dimensión 2, con \(P_t(F_\alpha)=(1+t^2)^2=1+2t^2+t^4\).</p>
+  </div>
+
+  <h3>Qué significa \(d=1\)</h3>
+
+  <p>La capa \(d\) es la longitud del cociente \(E^{\vee\vee}/E\). Así que \(d=0\) equivale a \(E\) reflexivo, o sea localmente libre sobre una superficie; y \(d\ge1\) significa que \(E\) <strong>no</strong> es localmente libre: hay un cociente de torsión de longitud \(d\) soportado en puntos fijos. Aquí \(d=1\): un solo punto gordo.</p>
+
+  <h3>El mecanismo de \(n_{\mathrm{free}}\), visible en el dato</h3>
+
+  <p>Un cociente equivariante de longitud 1 en el punto fijo \(p_\sigma\) es una recta \(T\)-invariante de \(E_{p_\sigma}^\vee\), o sea un punto de \(\mathbb{P}^1\). Lo que decide si esa elección es discreta o continua es si los dos caracteres de Klyachko en \(p_\sigma\) coinciden. Y eso se lee directamente en la enumeración:</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th class="num">cono</th><th class="num">estratos</th><th class="num">\(n_{\mathrm{free}}\)</th><th>caracteres</th><th>lectura</th></tr></thead>
+    <tbody>
+      <tr><td class="num">0</td><td class="num">2</td><td class="num">0</td><td>\((0,-1),\ (0,0)\)</td><td>los 2 puntos fijos de la recta de Hecke</td></tr>
+      <tr><td class="num">1</td><td class="num">2</td><td class="num">0</td><td>\((-1,0),\ (0,-1)\)</td><td>ídem</td></tr>
+      <tr><td class="num">2</td><td class="num">2</td><td class="num">0</td><td>\((-1,0),\ (0,-1)\)</td><td>ídem</td></tr>
+      <tr><td class="num">3</td><td class="num">2</td><td class="num">0</td><td>\((-1,1),\ (0,0)\)</td><td>ídem</td></tr>
+      <tr><td class="num">4</td><td class="num">2</td><td class="num">0</td><td>\((0,1),\ (1,1)\)</td><td>ídem</td></tr>
+      <tr><td class="num"><strong>5</strong></td><td class="num"><strong>1</strong></td><td class="num"><strong>1</strong></td><td>\((1,0)\)</td><td><strong>la recta entera, fija punto a punto</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>El patrón es exacto y sin excepciones: <strong>dos</strong> estratos donde los caracteres difieren, <strong>uno</strong> donde coinciden. Coinciden solo en el cono 5 — un «cono muerto», con \(\Delta=0\) en sus dos rayos — y ahí \(T\) actúa trivialmente en el \(\mathbb{P}^1\) de Hecke. Es la única componente de todo este moduli con base <em>y</em> fibra positivo-dimensionales.</p>
+
+  <h3>Y aquí GIT sola falla</h3>
+
+  <p>En la base, \(w=(1,1,3,4)\) y \(W=9\). GIT permite tres colisiones: \(\{1,2\}\), \(\{1,3\}\), \(\{2,3\}\). Pero la enumeración encuentra <strong>una sola</strong>, \(\{1,3\}\) — y es la única cuyos rayos no son adyacentes en el abanico: 1 y 2 son adyacentes, 2 y 3 también. Es el caso que obliga a la corrección de la sección 6.</p>
+
+  <p>Sobre las <strong>22 componentes con base</strong> de este moduli, con el dato saturado:</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>regla</th><th class="num">aciertos</th></tr></thead>
+    <tbody>
+      <tr><td>GIT sola</td><td class="num" style="color:var(--rust)">0 / 22</td></tr>
+      <tr><td><strong>GIT + no-adyacencia</strong></td><td class="num" style="color:var(--green)"><strong>22 / 22</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Saturar costó llegar a \(\texttt{max\_delta}=7\)</h3>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th class="num">max_delta</th><th class="num">estratos</th><th>\(P_t\) en grados 8 y 12</th><th>palindrómico</th></tr></thead>
+    <tbody>
+      <tr><td class="num">4</td><td class="num">741</td><td class="num">151 vs 161</td><td style="color:var(--rust)">no</td></tr>
+      <tr><td class="num">6</td><td class="num">760</td><td class="num">160 vs 161</td><td style="color:var(--rust)">no</td></tr>
+      <tr><td class="num"><strong>7</strong></td><td class="num"><strong>761</strong></td><td class="num">161 vs 161</td><td style="color:var(--green)"><strong>sí</strong></td></tr>
+      <tr><td class="num">8</td><td class="num">761</td><td class="num">161 vs 161</td><td style="color:var(--green)">sí — <strong>igual que 7: satura</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Faltaba un solo estrato. Con él:</p>
+
+  \[P_t(\overline{M})=1+5t^2+21t^4+67t^6+161t^8+242t^{10}+161t^{12}+67t^{14}+21t^{16}+5t^{18}+t^{20}\]
+
+  <p>con \(\chi=752\), \(b_2=5\), y \(\overline{M}^{\,T}\) formado por 640 puntos aislados y 55 componentes positivo-dimensionales (66 estratos de borde descartados).</p>
+
+  <div class="box aside">
+    <span class="label">Saturación confirmada</span>
+    <p>El criterio estricto pide <em>dos</em> \(\texttt{max\_delta}\) consecutivos con el mismo resultado. \(\texttt{max\_delta}=8\) devuelve los mismos 761 estratos y el mismo \(P_t\) que \(7\): la enumeración está saturada y el \(P_t\) de arriba es el definitivo.</p>
+    <p>La estructura local de la componente —\(d\), \(A\), \(\Delta\), patrón, \(n_{\mathrm{free}}\), \(n_0=2\)— era además idéntica ya en \(4\), \(6\), \(7\) y \(8\), igual que las 55 componentes y los 66 estratos de borde: eso nunca dependió del truncamiento.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">8</span>Qué está probado y qué está contrastado</h2>
+
+  <p>Conviene tener clara la frontera.</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Afirmación</th><th>Estatus</th></tr></thead>
+    <tbody>
+      <tr><td>La fórmula BB \(P_t=\sum t^{2n_+}P_t(F_\alpha)\)</td><td>teorema estándar</td></tr>
+      <tr><td>\(n_0=\dim F_\alpha\) vía \(\Ext^1(E,E)^T\)</td><td>demostrado</td></tr>
+      <tr><td>\(\dim(\text{estrato})=\max(b-3,0)+n_{\mathrm{free}}\)</td><td>conteo de dimensiones, demostrado</td></tr>
+      <tr><td>\(P_t\) de polígonos con \(b\le5\)</td><td>conocido y verificado</td></tr>
+      <tr><td>Factor \((1+t^2)^{n_{\mathrm{free}}}\) por Leray–Hirsch</td><td>demostrado</td></tr>
+      <tr><td>\(n_{\mathrm{free}}>0\iff\) torsión en un cono muerto, para \(d=1\)</td><td>0 contraejemplos en 3282 estratos; <strong>falso</strong> para \(d\ge2\)</td></tr>
+      <tr><td>Colisiones = GIT-estables <em>y</em> no adyacentes</td><td>25/25 sobre datos saturados, incluidas 22 donde GIT sola falla en todas</td></tr>
+      <tr><td>Fórmula producto con base <em>y</em> fibra no triviales</td><td>ejercitada en un caso (sección 7), con \(P_t\) palindrómico</td></tr>
+      <tr><td>Régimen \(b\ge6\) y \(n_{\mathrm{free}}\ge2\)</td><td>no verificado independientemente</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>Controles que corre el código</h3>
+
+  <ul>
+    <li><strong>Estabilidad GIT de las degeneraciones</strong> (<code>T2</code>, <code>T5</code>) — el único genuinamente <em>predictivo</em>: dice de antemano qué colisiones existen y cuáles no, y se contrasta contra lo que la enumeración encuentra.</li>
+    <li><strong>Independencia de \(\xi\)</strong>: la respuesta no puede depender del subgrupo uniparamétrico genérico elegido, aunque los \(n_+\) individuales sí cambien.</li>
+    <li><strong>Palindromicidad</strong> de \(P_t\) — dualidad de Poincaré. Necesaria, pero <em>no</em> suficiente: en el ejemplo de la sección 6 la respuesta equivocada también es palindrómica.</li>
+    <li><strong>\(\chi(\overline{M})=\chi(\overline{M}^{\,T})\)</strong> — útil como resumen numérico, pero <em>no</em> es un control externo: presupone la estructura de componentes que está bajo prueba.</li>
+    <li><strong>Saturación en <code>max_delta</code></strong>: si la enumeración se trunca faltan estratos, y todo lo demás deja de ser fiable. Es un error que se disfraza de «el método falla».</li>
+  </ul>
+
+  <div class="box warn">
+    <span class="label">El error clásico</span>
+    <p>Sumar sobre estratos en vez de sobre componentes, o agrupar por la capa \(d\). Las dos cosas sobrecuentan. Y como muestra el ejemplo, pueden pasar el test de palindromicidad sin problema — hay que mirar \(\chi\).</p>
+  </div>
+</section>
+
+<footer>
+  Ejemplos reproducibles: <code>worked_example_bb.py</code> (sección 6) y <code>worked_example_fibre.py</code> (sección 7), ambos devuelven codigo de salida 0 solo si todas sus verificaciones pasan.<br>
+  Ensamblaje implementado en <code>betti_bb.py</code>; espacios de polígonos en <code>polygon_space.py</code>; enumeración en <code>loci_cache.py</code>. Los controles de falsificación están en <code>verify_bb.py</code>.
+</footer>
+
+</div>

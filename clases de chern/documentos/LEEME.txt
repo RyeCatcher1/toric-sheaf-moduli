@@ -1,0 +1,10 @@
+Copia local del artifact 'De estratos a componentes'
+https://claude.ai/artifact/RKLS9J8QnP3aXurmUqfyMp
+
+Version 3 -- 2026-09-20 17:47
+Se abre directamente en el navegador (MathJax desde cdnjs).
+Reproducible con: python worked_example_bb.py
+
+Copia local de 'Fano con puntos fijos no aislados'
+https://claude.ai/artifact/PujWyjWgmNwd95fWn4G9sg
+Criterio: normal_degrees.py --validate   |  barrido: scan_curve_components.py

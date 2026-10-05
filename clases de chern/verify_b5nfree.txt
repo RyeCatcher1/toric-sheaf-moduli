@@ -1,0 +1,20 @@
+[loci_cache] MISS -> computing (c1=[1, 0, 0, 1] c2=3 md=3) ...
+Layer d=0: searching VBs with c2=3...
+  H.D_i = [2, 2, 2, 1, 1, 1]
+    Found 6906 total (1.8s)
+  Found 100 VBs
+  Layer d=0: 100 loci
+Layer d=1: searching VBs with c2=2...
+  H.D_i = [2, 2, 2, 1, 1, 1]
+    Found 6906 total (1.9s)
+  Found 125 VBs
+  Layer d=1: 1493 loci
+Layer d=2: searching VBs with c2=1...
+  H.D_i = [2, 2, 2, 1, 1, 1]
+    Found 6906 total (2.3s)
+  Found 42 VBs
+  Layer d=2: 3724 loci
+Layer d=3: searching VBs with c2=0...
+  H.D_i = [2, 2, 2, 1, 1, 1]
+    Found 6906 total (2.0s)
+  Found 46 VBs

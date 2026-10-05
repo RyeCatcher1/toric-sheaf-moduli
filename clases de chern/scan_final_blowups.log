@@ -1,0 +1,115 @@
+73 superficies | caja de H 4 | dim <= 4
+  INDETERMINADO  P2+3 H=[1, 4, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 2 compl -> camaras 2 -> simetrias(2) 2 -> juntas 2 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 4] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 2 compl -> camaras 2 -> simetrias(2) 2 -> juntas 2 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 1] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 3] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 2] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 4] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 2] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 4] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 3] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 4] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 2] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 4] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 3] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 2] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 4] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  mismo K.C      P2+3 H=[1, 3, 2, 1] c1=[0, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 3, 3, 2] c1=[0, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 3, 4, 3] c1=[0, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 4, 3, 1] c1=[0, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 4, 4, 2] c1=[0, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 2, 4, 3] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  INDETERMINADO  P2+3 H=[1, 2, 3, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 2, 4, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 1] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 1] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 3] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 3, 3, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 3, 4, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 3, 1] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 1] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 3] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 3, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 4, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 2, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 2, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 4, 3] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 4, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 3, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 3, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 3, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 3] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  resuelto       P2+3 H=[1, 2, 2, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 2, 3, 2] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  INDETERMINADO  P2+3 H=[1, 2, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  resuelto       P2+3 H=[1, 2, 4, 3] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 4, 2] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 4, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 4, 4, 3] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 2 -> simetrias(2) 4 -> juntas 2 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 4, 2] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 3, 2] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 3] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  mismo K.C      P2+3 H=[1, 3, 3, 4] c1=[1, 0, 1, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  INDETERMINADO  P2+3 H=[1, 2, 4, 3] c1=[1, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  resuelto       P2+3 H=[2, 3, 3, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 3, 1] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 3] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 3, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 4, 2] c1=[0, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 3, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 4, 3] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 4, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 3, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 3] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 4, 2] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(6) 1 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 4, 2] c1=[1, 0, 1, 0] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 3, 2] c1=[1, 0, 1, 0] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 3, 4, 3] c1=[1, 0, 1, 0] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 4, 3] c1=[1, 0, 1, 0] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[3, 4, 4, 2] c1=[1, 0, 1, 0] c2=1 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[1, 3, 4, 2] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  resuelto       P2+3 H=[2, 4, 3, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(2) 4 -> juntas 1 | K.C distintos 1
+  INDETERMINADO  P2+3 H=[2, 4, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[4, 4, 3, 1] c1=[1, 0, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[1, 3, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 3, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[4, 4, 3, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[4, 4, 4, 1] c1=[1, 1, 1, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 3, 3, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[2, 4, 4, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 3, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[4, 3, 3, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[4, 4, 4, 1] c1=[1, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  mismo K.C      P2+3 H=[1, 4, 2, 1] c1=[1, 1, 0, 0] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  INDETERMINADO  P2+3 H=[1, 2, 4, 3] c1=[1, 1, 0, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  P2+3 H=[3, 4, 2, 1] c1=[1, 0, 1, 1] c2=1 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  resuelto       F0+2 H=[1, 3, 3, 1] c1=[0, 0, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(1) 4 -> juntas 1 | K.C distintos 1
+  resuelto       F0+2 H=[1, 3, 4, 2] c1=[0, 0, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(1) 4 -> juntas 1 | K.C distintos 1
+  resuelto       F0+2 H=[1, 4, 4, 1] c1=[0, 0, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 1 -> simetrias(1) 4 -> juntas 1 | K.C distintos 1
+  mismo K.C      F0+2 H=[1, 2, 4, 1] c1=[0, 0, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(1) 4 -> juntas 4 | K.C distintos 1
+  INDETERMINADO  F0+2 H=[1, 3, 3, 1] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  F0+2 H=[1, 3, 3, 3] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  F0+2 H=[1, 3, 4, 2] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  F0+2 H=[1, 3, 4, 4] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  F0+2 H=[1, 4, 4, 2] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+  INDETERMINADO  F0+2 H=[1, 4, 4, 4] c1=[0, 1, 1, 1] c2=2 dim=3 #fix=8 | 4 compl -> camaras 4 -> simetrias(2) 4 -> juntas 4 | K.C distintos 2
+[presupuesto agotado]

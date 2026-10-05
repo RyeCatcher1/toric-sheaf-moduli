@@ -1,0 +1,5765 @@
+[
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 2,
+  "after_chambers": 2,
+  "n_syms": 2,
+  "after_symmetry": 2,
+  "survivors": 2,
+  "distinct_KC": 2,
+  "n_chambers": 2
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   4
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 2,
+  "after_chambers": 2,
+  "n_syms": 2,
+  "after_symmetry": 2,
+  "survivors": 2,
+  "distinct_KC": 2,
+  "n_chambers": 2
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   4
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   4
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   4
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   4
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   4
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   2,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 1
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 13
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 2,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 2,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 17
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   4
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 1
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 1
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 6,
+  "after_symmetry": 1,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   4,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 3
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   4,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   4,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   4,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   4,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 5
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 1
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 1
+ },
+ {
+  "surface": "P2+3",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 1
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 1,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 1,
+  "distinct_KC": 1,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   2,
+   4,
+   1
+  ],
+  "c1": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 1,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 1,
+  "n_chambers": 1
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   4
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ },
+ {
+  "surface": "F0+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   4
+  ],
+  "c1": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "after_chambers": 4,
+  "n_syms": 2,
+  "after_symmetry": 4,
+  "survivors": 4,
+  "distinct_KC": 2,
+  "n_chambers": 6
+ }
+]

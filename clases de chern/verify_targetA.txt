@@ -1,0 +1,42 @@
+[loci_cache] hit  2be84fcefa0e8cf4.pkl  (c1=[0, 1, 0] c2=3 md=3, 3458 loci)
+  >> predicted boundaries of 193 components ...
+  << predicted boundaries of 193 components  (0s)
+  >> T2/T4 parent search (364 discarded x 193 kept) ...
+  << T2/T4 parent search (364 discarded x 193 kept)  (0s)
+  >> T5 boundary matching (364 line-type strata) ...
+  [T5 matching] 0/364 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [T5 matching] 364/364 (100.0%)  elapsed 0s  ETA 0s  (256033.31/s)  done
+  << T5 boundary matching (364 line-type strata)  (0s)
+  >> choosing 20 generic lambdas (136 distinct weights) ...
+  << choosing 20 generic lambdas (136 distinct weights)  (0s)
+  >> T1 lambda-independence (20 generic lambdas) ...
+  [T1 lambdas] 0/20 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [T1 lambdas] 20/20 (100.0%)  elapsed 0s  ETA 0s  (53.71/s)  done
+  << T1 lambda-independence (20 generic lambdas)  (0s)
+
+==========================================================================
+dim M = 9   strata = 3458   (isolated 2901 | kept 193 | discarded 364)
+generic lambdas tested: 20
+==========================================================================
+  [PASS] T3 no (b-3)+n_free > n_0                             0 violations
+  [PASS] T2 every discarded stratum is a predicted boundary point 0 orphans
+  [PASS] T4 n_+, n_0 locally constant on each component       0 strata violate local constancy
+  [FAIL] T5 discarded strata exactly fill every component's boundary line need=429 got=364, 26 components unsaturated, 0 Hecke-boundary, 0 unplaced
+  [FAIL] T1 P_t independent of the 1-PS lambda                19/20 lambdas disagree
+  [PASS] T0 n_0 independent of lambda                         0 strata vary
+  [PASS] Tref reference lambda reproduces stored n_+, n_0     0 strata differ
+
+  --- components and their boundaries (first 0 of 193) ---
+    ... 193 more components (use --show-components)
+    UNSATURATED components: K83(2/3), K85(2/3), K105(2/3), K107(2/3), K112(1/3), K113(1/3), K120(1/3), K121(0/3), K127(0/3), K128(0/3), K129(0/3), K130(0/3), K134(2/3), K135(0/3), K136(0/3), K137(0/3), K138(0/3), K139(0/3), K140(0/3), K141(0/3)
+
+  component census (b = #blocks of the generic pattern):
+    b=3  dim=0  count=50   P_t == (1+t^2)^0: 50   P_t != (1+t^2)^0: 0
+    b=4  dim=1  count=143  P_t == (1+t^2)^1: 143   P_t != (1+t^2)^1: 0
+
+  BB-assembled P_t = 11 + 22t^2 + 66t^4 + 91t^6 + 198t^8 + 170t^10 + 201t^12 + 153t^14 + 197t^16 + 199t^18 + 339t^20 + 247t^22 + 185t^24 + 97t^26 + 34t^28 + 12t^30 + 11t^32 + 13t^34 + 51t^36 + 64t^38 + 160t^40 + 131t^42 + 145t^44 + 124t^46 + 83t^48 + 124t^50 + 79t^52 + 52t^54 + 19t^56 + 9t^58 + 2t^60 + 2t^62   chi=3291  palindromic=False
+  old/raw      P_t = 11 + 22t^2 + 66t^4 + 94t^6 + 204t^8 + 203t^10 + 261t^12 + 261t^14 + 305t^16 + 253t^18 + 369t^20 + 256t^22 + 191t^24 + 102t^26 + 55t^28 + 33t^30 + 17t^32 + 16t^34 + 51t^36 + 64t^38 + 160t^40 + 133t^42 + 149t^44 + 141t^46 + 115t^48 + 199t^50 + 157t^52 + 86t^54 + 37t^56 + 14t^58 + 5t^60 + 1t^62   chi=4031  palindromic=False
+  old/raw is lambda-independent: False  (19/20 disagree)
+      e.g. lambda=(48, -11) -> 2t^2 + 7t^4 + 27t^6 + 70t^8 + 146t^10 + 230t^12 + 279t^14 + 220t^16 + 216t^18 + 128t^20 + 183t^22 + 246t^24 + 349t^26 + 352t^28 + 172t^30 + 60t^32 + 16t^34 + 8t^36 + 36t^38 + 72t^40 + 182t^42 + 262t^44 + 338t^46 + 271t^48 + 122t^50 + 33t^52 + 4t^54
+==========================================================================
+VERDICT: SOME TEST FAILED

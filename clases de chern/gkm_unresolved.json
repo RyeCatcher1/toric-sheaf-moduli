@@ -1,0 +1,1102 @@
+[
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 4,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 2,
+  "chambers_used": 0,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   3,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   4,
+   3
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   3,
+   4,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 11
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 10
+ },
+ {
+  "surface": "dP6",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "H": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "c1": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "n_fixed": 8,
+  "completions": 4,
+  "survivors": 1,
+  "distinct_KC_before": 2,
+  "distinct_KC_after": 1,
+  "chambers_used": 1,
+  "n_chambers": 10
+ }
+]

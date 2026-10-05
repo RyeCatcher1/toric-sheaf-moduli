@@ -1,0 +1,572 @@
+[
+ {
+  "surface": "P2",
+  "H": [
+   1
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "dim": 4,
+  "status": "PASS",
+  "loci": 9,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 9,
+  "skipped": 0,
+  "P_t": "1 + 2t^2 + 3t^4 + 2t^6 + 1t^8",
+  "chi": 9,
+  "raw_P_t": "1 + 2t^2 + 3t^4 + 2t^6 + 1t^8",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "P2",
+  "H": [
+   3
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "dim": 4,
+  "status": "PASS",
+  "loci": 9,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 9,
+  "skipped": 0,
+  "P_t": "1 + 2t^2 + 3t^4 + 2t^6 + 1t^8",
+  "chi": 9,
+  "raw_P_t": "1 + 2t^2 + 3t^4 + 2t^6 + 1t^8",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "chi": 4,
+  "raw_P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F0",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "chi": 4,
+  "raw_P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 2,
+  "status": "PASS",
+  "loci": 3,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 3,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4",
+  "chi": 3,
+  "raw_P_t": "1 + 1t^2 + 1t^4",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 4,
+  "status": "PASS",
+  "loci": 13,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 13,
+  "skipped": 0,
+  "P_t": "1 + 3t^2 + 5t^4 + 3t^6 + 1t^8",
+  "chi": 13,
+  "raw_P_t": "1 + 3t^2 + 5t^4 + 3t^6 + 1t^8",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 2,
+  "status": "PASS",
+  "loci": 3,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 3,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4",
+  "chi": 3,
+  "raw_P_t": "1 + 1t^2 + 1t^4",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 4,
+  "status": "PASS",
+  "loci": 5,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 5,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4 + 1t^6 + 1t^8",
+  "chi": 5,
+  "raw_P_t": "1 + 1t^2 + 1t^4 + 1t^6 + 1t^8",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F1",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "chi": 4,
+  "raw_P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   1,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "dim": 3,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "chi": 4,
+  "raw_P_t": "1 + 1t^2 + 1t^4 + 1t^6",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   1,
+   2
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 1,
+  "status": "PASS",
+  "loci": 2,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 2,
+  "skipped": 0,
+  "P_t": "1 + 1t^2",
+  "chi": 2,
+  "raw_P_t": "1 + 1t^2",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "F2",
+  "H": [
+   2,
+   1
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 1,
+  "status": "empty"
+ },
+ {
+  "surface": "dP7",
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "dim": 2,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 2t^2 + 1t^4",
+  "chi": 4,
+  "raw_P_t": "1 + 2t^2 + 1t^4",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "dP7",
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "dim": 2,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 2t^2 + 1t^4",
+  "chi": 4,
+  "raw_P_t": "1 + 2t^2 + 1t^4",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "dP7",
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "dim": 2,
+  "status": "PASS",
+  "loci": 4,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 4,
+  "skipped": 0,
+  "P_t": "1 + 2t^2 + 1t^4",
+  "chi": 4,
+  "raw_P_t": "1 + 2t^2 + 1t^4",
+  "raw_palindromic": true,
+  "fails": []
+ },
+ {
+  "surface": "dP7",
+  "H": [
+   2,
+   3,
+   2
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "dim": 4,
+  "status": "PASS",
+  "loci": 18,
+  "max_delta": 3,
+  "comps": 0,
+  "isolated": 18,
+  "skipped": 0,
+  "P_t": "1 + 4t^2 + 8t^4 + 4t^6 + 1t^8",
+  "chi": 18,
+  "raw_P_t": "1 + 4t^2 + 8t^4 + 4t^6 + 1t^8",
+  "raw_palindromic": true,
+  "fails": []
+ }
+]

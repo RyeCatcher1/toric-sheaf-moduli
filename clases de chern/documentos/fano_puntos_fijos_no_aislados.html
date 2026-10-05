@@ -1,0 +1,339 @@
+<title>Fano con puntos fijos no aislados</title>
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['\\(', '\\)'], ['$', '$']],
+      displayMath: [['\\[', '\\]'], ['$$', '$$']],
+      processEscapes: true,
+      macros: {
+        Ext: '\\operatorname{Ext}',
+        Hom: '\\operatorname{Hom}',
+        rk: '\\operatorname{rk}',
+        deg: '\\operatorname{deg}'
+      }
+    },
+    options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'] },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js" id="MathJax-script" async></script>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+
+<style>
+  :root {
+    --ink:        #171a21;
+    --ink-soft:   #4d5666;
+    --ink-faint:  #8b93a3;
+    --paper:      #fbfbfd;
+    --panel:      #f1f3f8;
+    --rule:       #dce0ea;
+    --green:      #0d6e5c;
+    --rust:       #a93f2b;
+    --blue:       #35418c;
+
+    --serif: 'Source Serif 4', 'Iowan Old Style', Georgia, serif;
+    --sans:  'IBM Plex Sans', system-ui, sans-serif;
+    --mono:  'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e6e9f0; --ink-soft: #a8b0c0; --ink-faint: #6e7686;
+      --paper: #14161c; --panel: #1d2029; --rule: #2c313d;
+      --green: #5fc4ac; --rust: #e08c76; --blue: #8f9bdd;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #e6e9f0; --ink-soft: #a8b0c0; --ink-faint: #6e7686;
+    --paper: #14161c; --panel: #1d2029; --rule: #2c313d;
+    --green: #5fc4ac; --rust: #e08c76; --blue: #8f9bdd;
+  }
+
+  body {
+    background: var(--paper); color: var(--ink);
+    font-family: var(--serif); font-size: 17px; line-height: 1.62; margin: 0;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding-inline: 20px; padding-block: 3.5rem 6rem; }
+
+  header { margin-bottom: 3rem; }
+  .eyebrow {
+    font-family: var(--sans); font-size: .72rem; font-weight: 600;
+    letter-spacing: .13em; text-transform: uppercase; color: var(--green);
+    margin: 0 0 .9rem;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.8rem); font-weight: 600; line-height: 1.12;
+    letter-spacing: -.02em; margin: 0 0 1rem; text-wrap: balance;
+  }
+  .standfirst { font-size: 1.12rem; color: var(--ink-soft); margin: 0; text-wrap: pretty; }
+
+  section { margin-top: 3.2rem; }
+  h2 {
+    font-family: var(--sans); font-size: 1.16rem; font-weight: 600;
+    letter-spacing: -.01em; margin: 0 0 1.1rem; padding-bottom: .5rem;
+    border-bottom: 1px solid var(--rule); text-wrap: balance;
+  }
+  h2 .num {
+    font-family: var(--mono); font-size: .82em; font-weight: 400;
+    color: var(--ink-faint); margin-right: .7em;
+  }
+  h3 {
+    font-family: var(--sans); font-size: .95rem; font-weight: 600;
+    color: var(--ink-soft); margin: 2rem 0 .7rem;
+  }
+  p { margin: 0 0 1.1rem; }
+  ul, ol { margin: 0 0 1.1rem; padding-left: 1.3rem; }
+  li { margin-bottom: .55rem; }
+  code {
+    font-family: var(--mono); font-size: .85em; background: var(--panel);
+    padding: .1em .35em; border-radius: 3px;
+  }
+  a { color: var(--green); }
+
+  .box {
+    background: var(--panel); border-left: 3px solid var(--green);
+    padding: 1.15rem 1.35rem; margin: 1.6rem 0; border-radius: 0 4px 4px 0;
+  }
+  .box.warn  { border-left-color: var(--rust); }
+  .box.aside { border-left-color: var(--ink-faint); }
+  .box .label {
+    font-family: var(--sans); font-size: .7rem; font-weight: 600;
+    letter-spacing: .1em; text-transform: uppercase; color: var(--green);
+    display: block; margin-bottom: .55rem;
+  }
+  .box.warn  .label { color: var(--rust); }
+  .box.aside .label { color: var(--ink-faint); }
+  .box p:last-child, .box ul:last-child { margin-bottom: 0; }
+
+  .tablewrap { overflow-x: auto; margin: 1.5rem 0; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td {
+    text-align: left; padding: .55rem .8rem;
+    border-bottom: 1px solid var(--rule); vertical-align: top;
+  }
+  th {
+    font-family: var(--sans); font-size: .74rem; font-weight: 600;
+    letter-spacing: .07em; text-transform: uppercase; color: var(--ink-faint);
+  }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1.6rem 0; }
+  @media (max-width: 620px) { .split { grid-template-columns: 1fr; } }
+  .card {
+    border: 1px solid var(--rule); border-radius: 5px; padding: 1.1rem 1.2rem;
+    background: var(--paper);
+  }
+  .card h4 {
+    font-family: var(--sans); font-size: .82rem; font-weight: 600;
+    text-transform: uppercase; letter-spacing: .08em; margin: 0 0 .7rem;
+  }
+  .card.good h4 { color: var(--green); }
+  .card.bad  h4 { color: var(--rust); }
+  .card p:last-child { margin-bottom: 0; }
+
+  mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+  footer {
+    margin-top: 4rem; padding-top: 1.3rem; border-top: 1px solid var(--rule);
+    font-family: var(--sans); font-size: .8rem; color: var(--ink-faint);
+  }
+</style>
+
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Moduli de haces de rango 2 sobre superficies tóricas</p>
+  <h1>Fano con puntos fijos no aislados</h1>
+  <p class="standfirst">Cuando el locus fijo tiene una componente de dimensión positiva, decidir si \(-K_M\) es amplio deja de reducirse al grafo GKM. Lo que falta es un número por componente, y los pesos no lo contienen. Aquí está qué es, por qué los pesos no bastan, y un ejemplo en \(\mathbb{P}^n\) donde se ve todo explícito.</p>
+</header>
+
+<section>
+  <h2><span class="num">1</span>Qué hay que verificar, exactamente</h2>
+
+  <p>\(M\) es Fano si y solo si \(-K_M\) es amplio, y por el criterio de Nakai–Moishezon sobre una variedad con acción de toro basta controlar las curvas. Las curvas se parten en dos familias, y son de naturaleza distinta:</p>
+
+  <div class="split">
+    <div class="card">
+      <h4>Aristas GKM</h4>
+      <p>Curvas \(T\)-invariantes que unen dos <strong>puntos fijos aislados</strong>. Son \(\mathbb{P}^1\) y el grafo GKM da \(K_M\cdot C\) para cada una, a partir de los pesos. Esto es lo que ya sabíamos hacer.</p>
+    </div>
+    <div class="card">
+      <h4>Curvas dentro de \(F\)</h4>
+      <p>Si una componente fija \(F\) tiene dimensión positiva, contiene curvas. Para ellas hace falta que \(-K_M|_F\) sea amplio <em>como fibrado sobre \(F\)</em>. Esto es lo que faltaba.</p>
+    </div>
+  </div>
+
+  <p>Para \(F\) una curva, «\(-K_M|_F\) amplio» es simplemente \(\deg(-K_M|_F)>0\). Así que todo el problema se reduce a calcular un entero por componente.</p>
+</section>
+
+<section>
+  <h2><span class="num">2</span>La identidad de la que sale todo</h2>
+
+  <p>\(T\) fija \(F\) punto a punto, luego actúa trivialmente en \(T_F\) y la sucesión normal escinde \(T\)-equivariantemente:</p>
+
+  \[T_M|_F \;=\; T_F\ \oplus\ N_F.\]
+
+  <p>Tomando determinantes,</p>
+
+  \[-K_M|_F \;=\; \det T_M|_F \;=\; \det T_F\otimes\det N_F \;=\; -K_F\otimes\det N_F,\]
+
+  <p>y para \(F\) una curva de género \(g\):</p>
+
+  <div class="box">
+    <span class="label">El criterio</span>
+    \[\boxed{\ \deg\big(-K_M|_F\big)\;=\;(2-2g)\;+\;\deg c_1(N_F)\ }\]
+    <p>y \(-K_M\) es amplio sobre \(F\) exactamente cuando ese número es positivo.</p>
+  </div>
+
+  <p>Para \(F\cong\mathbb{P}^1\) queda \(\deg(-K_M|_F)=2+\deg c_1(N_F)\). O sea: <strong>toda la pregunta es cuánto vale \(\deg c_1(N_F)\)</strong>.</p>
+</section>
+
+<section>
+  <h2><span class="num">3</span>Por qué los pesos no bastan</h2>
+
+  <p>El normal se descompone en piezas isotípicas, \(N_F=\bigoplus_\chi N_\chi\), y los pesos no nulos de \(\Ext^1\) en \(F\) dan exactamente los caracteres \(\chi\) y sus multiplicidades \(\rk N_\chi\). Eso es real y es útil. Pero</p>
+
+  \[\deg c_1(N_F)=\sum_\chi \deg c_1(N_\chi)\]
+
+  <p>y los \(\deg c_1(N_\chi)\) <strong>no están</strong> en la tabla de pesos. El carácter dice cómo actúa \(T\) en la <em>fibra</em>; el grado dice cuánto se retuerce el fibrado <em>a lo largo</em> de \(F\). Son datos independientes.</p>
+
+  <div class="box warn">
+    <span class="label">Y la lectura ingenua siempre miente en la misma dirección</span>
+    <p>Si uno toma \(e^T(N_F)=\prod_\chi\chi^{r_\chi}\) —es decir, trata las clases de Chern de \(N_\chi\) como nulas— está poniendo \(\deg c_1(N_F)=0\), y entonces</p>
+    \[\deg(-K_M|_F)=2-2g,\]
+    <p>que para una \(F\) racional da <strong>2, siempre, en todos los casos</strong>. O sea que la lectura ingenua dice «amplio» de forma automática, sin mirar nada. No es que sea imprecisa: es que no puede dar nunca otra respuesta.</p>
+  </div>
+</section>
+
+<section>
+  <h2><span class="num">4</span>\(\mathbb{P}^n\), completamente explícito</h2>
+
+  <p>Sea \(\mathbb{C}^*\) actuando en \(\mathbb{P}^n\) con peso \(0\) en \(x_0,\dots,x_a\) y peso \(1\) en \(x_{a+1},\dots,x_n\), con \(a+b+1=n\). El locus fijo son dos subespacios lineales disjuntos:</p>
+
+  \[(\mathbb{P}^n)^{\mathbb{C}^*}=\mathbb{P}^a\ \sqcup\ \mathbb{P}^b .\]
+
+  <h3>El normal, calculado</h3>
+
+  <p>Escribamos \(\mathbb{C}^{n+1}=V_0\oplus V_1\) con \(V_0=\langle e_0,\dots,e_a\rangle\) de peso 0 y \(V_1\) de peso 1. Sobre \(\mathbb{P}^a\) la recta tautológica \(\mathcal{O}(-1)\) vive en \(V_0\), de peso 0, y</p>
+
+  \[T_{\mathbb{P}^n}\big|_{\mathbb{P}^a}=\Hom\big(\mathcal{O}(-1),\ \mathbb{C}^{n+1}/\mathcal{O}(-1)\big)
+  =\underbrace{\Hom\big(\mathcal{O}(-1),V_0/\mathcal{O}(-1)\big)}_{T_{\mathbb{P}^a},\ \text{peso }0}
+  \ \oplus\ \underbrace{\Hom\big(\mathcal{O}(-1),V_1\big)}_{\text{peso }1}.\]
+
+  <p>La segunda pieza es el normal:</p>
+
+  \[N_{\mathbb{P}^a}=\mathcal{O}(1)^{\oplus(b+1)},\qquad \text{un solo carácter }\chi=1\text{ con multiplicidad }b+1.\]
+
+  <div class="box">
+    <span class="label">Aquí se ve la separación de los dos datos</span>
+    <p>La tabla de pesos en \(\mathbb{P}^a\) dice: <em>«el carácter \(1\), con multiplicidad \(b+1\)»</em>. Y eso es todo lo que dice.</p>
+    <p>Lo que no dice, y es lo que hace falta: \(\det N_{\mathbb{P}^a}=\mathcal{O}(b+1)\), de grado \(b+1\).</p>
+  </div>
+
+  <h3>El criterio, comprobado</h3>
+
+  <p>Para \(a=1\), o sea \(F=\mathbb{P}^a\) una recta con \(g=0\):</p>
+
+  \[\deg(-K_{\mathbb{P}^n}|_F)=(2-2g)+\deg c_1(N_F)=2+(b+1)=n+1,\]
+
+  <p>que es exactamente lo correcto, porque \(-K_{\mathbb{P}^n}=\mathcal{O}(n+1)\) y una recta tiene grado 1. Y es positivo, luego amplio — como debe ser, \(\mathbb{P}^n\) es Fano.</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th></th><th class="num">\(\deg c_1(N_F)\)</th><th class="num">\((2-2g)+\deg c_1(N_F)\)</th><th class="num">\(-K_{\mathbb{P}^n}\cdot F\)</th><th></th></tr></thead>
+    <tbody>
+      <tr><td>\(\mathbb{P}^2\), pesos \((0,0,1)\)</td><td class="num">1</td><td class="num">3</td><td class="num">3</td><td style="color:var(--green)">coincide</td></tr>
+      <tr><td>\(\mathbb{P}^3\), pesos \((0,0,1,1)\)</td><td class="num">2</td><td class="num">4</td><td class="num">4</td><td style="color:var(--green)">coincide</td></tr>
+      <tr><td>\(\mathbb{P}^5\), pesos \((0,0,1,1,1,1)\)</td><td class="num">4</td><td class="num">6</td><td class="num">6</td><td style="color:var(--green)">coincide</td></tr>
+      <tr><td><em>lectura ingenua (pesos solos)</em></td><td class="num">0</td><td class="num">2</td><td class="num">—</td><td style="color:var(--rust)">siempre 2, siempre mal</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>En \(\mathbb{P}^n\) la lectura ingenua da 2, que es positivo, así que <em>acierta el veredicto</em> «amplio» por casualidad — pero con el número equivocado. Eso es lo peligroso: parece funcionar.</p>
+
+  <h3>Y la localización lo confirma</h3>
+
+  <p>Con los grados correctos, la fórmula de Atiyah–Bott con componentes de dimensión 1 da el volumen exacto, y es independiente de \(\xi\):</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th></th><th>locus fijo</th><th class="num">\((-K)^n\) calculado</th><th class="num">esperado</th></tr></thead>
+    <tbody>
+      <tr><td>\(\mathbb{P}^2\), pesos \((0,0,1)\)</td><td>\(\mathbb{P}^1\sqcup\text{pt}\)</td><td class="num">9</td><td class="num">\(3^2=9\)</td></tr>
+      <tr><td>\(\mathbb{P}^3\), pesos \((0,0,1,1)\)</td><td>dos rectas</td><td class="num">64</td><td class="num">\(4^3=64\)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <p>Comprobado para \(\xi=1,2,-3,5,7\) en ambos casos. Con \(\deg c_1(N)=0\) en lugar del valor correcto, \(\mathbb{P}^3\) daría \(48\) en vez de \(64\).</p>
+</section>
+
+<section>
+  <h2><span class="num">5</span>Cómo se recupera \(\deg c_1(N_\chi)\)</h2>
+
+  <p>Para \(\dim F=1\) las clases de Chern altas se anulan, así que falta <strong>un entero por carácter distinto</strong>, y la contribución de \(F\) a la localización es <em>afín</em> en esos enteros. Eso permite despejarlos con dos familias de ecuaciones lineales exactas:</p>
+
+  <ol>
+    <li><strong>La suma de localización no puede depender de \(\xi\).</strong> Es un número. Imponer \(\text{Total}(\xi_i)=\text{Total}(\xi_0)\) para varios \(\xi\) genéricos da ecuaciones lineales en los \(d_\chi\).</li>
+    <li><strong>\(\int_M c_1c_2=24\,\chi(\mathcal{O}_M)=24\)</strong> en dimensión 3. Es <em>inhomogénea</em>, y hace falta: cuando una componente tiene un solo carácter normal su contribución ya es homogénea de grado 0 en \(\xi\) y la primera familia no dice nada de ella. \(\mathbb{P}^3\) con pesos \((0,0,1,1)\) es justo ese caso.</li>
+  </ol>
+
+  <div class="box aside">
+    <span class="label">\(\chi(\mathcal{O}_M)=1\)</span>
+    <p>Solo interviene la primera columna del diamante de Hodge, porque esa columna <em>es</em> \(\chi(\mathcal{O}_M)\):</p>
+    \[\chi(\mathcal{O}_M)=\sum_q(-1)^q\dim H^q(M,\mathcal{O}_M)=\sum_q(-1)^q h^{0,q}.\]
+    <p>Por la descomposición motívica de Białynicki–Birula, \(h^{p,q}(M)=\bigoplus_\alpha h^{p-n_+(\alpha),\,q-n_+(\alpha)}(F_\alpha)\). Con \(p=0\) la condición \(-n_+(\alpha)\ge0\) fuerza \(n_+(\alpha)=0\), así que solo sobrevive la componente fuente, que es un punto, una \(\mathbb{P}^1\) o un espacio de polígonos.</p>
+    <p>Y para esos basta un argumento corto: los \(h^{0,i}\) son invariantes birracionales de variedades lisas proyectivas, y los espacios de polígonos son racionales, así que \(h^{0,i}=0\) para \(i>0\). Por tanto \(h^{0,q}(M)=0\) para \(q>0\), y \(\chi(\mathcal{O}_M)=1\).</p>
+    <p>La tateidad completa —\(h^{p,q}=0\) para todo \(p\neq q\), que se obtiene de la sobreyectividad de Kirwan \(H^*_{\mathrm{PGL}_2}((\mathbb{P}^1)^b;\mathbb{Q})\twoheadrightarrow H^*(M_w;\mathbb{Q})\)— es <em>más</em> de lo que hace falta aquí. Cumple otro papel: garantiza que no hay cohomología impar, que es lo que hace limpia la aditividad de Białynicki–Birula.</p>
+  </div>
+
+  <p>El control de que esto no es circular: resolver usando <em>solo</em> la independencia de \(\xi\) y después <strong>predecir</strong> \(\int c_1c_2\). Si sale 24 sin haberlo impuesto, y los \(d_\chi\) salen enteros sin haberlo pedido, es confirmación real.</p>
+</section>
+
+<section>
+  <h2><span class="num">6</span>Qué sale en nuestros moduli</h2>
+
+  <p>Aplicado a \(M(2,c_1,c_2)\) sobre superficies tóricas, con las componentes fijas de dimensión 1 que aparecen:</p>
+
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>tipo de componente</th><th class="num">\(\deg c_1(N_F)\)</th><th class="num">\(\deg(-K_M|_F)\)</th><th>consecuencia</th></tr></thead>
+    <tbody>
+      <tr><td>recta de Hecke</td><td class="num">\(-2\)</td><td class="num">\(0\)</td><td style="color:var(--rust)"><strong>no amplio: el moduli NO es Fano</strong></td></tr>
+      <tr><td>polígono \(b=4\)</td><td class="num">\(0\)</td><td class="num">\(2\)</td><td style="color:var(--green)">amplio: no obstruye</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="box warn">
+    <span class="label">La trampa no es hipotética: la habríamos pisado</span>
+    <p>Las rectas de Hecke dan \(\deg(-K_M|_F)=0\) exactamente. No es negativo — es el caso frontera, y basta para que \(-K_M\) no sea amplio. La lectura ingenua de los pesos habría dado \(2>0\) y habría declarado esos moduli Fano.</p>
+    <p>Y ese valor \(0\) está confirmado por una vía completamente independiente: el cálculo de Riemann–Roch–Grothendieck sobre la familia, que da \(K_M\cdot C=0\) directamente, sin pasar por los pesos. Es lo que cierra 70 de 369 componentes.</p>
+  </div>
+
+  <p>Para los polígonos \(b=4\), \(\deg c_1(N_F)=0\) en los 26 casos examinados, sin contraejemplo. El tipo de escisión sí cambia al cruzar paredes —\(\mathcal{O}\oplus\mathcal{O}\) contra \(\mathcal{O}(1)\oplus\mathcal{O}(-1)\)— pero el grado total no, que es la firma de un flop.</p>
+</section>
+
+<section>
+  <h2><span class="num">7</span>El resumen operativo</h2>
+
+  <ul>
+    <li>Puntos fijos <strong>aislados</strong> \(\Rightarrow\) grafo GKM \(\Rightarrow\) \(K_M\cdot C\) por arista. Los pesos bastan.</li>
+    <li>Componente \(F\) de <strong>dimensión positiva</strong> \(\Rightarrow\) hace falta \(\deg(-K_M|_F)=(2-2g)+\deg c_1(N_F)\). Los pesos <em>no</em> bastan: dan los caracteres de \(N_F\), no sus grados.</li>
+    <li>Los grados se despejan por independencia de \(\xi\) más \(\int c_1c_2=24\), y se validan prediciendo esa misma ecuación sin imponerla.</li>
+    <li>El veredicto Fano necesita que <strong>todas</strong> las aristas den \(K_M\cdot C<0\) <strong>y</strong> todas las componentes den \(\deg(-K_M|_F)>0\).</li>
+  </ul>
+
+  <div class="box aside">
+    <span class="label">Lo que queda abierto</span>
+    <p>Componentes con \(\dim F\ge2\): ahí \(c_2(N_\chi)\) y superiores ya no se anulan y la contribución deja de ser afín en unos pocos enteros. Y \(\int c_1c_2=24\) es específica de dimensión 3; en otras dimensiones haría falta otra ecuación inhomogénea.</p>
+  </div>
+</section>
+
+<footer>
+  Criterio implementado en <code>normal_degrees.py</code> (<code>--validate</code> resuelve sin usar \(c_1c_2=24\) y luego lo predice). Barrido en <code>scan_curve_components.py</code>. Companion: «De estratos a componentes», sobre el cálculo de \(P_t\).
+</footer>
+
+</div>

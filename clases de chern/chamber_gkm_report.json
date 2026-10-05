@@ -1,0 +1,189 @@
+{
+ "rays": [
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   -1,
+   0
+  ],
+  [
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1
+  ]
+ ],
+ "c1": [
+  0,
+  1,
+  0
+ ],
+ "c2": 1,
+ "dim": 2,
+ "code": "2026-09-19 21:57",
+ "chambers": [
+  {
+   "H": [
+    2,
+    3,
+    2
+   ],
+   "n_fixed": 4,
+   "points": [
+    {
+     "name": "p0",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -1,
+      -2,
+      -1
+     ],
+     "Delta": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "pattern": "(frozenset({0, 4}), frozenset({1, 2}), frozenset({3}))",
+     "weights": [
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "n_plus": 0,
+     "n_zero": 0,
+     "n_free": 0
+    },
+    {
+     "name": "p1",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -1,
+      -2,
+      -1
+     ],
+     "Delta": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "pattern": "(frozenset({0}), frozenset({1, 2}), frozenset({3, 4}))",
+     "weights": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "n_plus": 1,
+     "n_zero": 0,
+     "n_free": 0
+    },
+    {
+     "name": "p2",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -1,
+      -2,
+      -1
+     ],
+     "Delta": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "pattern": "(frozenset({0, 4}), frozenset({1}), frozenset({2, 3}))",
+     "weights": [
+      [
+       0,
+       1
+      ],
+      [
+       -1,
+       0
+      ]
+     ],
+     "n_plus": 1,
+     "n_zero": 0,
+     "n_free": 0
+    },
+    {
+     "name": "p3",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -1,
+      -2,
+      -1
+     ],
+     "Delta": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "pattern": "(frozenset({0}), frozenset({1}), frozenset({2, 3, 4}))",
+     "weights": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     "n_plus": 2,
+     "n_zero": 0,
+     "n_free": 0
+    }
+   ],
+   "P_t": "1 + 2t^2 + 1t^4",
+   "chi": 4,
+   "palindromic": true,
+   "n_components": 0,
+   "isolated": 4,
+   "volume": "8",
+   "rho": 2,
+   "n_completions": 1,
+   "forced": true,
+   "gkm": "forzado",
+   "KC": {
+    "-2": 4
+   },
+   "fano": true,
+   "index": 2,
+   "n_edges": 4,
+   "n_walls": 0
+  }
+ ]
+}

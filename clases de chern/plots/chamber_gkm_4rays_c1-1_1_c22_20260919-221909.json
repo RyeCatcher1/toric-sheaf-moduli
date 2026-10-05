@@ -1,0 +1,160 @@
+{
+ "rays": [
+  [
+   1,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   -1,
+   1
+  ],
+  [
+   0,
+   -1
+  ]
+ ],
+ "c1": [
+  1,
+  1
+ ],
+ "c2": 2,
+ "dim": 2,
+ "code": "2026-09-19 22:19",
+ "chambers": [
+  {
+   "H": [
+    1,
+    1
+   ],
+   "n_fixed": 3,
+   "points": [
+    {
+     "name": "p0",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -2,
+      -1
+     ],
+     "Delta": [
+      1,
+      0,
+      2,
+      1
+     ],
+     "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}))",
+     "weights": [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     "n_plus": 1,
+     "n_zero": 0,
+     "n_free": 0
+    },
+    {
+     "name": "p1",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -1,
+      -1
+     ],
+     "Delta": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "pattern": "(frozenset({0}), frozenset({1}), frozenset({2}))",
+     "weights": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "n_plus": 2,
+     "n_zero": 0,
+     "n_free": 0
+    },
+    {
+     "name": "p2",
+     "d": 0,
+     "A": [
+      0,
+      0,
+      -2,
+      -1
+     ],
+     "Delta": [
+      2,
+      0,
+      1,
+      1
+     ],
+     "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}))",
+     "weights": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       -1
+      ]
+     ],
+     "n_plus": 0,
+     "n_zero": 0,
+     "n_free": 0
+    }
+   ],
+   "P_t": "1 + 1t^2 + 1t^4",
+   "chi": 3,
+   "palindromic": true,
+   "n_components": 0,
+   "isolated": 3,
+   "volume": "9",
+   "rho": 1,
+   "n_completions": 1,
+   "forced": true,
+   "gkm": "forzado",
+   "KC": {
+    "-3": 3
+   },
+   "fano": true,
+   "index": 3,
+   "n_edges": 3,
+   "n_walls": 1
+  },
+  {
+   "H": [
+    3,
+    1
+   ],
+   "n_fixed": 0,
+   "points": [],
+   "P_t": "0",
+   "chi": 0,
+   "palindromic": true,
+   "n_components": 0,
+   "isolated": 0,
+   "gkm": "moduli vac\u00edo",
+   "n_walls": 1
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+﻿Cone 0: rays (1, 0),(0, 1) -> dual (1, 0),(0, 1) -> denom monos (-1, 0),(0, -1)
+Cone 1: rays (0, 1),(-1, 0) -> dual (0, -1),(1, 0) -> denom monos (0, 1),(-1, 0)
+Cone 2: rays (-1, 0),(0, -1) -> dual (-1, 0),(0, -1) -> denom monos (1, 0),(0, 1)
+Cone 3: rays (0, -1),(1, 0) -> dual (0, 1),(-1, 0) -> denom monos (0, -1),(1, 0)

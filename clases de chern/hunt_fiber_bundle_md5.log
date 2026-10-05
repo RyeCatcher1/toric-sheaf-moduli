@@ -1,0 +1,44 @@
+targets (b, n_free): [(4, 1), (3, 2), (4, 2)]   rays 3-5   dim M <= 10   budget 1500s
+
+phase 1: candidates (no Ext^1)
+  186 (surface, H, c1) probes planned over 25 surfaces
+  [phase 1 probes] 0/186 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [phase 1 probes] 41/186 ( 22.0%)  elapsed 16s  ETA 56s  (2.61/s)  candidates so far: 0
+  [phase 1 probes] 47/186 ( 25.3%)  elapsed 32s  ETA 1m34s  (1.49/s)  candidates so far: 0
+  [phase 1 probes] 53/186 ( 28.5%)  elapsed 48s  ETA 2m01s  (1.10/s)  candidates so far: 0
+  [phase 1 probes] 60/186 ( 32.3%)  elapsed 1m05s  ETA 2m17s  (0.92/s)  candidates so far: 0
+  [phase 1 probes] 66/186 ( 35.5%)  elapsed 1m23s  ETA 2m30s  (0.80/s)  candidates so far: 0
+  [phase 1 probes] 71/186 ( 38.2%)  elapsed 1m40s  ETA 2m42s  (0.71/s)  candidates so far: 0
+  [phase 1 probes] 76/186 ( 40.9%)  elapsed 1m58s  ETA 2m51s  (0.64/s)  candidates so far: 0
+  [phase 1 probes] 81/186 ( 43.5%)  elapsed 2m17s  ETA 2m57s  (0.59/s)  candidates so far: 0
+  [phase 1 probes] 86/186 ( 46.2%)  elapsed 2m35s  ETA 3m01s  (0.55/s)  candidates so far: 0
+  [phase 1 probes] 90/186 ( 48.4%)  elapsed 2m51s  ETA 3m02s  (0.53/s)  candidates so far: 0
+  [phase 1 probes] 94/186 ( 50.5%)  elapsed 3m06s  ETA 3m02s  (0.50/s)  candidates so far: 0
+  [phase 1 probes] 99/186 ( 53.2%)  elapsed 3m25s  ETA 3m00s  (0.48/s)  candidates so far: 0
+  [phase 1 probes] 103/186 ( 55.4%)  elapsed 3m40s  ETA 2m57s  (0.47/s)  candidates so far: 0
+  [phase 1 probes] 107/186 ( 57.5%)  elapsed 3m56s  ETA 2m54s  (0.45/s)  candidates so far: 0
+  [phase 1 probes] 112/186 ( 60.2%)  elapsed 4m14s  ETA 2m48s  (0.44/s)  candidates so far: 0
+  [phase 1 probes] 116/186 ( 62.4%)  elapsed 4m29s  ETA 2m42s  (0.43/s)  candidates so far: 0
+  [phase 1 probes] 120/186 ( 64.5%)  elapsed 4m45s  ETA 2m37s  (0.42/s)  candidates so far: 0
+  [phase 1 probes] 125/186 ( 67.2%)  elapsed 5m03s  ETA 2m28s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 131/186 ( 70.4%)  elapsed 5m20s  ETA 2m14s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 137/186 ( 73.7%)  elapsed 5m36s  ETA 2m00s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 143/186 ( 76.9%)  elapsed 5m52s  ETA 1m46s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 149/186 ( 80.1%)  elapsed 6m07s  ETA 1m31s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 155/186 ( 83.3%)  elapsed 6m25s  ETA 1m17s  (0.40/s)  candidates so far: 0
+  [phase 1 probes] 160/186 ( 86.0%)  elapsed 6m42s  ETA 1m05s  (0.40/s)  candidates so far: 0
+  [phase 1 probes] 167/186 ( 89.8%)  elapsed 6m58s  ETA 48s  (0.40/s)  candidates so far: 0
+  [phase 1 probes] 177/186 ( 95.2%)  elapsed 7m14s  ETA 22s  (0.41/s)  candidates so far: 0
+  [phase 1 probes] 183/186 ( 98.4%)  elapsed 7m30s  ETA 7s  (0.41/s)  candidates so far: 0
+  186 probes, 0 candidates  (459s)
+
+phase 2: Ext^1 in increasing dim M
+  [phase 2 candidates] 0 done  elapsed 0s
+  [phase 2 candidates] 0 done  elapsed 0s  done
+
+==============================================================================
+  target A      b=4 n_free=1 : not found
+  target B      b=3 n_free=2 : not found
+  target C      b=4 n_free=2 : not found
+  Ext^1 computed on 0 strata (0 generic, 0 boundary)   total 459s
+  wrote hunt_fiber_bundle.json

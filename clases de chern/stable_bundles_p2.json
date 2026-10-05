@@ -1,0 +1,2214 @@
+{
+  "c1": -1,
+  "max_delta": 40,
+  "total_found_in_range": 162,
+  "search_time_seconds": 1372.63,
+  "by_c2": {
+    "1": {
+      "count": 1,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -1
+          ],
+          "deltas": [
+            1,
+            1,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "2": {
+      "count": 3,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -2
+          ],
+          "deltas": [
+            1,
+            2,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -2
+          ],
+          "deltas": [
+            2,
+            1,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -2
+          ],
+          "deltas": [
+            2,
+            2,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "3": {
+      "count": 3,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            1,
+            3,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            3,
+            1,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            3,
+            3,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "4": {
+      "count": 6,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            1,
+            4,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            2,
+            2,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            2,
+            3,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -3
+          ],
+          "deltas": [
+            3,
+            2,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            4,
+            1,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            4,
+            4,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "5": {
+      "count": 3,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            1,
+            5,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            5,
+            1,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            5,
+            5,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "6": {
+      "count": 9,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            1,
+            6,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            2,
+            3,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            2,
+            4,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            3,
+            2,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            3,
+            4,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            4,
+            2,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            4,
+            3,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            1,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            6,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "7": {
+      "count": 4,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            1,
+            7,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -4
+          ],
+          "deltas": [
+            3,
+            3,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            1,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            7,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "8": {
+      "count": 9,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            1,
+            8,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            2,
+            4,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            2,
+            5,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            4,
+            2,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            4,
+            5,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            5,
+            2,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            5,
+            4,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            1,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            8,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "9": {
+      "count": 6,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            1,
+            9,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            3,
+            3,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            3,
+            5,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            5,
+            3,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            9,
+            1,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            9,
+            9,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "10": {
+      "count": 12,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            1,
+            10,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            2,
+            5,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            2,
+            6,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            3,
+            4,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            4,
+            3,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -5
+          ],
+          "deltas": [
+            4,
+            4,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            5,
+            2,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            5,
+            6,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            2,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            5,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            10,
+            1,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            10,
+            10,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "11": {
+      "count": 3,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            1,
+            11,
+            11
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            11,
+            1,
+            11
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            11,
+            11,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "12": {
+      "count": 15,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -12
+          ],
+          "deltas": [
+            1,
+            12,
+            12
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            2,
+            6,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            2,
+            7,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            3,
+            4,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            3,
+            6,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            4,
+            3,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            4,
+            6,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            2,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            3,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            6,
+            4,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            7,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            2,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            6,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -12
+          ],
+          "deltas": [
+            12,
+            1,
+            12
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -12
+          ],
+          "deltas": [
+            12,
+            12,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "13": {
+      "count": 6,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -13
+          ],
+          "deltas": [
+            1,
+            13,
+            13
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            3,
+            5,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            5,
+            3,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            5,
+            5,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -13
+          ],
+          "deltas": [
+            13,
+            1,
+            13
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -13
+          ],
+          "deltas": [
+            13,
+            13,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "14": {
+      "count": 12,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -14
+          ],
+          "deltas": [
+            1,
+            14,
+            14
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            2,
+            7,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            2,
+            8,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            4,
+            4,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            4,
+            5,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -6
+          ],
+          "deltas": [
+            5,
+            4,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            7,
+            2,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            7,
+            8,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            2,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            7,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -14
+          ],
+          "deltas": [
+            14,
+            1,
+            14
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -14
+          ],
+          "deltas": [
+            14,
+            14,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "15": {
+      "count": 9,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -15
+          ],
+          "deltas": [
+            1,
+            15,
+            15
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            3,
+            5,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            3,
+            7,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            5,
+            3,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            5,
+            7,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            3,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            5,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -15
+          ],
+          "deltas": [
+            15,
+            1,
+            15
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -15
+          ],
+          "deltas": [
+            15,
+            15,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "16": {
+      "count": 15,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -16
+          ],
+          "deltas": [
+            1,
+            16,
+            16
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            2,
+            8,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            2,
+            9,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            3,
+            6,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            4,
+            4,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            4,
+            7,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            3,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            6,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            7,
+            4,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            8,
+            2,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            8,
+            9,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            9,
+            2,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -9
+          ],
+          "deltas": [
+            9,
+            8,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -16
+          ],
+          "deltas": [
+            16,
+            1,
+            16
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -16
+          ],
+          "deltas": [
+            16,
+            16,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "17": {
+      "count": 3,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -17
+          ],
+          "deltas": [
+            1,
+            17,
+            17
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -17
+          ],
+          "deltas": [
+            17,
+            1,
+            17
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -17
+          ],
+          "deltas": [
+            17,
+            17,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "18": {
+      "count": 21,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -18
+          ],
+          "deltas": [
+            1,
+            18,
+            18
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            2,
+            9,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            2,
+            10,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            3,
+            6,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            3,
+            8,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            4,
+            5,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            4,
+            6,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            5,
+            4,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            5,
+            6,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            6,
+            3,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            4,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            6,
+            5,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            6,
+            8,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            3,
+            6
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            6,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            9,
+            2,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            9,
+            10,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            10,
+            2,
+            9
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -10
+          ],
+          "deltas": [
+            10,
+            9,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -18
+          ],
+          "deltas": [
+            18,
+            1,
+            18
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -18
+          ],
+          "deltas": [
+            18,
+            18,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "19": {
+      "count": 7,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -19
+          ],
+          "deltas": [
+            1,
+            19,
+            19
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            3,
+            7,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -7
+          ],
+          "deltas": [
+            5,
+            5,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            7,
+            3,
+            7
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            7,
+            7,
+            3
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -19
+          ],
+          "deltas": [
+            19,
+            1,
+            19
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -19
+          ],
+          "deltas": [
+            19,
+            19,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    },
+    "20": {
+      "count": 15,
+      "bundles": [
+        {
+          "A": [
+            0,
+            0,
+            -20
+          ],
+          "deltas": [
+            1,
+            20,
+            20
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            2,
+            10,
+            11
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            2,
+            11,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            4,
+            5,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            4,
+            8,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            5,
+            4,
+            8
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            5,
+            8,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            4,
+            5
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -8
+          ],
+          "deltas": [
+            8,
+            5,
+            4
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            10,
+            2,
+            11
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            10,
+            11,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            11,
+            2,
+            10
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -11
+          ],
+          "deltas": [
+            11,
+            10,
+            2
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -20
+          ],
+          "deltas": [
+            20,
+            1,
+            20
+          ],
+          "pattern": "all_distinct"
+        },
+        {
+          "A": [
+            0,
+            0,
+            -20
+          ],
+          "deltas": [
+            20,
+            20,
+            1
+          ],
+          "pattern": "all_distinct"
+        }
+      ]
+    }
+  }
+}

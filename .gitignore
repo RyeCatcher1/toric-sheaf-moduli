@@ -1,0 +1,28 @@
+# --- Python and tooling caches ----------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.vscode/
+
+# --- Regenerable computation caches -----------------------------------------
+# Fixed-point enumerations pickled by loci_cache.py (~190 MB).  Rebuilt
+# automatically the first time each case is computed.
+clases de chern/_loci_cache/
+
+# Precomputed P^2 moduli for the singularity viewer; the viewer recomputes
+# when they are missing.  moduli_M31.json is over GitHub's 100 MB file limit.
+# Regenerate with:
+#   cd "clases de chern/calculo_numeros_de_betti" && python precompute_moduli.py 27 31
+clases de chern/calculo_numeros_de_betti/moduli_M27.json
+clases de chern/calculo_numeros_de_betti/moduli_M31.json
+
+# Half-written outputs of interrupted scans
+*.tmp
+
+# Per-user session history written by toric_gui.py
+clases de chern/toric_history.json
+
+# --- Documents by other authors ---------------------------------------------
+# Papers and slides are cited in the README, not redistributed.
+*.pdf

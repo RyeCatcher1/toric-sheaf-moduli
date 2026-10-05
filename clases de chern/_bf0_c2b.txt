@@ -1,0 +1,18 @@
+﻿M(c2=2) on F_0, c1=E, H=E+F
+  max singularity depth d = 1
+
+  d=0: finding VBs with c2=2...
+    6 base VBs
+
+  d=1: finding VBs with c2=1...
+    2 base VBs
+      VB A=(0, 0, -1, -1) D=(0, 1, 1, 1): 8 sing configs
+      VB A=(0, 0, -1, -1) D=(1, 1, 0, 1): 8 sing configs
+
+============================================================
+  M(c2=2) on F_0, c1=E, H=E+F
+  Total fixed loci: 22
+  chi = 22
+  Palindromic: False
+  Betti: {-2: 1, 0: 3, 2: 4, 4: 6, 6: 5, 8: 2, 10: 1}
+  P_t = t^-2 + 3 + 4t^2 + 6t^4 + 5t^6 + 2t^8 + t^10

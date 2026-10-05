@@ -1,0 +1,222 @@
+{
+ "components": [
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "rays": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     0,
+     -1
+    ]
+   ],
+   "c2": 3,
+   "dim": 11,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "rays": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     0,
+     -1
+    ]
+   ],
+   "c2": 3,
+   "dim": 11,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  }
+ ],
+ "strata": [
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "rays": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     0,
+     -1
+    ]
+   ],
+   "c2": 3,
+   "dim": 11,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "rays": [
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     -2
+    ],
+    [
+     0,
+     -1
+    ]
+   ],
+   "c2": 3,
+   "dim": 11,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  }
+ ]
+}

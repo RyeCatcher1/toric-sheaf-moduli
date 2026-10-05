@@ -1,0 +1,136 @@
+targets (b, n_free): [(4, 1), (3, 2), (4, 2)]   rays 6-6   dim M <= 12   budget 1800s
+
+phase 1: candidates (no Ext^1)
+  336 (surface, H, c1) probes planned over 55 surfaces
+  [phase 1 probes] 0/336 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+  [phase 1 probes] 3/336 (  0.9%)  elapsed 20s  ETA 36m16s  (0.15/s)  candidates so far: 0
+  [phase 1 probes] 5/336 (  1.5%)  elapsed 39s  ETA 42m51s  (0.13/s)  candidates so far: 0
+  [phase 1 probes] 7/336 (  2.1%)  elapsed 58s  ETA 45m41s  (0.12/s)  candidates so far: 0
+  [phase 1 probes] 9/336 (  2.7%)  elapsed 1m18s  ETA 46m59s  (0.12/s)  candidates so far: 0
+  [p10] P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 0, 1, 1]  bundles(target b)=26806  candidates=2
+  [phase 1 probes] 11/336 (  3.3%)  elapsed 1m42s  ETA 50m12s  (0.11/s)  candidates so far: 2
+  [phase 1 probes] 13/336 (  3.9%)  elapsed 2m06s  ETA 52m22s  (0.10/s)  candidates so far: 2
+  [p13] P2+3 rays=6 H=[1, 3, 3, 2] c1=[1, 0, 0, 0]  bundles(target b)=27021  candidates=1
+  [p14] P2+3 rays=6 H=[1, 3, 3, 2] c1=[1, 0, 1, 0]  bundles(target b)=26806  candidates=2
+  [phase 1 probes] 15/336 (  4.5%)  elapsed 2m31s  ETA 54m02s  (0.10/s)  candidates so far: 5
+  [p16] P2+3 rays=6 H=[1, 3, 3, 2] c1=[1, 1, 1, 1]  bundles(target b)=26640  candidates=2
+  [phase 1 probes] 17/336 (  5.1%)  elapsed 2m55s  ETA 54m45s  (0.10/s)  candidates so far: 7
+  [phase 1 probes] 19/336 (  5.7%)  elapsed 3m20s  ETA 55m36s  (0.10/s)  candidates so far: 7
+  [p20] P2+3 rays=6 H=[1, 3, 3, 3] c1=[0, 1, 1, 1]  bundles(target b)=25608  candidates=2
+  [phase 1 probes] 21/336 (  6.2%)  elapsed 3m43s  ETA 55m48s  (0.09/s)  candidates so far: 9
+  [p21] P2+3 rays=6 H=[1, 3, 3, 3] c1=[1, 0, 0, 0]  bundles(target b)=26337  candidates=1
+  [phase 1 probes] 23/336 (  6.8%)  elapsed 4m07s  ETA 55m58s  (0.09/s)  candidates so far: 10
+  [phase 1 probes] 25/336 (  7.4%)  elapsed 4m30s  ETA 56m00s  (0.09/s)  candidates so far: 10
+  [p25] P2+3 rays=6 H=[1, 3, 2, 1] c1=[0, 0, 0, 1]  bundles(target b)=20752  candidates=1
+  [p26] P2+3 rays=6 H=[1, 3, 2, 1] c1=[0, 0, 1, 1]  bundles(target b)=20724  candidates=1
+  [phase 1 probes] 27/336 (  8.0%)  elapsed 4m51s  ETA 55m25s  (0.09/s)  candidates so far: 12
+  [phase 1 probes] 29/336 (  8.6%)  elapsed 5m11s  ETA 54m49s  (0.09/s)  candidates so far: 12
+  [p29] P2+3 rays=6 H=[1, 3, 2, 1] c1=[1, 0, 0, 0]  bundles(target b)=21227  candidates=1
+  [phase 1 probes] 31/336 (  9.2%)  elapsed 5m30s  ETA 54m10s  (0.09/s)  candidates so far: 13
+  [p31] P2+3 rays=6 H=[1, 3, 2, 1] c1=[1, 1, 0, 1]  bundles(target b)=20724  candidates=1
+  [p32] P2+3 rays=6 H=[1, 3, 2, 1] c1=[1, 1, 1, 1]  bundles(target b)=20752  candidates=1
+  [phase 1 probes] 33/336 (  9.8%)  elapsed 5m49s  ETA 53m27s  (0.09/s)  candidates so far: 15
+  [p33] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 0, 0, 0]  bundles(target b)=22900  candidates=1
+  [p34] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 0, 0, 1]  bundles(target b)=22478  candidates=1
+  [phase 1 probes] 35/336 ( 10.4%)  elapsed 6m10s  ETA 53m02s  (0.09/s)  candidates so far: 17
+  [phase 1 probes] 37/336 ( 11.0%)  elapsed 6m30s  ETA 52m34s  (0.09/s)  candidates so far: 17
+  [p38] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 1, 0, 1]  bundles(target b)=22479  candidates=1
+  [phase 1 probes] 39/336 ( 11.6%)  elapsed 6m50s  ETA 52m04s  (0.10/s)  candidates so far: 18
+  [p39] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 1, 1, 0]  bundles(target b)=22714  candidates=1
+  [p40] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 1, 1, 1]  bundles(target b)=22664  candidates=1
+  [phase 1 probes] 41/336 ( 12.2%)  elapsed 7m11s  ETA 51m40s  (0.10/s)  candidates so far: 20
+  [p41] P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 0, 0, 1]  bundles(target b)=20388  candidates=1
+  [phase 1 probes] 43/336 ( 12.8%)  elapsed 7m30s  ETA 51m05s  (0.10/s)  candidates so far: 21
+  [phase 1 probes] 45/336 ( 13.4%)  elapsed 7m48s  ETA 50m28s  (0.10/s)  candidates so far: 21
+  [p45] P2+3 rays=6 H=[1, 3, 3, 2] c1=[1, 0, 0, 0]  bundles(target b)=20834  candidates=1
+  [phase 1 probes] 47/336 ( 14.0%)  elapsed 8m08s  ETA 49m59s  (0.10/s)  candidates so far: 22
+  [p48] P2+3 rays=6 H=[1, 3, 3, 2] c1=[1, 1, 1, 1]  bundles(target b)=20388  candidates=1
+  [phase 1 probes] 49/336 ( 14.6%)  elapsed 8m26s  ETA 49m26s  (0.10/s)  candidates so far: 23
+  [phase 1 probes] 51/336 ( 15.2%)  elapsed 8m46s  ETA 49m00s  (0.10/s)  candidates so far: 23
+  [phase 1 probes] 53/336 ( 15.8%)  elapsed 9m06s  ETA 48m35s  (0.10/s)  candidates so far: 23
+  [phase 1 probes] 55/336 ( 16.4%)  elapsed 9m25s  ETA 48m08s  (0.10/s)  candidates so far: 23
+  [phase 1 probes] 57/336 ( 17.0%)  elapsed 9m45s  ETA 47m43s  (0.10/s)  candidates so far: 23
+  [p58] P2+3 rays=6 H=[1, 2, 3, 1] c1=[0, 0, 1, 1]  bundles(target b)=26806  candidates=2
+  [phase 1 probes] 59/336 ( 17.6%)  elapsed 10m09s  ETA 47m39s  (0.10/s)  candidates so far: 25
+  [p59] P2+3 rays=6 H=[1, 2, 3, 1] c1=[0, 1, 1, 0]  bundles(target b)=26806  candidates=2
+  [p60] P2+3 rays=6 H=[1, 2, 3, 1] c1=[0, 1, 1, 1]  bundles(target b)=27021  candidates=1
+  [phase 1 probes] 61/336 ( 18.2%)  elapsed 10m33s  ETA 47m32s  (0.10/s)  candidates so far: 28
+  [p62] P2+3 rays=6 H=[1, 2, 3, 1] c1=[1, 0, 0, 1]  bundles(target b)=26640  candidates=2
+  [phase 1 probes] 63/336 ( 18.8%)  elapsed 10m56s  ETA 47m24s  (0.10/s)  candidates so far: 30
+  [phase 1 probes] 65/336 ( 19.3%)  elapsed 11m19s  ETA 47m13s  (0.10/s)  candidates so far: 30
+  [p66] P2+3 rays=6 H=[1, 2, 3, 2] c1=[0, 0, 1, 1]  bundles(target b)=22590  candidates=2
+  [phase 1 probes] 67/336 ( 19.9%)  elapsed 11m40s  ETA 46m50s  (0.10/s)  candidates so far: 32
+  [phase 1 probes] 69/336 ( 20.5%)  elapsed 12m00s  ETA 46m28s  (0.10/s)  candidates so far: 32
+  [p70] P2+3 rays=6 H=[1, 2, 3, 2] c1=[1, 0, 1, 0]  bundles(target b)=22590  candidates=1
+  [phase 1 probes] 71/336 ( 21.1%)  elapsed 12m20s  ETA 46m03s  (0.10/s)  candidates so far: 33
+  [phase 1 probes] 73/336 ( 21.7%)  elapsed 12m40s  ETA 45m38s  (0.10/s)  candidates so far: 33
+  [phase 1 probes] 75/336 ( 22.3%)  elapsed 13m08s  ETA 45m43s  (0.10/s)  candidates so far: 33
+  [p76] P2+3 rays=6 H=[1, 2, 2, 1] c1=[0, 1, 1, 1]  bundles(target b)=32520  candidates=3
+  [phase 1 probes] 77/336 ( 22.9%)  elapsed 13m37s  ETA 45m48s  (0.09/s)  candidates so far: 36
+  [phase 1 probes] 79/336 ( 23.5%)  elapsed 14m05s  ETA 45m50s  (0.09/s)  candidates so far: 36
+  [p80] P2+3 rays=6 H=[1, 2, 2, 1] c1=[1, 1, 1, 0]  bundles(target b)=32520  candidates=3
+  [phase 1 probes] 81/336 ( 24.1%)  elapsed 14m34s  ETA 45m50s  (0.09/s)  candidates so far: 39
+  [phase 1 probes] 83/336 ( 24.7%)  elapsed 14m59s  ETA 45m40s  (0.09/s)  candidates so far: 39
+  [p83] P2+3 rays=6 H=[1, 2, 3, 2] c1=[0, 1, 0, 1]  bundles(target b)=28660  candidates=2
+  [phase 1 probes] 85/336 ( 25.3%)  elapsed 15m24s  ETA 45m28s  (0.09/s)  candidates so far: 41
+  [phase 1 probes] 87/336 ( 25.9%)  elapsed 15m49s  ETA 45m17s  (0.09/s)  candidates so far: 41
+  [p88] P2+3 rays=6 H=[1, 2, 3, 2] c1=[1, 1, 1, 1]  bundles(target b)=28660  candidates=2
+  [phase 1 probes] 89/336 ( 26.5%)  elapsed 16m14s  ETA 45m04s  (0.09/s)  candidates so far: 43
+  [phase 1 probes] 91/336 ( 27.1%)  elapsed 16m40s  ETA 44m51s  (0.09/s)  candidates so far: 43
+  [p92] P2+3 rays=6 H=[1, 3, 3, 1] c1=[0, 1, 0, 1]  bundles(target b)=28660  candidates=2
+  [phase 1 probes] 93/336 ( 27.7%)  elapsed 17m05s  ETA 44m39s  (0.09/s)  candidates so far: 45
+  [p93] P2+3 rays=6 H=[1, 3, 3, 1] c1=[1, 0, 1, 0]  bundles(target b)=28660  candidates=2
+  [phase 1 probes] 95/336 ( 28.3%)  elapsed 17m30s  ETA 44m25s  (0.09/s)  candidates so far: 47
+  [phase 1 probes] 97/336 ( 28.9%)  elapsed 17m56s  ETA 44m10s  (0.09/s)  candidates so far: 47
+  [phase 1 probes] 99/336 ( 29.5%)  elapsed 18m16s  ETA 43m43s  (0.09/s)  candidates so far: 47
+  [phase 1 probes] 101/336 ( 30.1%)  elapsed 18m37s  ETA 43m18s  (0.09/s)  candidates so far: 47
+  [phase 1 probes] 103/336 ( 30.7%)  elapsed 18m57s  ETA 42m51s  (0.09/s)  candidates so far: 47
+  [phase 1 probes] 105/336 ( 31.2%)  elapsed 19m16s  ETA 42m24s  (0.09/s)  candidates so far: 47
+  [p105] P2+3 rays=6 H=[2, 3, 3, 1] c1=[0, 0, 0, 1]  bundles(target b)=27021  candidates=1
+  [phase 1 probes] 107/336 ( 31.8%)  elapsed 19m40s  ETA 42m06s  (0.09/s)  candidates so far: 48
+  [p107] P2+3 rays=6 H=[2, 3, 3, 1] c1=[0, 1, 0, 1]  bundles(target b)=26806  candidates=2
+  [phase 1 probes] 109/336 ( 32.4%)  elapsed 20m04s  ETA 41m47s  (0.09/s)  candidates so far: 50
+  [phase 1 probes] 111/336 ( 33.0%)  elapsed 20m27s  ETA 41m28s  (0.09/s)  candidates so far: 50
+  [p111] P2+3 rays=6 H=[2, 3, 3, 1] c1=[1, 1, 0, 0]  bundles(target b)=26806  candidates=2
+  [p112] P2+3 rays=6 H=[2, 3, 3, 1] c1=[1, 1, 1, 1]  bundles(target b)=26640  candidates=2
+  [phase 1 probes] 113/336 ( 33.6%)  elapsed 20m51s  ETA 41m09s  (0.09/s)  candidates so far: 54
+  [p113] P2+3 rays=6 H=[3, 3, 3, 1] c1=[0, 0, 0, 1]  bundles(target b)=26337  candidates=1
+  [phase 1 probes] 115/336 ( 34.2%)  elapsed 21m15s  ETA 40m50s  (0.09/s)  candidates so far: 55
+  [phase 1 probes] 117/336 ( 34.8%)  elapsed 21m38s  ETA 40m29s  (0.09/s)  candidates so far: 55
+  [phase 1 probes] 119/336 ( 35.4%)  elapsed 22m02s  ETA 40m11s  (0.09/s)  candidates so far: 55
+  [p120] P2+3 rays=6 H=[3, 3, 3, 1] c1=[1, 1, 1, 0]  bundles(target b)=25608  candidates=2
+  [phase 1 probes] 121/336 ( 36.0%)  elapsed 22m25s  ETA 39m50s  (0.09/s)  candidates so far: 57
+  [phase 1 probes] 121/336 ( 36.0%)  elapsed 22m34s  ETA 40m07s  (0.09/s)  phase-1 budget reached
+  121 probes, 57 candidates  [phase-1 budget reached]  (1354s)
+  candidates by (b, n_free, dim): {(3, 2, 11): 10, (3, 2, 12): 7, (4, 1, 10): 8, (4, 1, 11): 17, (4, 1, 12): 15}
+
+phase 2: Ext^1 in increasing dim M
+  [phase 2 candidates] 0/57 (  0.0%)  elapsed 0s  ETA ?  (0.00/s)
+
+*** HIT target A  (b=4, n_free=1)   dim M = 10
+    P2+3 rays=(1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)
+    H=[1, 3, 2, 1] c1=[0, 0, 0, 1] c2=3  d=1
+    A=[0, 0, 0, 0, -1, -1] Delta=[0, 1, 1, 1, 1, 0]
+    pattern=(frozenset({1}), frozenset({2}), frozenset({3}), frozenset({4}))
+    torsion positions={5: ((1, 0),)}
+    n_0=2 = (b-3)+n_free = 1+1   n_+=5
+    local : python verify_component_local.py --rays "(1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)" --H 1,3,2,1 --c1 0,0,0,1 --c2 3 --d 1 --A 0,0,0,0,-1,-1 --Delta 0,1,1,1,1,0
+    global: python verify_bb.py --rays "(1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)" --H 1,3,2,1 --c1 0,0,0,1 --c2 3 --max-delta 5
+
+*** HIT target B  (b=3, n_free=2)   dim M = 11
+    P2+3 rays=(1,0),(2,1),(1,1),(0,1),(-1,0),(-1,-1)
+    H=[1, 3, 3, 2] c1=[1, 0, 0, 0] c2=3  d=2
+    A=[0, 0, -1, -1, -1, 0] Delta=[1, 0, 0, 0, 1, 1]
+    pattern=(frozenset({0}), frozenset({4}), frozenset({5}))
+    torsion positions={1: ((0, 1),), 2: ((1, 1),)}
+    n_0=2 = (b-3)+n_free = 0+2   n_+=5
+    local : python verify_component_local.py --rays "(1,0),(2,1),(1,1),(0,1),(-1,0),(-1,-1)" --H 1,3,3,2 --c1 1,0,0,0 --c2 3 --d 2 --A 0,0,-1,-1,-1,0 --Delta 1,0,0,0,1,1
+    global: python verify_bb.py --rays "(1,0),(2,1),(1,1),(0,1),(-1,0),(-1,-1)" --H 1,3,3,2 --c1 1,0,0,0 --c2 3 --max-delta 5
+  [phase 2 candidates] 57/57 (100.0%)  elapsed 2s  ETA 0s  (24.52/s)  done
+
+==============================================================================
+  target A      b=4 n_free=1 : FOUND, smallest dim M = 10
+  target B      b=3 n_free=2 : FOUND, smallest dim M = 11
+  target C      b=4 n_free=2 : not found
+  Ext^1 computed on 2 strata (2 generic, 0 boundary)   total 1357s
+  wrote hunt_fiber_bundle_6rays.json

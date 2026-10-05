@@ -1,0 +1,630 @@
+{
+ "components": [
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 1] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 1] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 1, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 1, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 7,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 2, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 2, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 7,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[3, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[3, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  }
+ ],
+ "strata": [
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 1] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 1] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 3, 2] c1=[0, 1, 0, 0] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 1, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 1, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 7,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 2, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 8,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[1, 3, 2, 0] c1=[0, 1, 0, 1] c2=4 dim=14",
+   "d": 2,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 7,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    0,
+    -1,
+    -1,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[2, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[3, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 9,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  },
+  {
+   "case": "P2+3 rays=6 H=[3, 2, 1, 0] c1=[1, 0, 0, 1] c2=3 dim=11",
+   "d": 3,
+   "b": 5,
+   "n_free": 1,
+   "n_zero": 3,
+   "n_plus": 12,
+   "pattern": "(frozenset({0}), frozenset({2}), frozenset({3}), frozenset({4}), frozenset({5}))",
+   "deltas": [
+    3,
+    0,
+    3,
+    1,
+    1,
+    1
+   ],
+   "A": [
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -1
+   ],
+   "is_component": true
+  }
+ ]
+}
