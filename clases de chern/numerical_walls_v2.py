@@ -845,8 +845,97 @@ def plot_cones(surf: Surface, walls: list[Wall], path: str,
         ax.set_aspect("equal")
         ax.set_title(f"Nef cone slice (x+y+z=1) & walls  ({surf.rays})", fontsize=10)
         ax.legend(fontsize=7)
+    elif surf.rho == 4:
+        # La seccion afin del cono nef es un politopo ACOTADO para cualquier
+        # rho: Nef(X) es poliedrico racional y fuertemente convexo, luego
+        # existe u con u . H > 0 en todo el cono salvo el origen y
+        #       S = { H en Nef : u . H = 1 }
+        # es un politopo de dimension rho - 1, con vertices N_i / (u . N_i).
+        # No hace falta que el cono sea simplicial.  Para rho = 4 eso es un
+        # solido de dimension 3 y se dibuja; la carta "olvidar la coordenada
+        # k" (con u_k != 0) es un isomorfismo afin del hiperplano, asi que
+        # distorsiona angulos pero preserva convexidad e incidencia.
+        from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+        from fractions import Fraction
+        from plot_chambers_slice import (slice_chart, to_chart,
+                                         polytope_vertices, order_polygon_3d)
+        try:
+            from scipy.spatial import ConvexHull
+        except Exception as exc:                          # noqa: BLE001
+            print(f"(plot rho=4 necesita scipy: {exc})")
+            return
+
+        geo4 = {
+            "rho": 4,
+            "nef": [[int(x) for x in N] for N in surf.nef_rays],
+            "facets": [[sum(surf.Q[j][l] * surf.D[i][l] for l in range(4))
+                        for j in range(4)] for i in range(len(surf.D))],
+            }
+        chart = slice_chart(geo4)
+        if chart is None:
+            print("(plot rho=4: no hay funcional positivo en el cono nef)")
+            return
+        u, kk, base = chart
+        facets = geo4["facets"]
+
+        fig = plt.figure(figsize=(8.2, 7.2))
+        ax = fig.add_subplot(111, projection="3d")
+
+        outer = [to_chart(N, u, kk, base, 4) for N in geo4["nef"]]
+        arr = np.array(outer, dtype=float)
+        try:
+            hl = ConvexHull(arr)
+            for simp in hl.simplices:
+                ax.add_collection3d(Poly3DCollection(
+                    [[tuple(arr[i]) for i in simp]], alpha=.07,
+                    facecolor="#4d5666", edgecolor="#171a21", linewidths=.7))
+        except Exception:                                 # noqa: BLE001
+            pass
+        for i, p in enumerate(outer):
+            ax.scatter(*[[x] for x in p], color="#171a21", s=20)
+            ax.text(p[0], p[1], p[2],
+                    f"  N{i+1}={list(map(int, surf.nef_rays[i]))}",
+                    fontsize=6.5, color="#4d5666")
+
+        cols = ["#a93f2b", "#35418c", "#0d6e5c", "#8a5a2b", "#7a3f8c",
+                "#2b7a8c", "#b07c2b", "#4a6b2b"]
+        for wi, w in enumerate(walls):
+            # la pared en coordenadas de H es  { H : (Q . xi0) . H = 0 }
+            f = [sum(surf.Q[j][l] * w.xi0[l] for l in range(4))
+                 for j in range(4)]
+            # su traza en la seccion: anadir f >= 0 y -f >= 0, que fuerza = 0
+            tv = polytope_vertices(facets + [f, [-x for x in f]], u, 4)
+            pts = [to_chart(H, u, kk, base, 4) for H in tv]
+            pts = [p for p in pts if p is not None]
+            if len(pts) < 3:
+                continue
+            col = cols[wi % len(cols)]
+            # la traza es un poligono PLANO: hay que ordenarlo en su plano,
+            # no pasarlo por ConvexHull (que en 3D es degenerado para puntos
+            # coplanares y falla con 3 vertices)
+            poly = order_polygon_3d(pts)
+            ax.add_collection3d(Poly3DCollection(
+                [poly], alpha=.26, facecolor=col, edgecolor=col,
+                linewidths=1.1))
+            cen = np.array(pts, dtype=float).mean(axis=0)
+            ax.text(cen[0], cen[1], cen[2], f"w{wi+1}", fontsize=7.5,
+                    color=col, weight="bold")
+
+        simp_txt = ("simplicial" if len(surf.nef_rays) == 4
+                    else "NO simplicial")
+        # La carta afin no es una isometria, asi que ninguna proporcion es la
+        # "verdadera": se usa caja cubica, que simplemente se lee mejor.
+        ax.set_box_aspect((1, 1, 1))
+        ax.set_axis_off()
+        ax.view_init(elev=20, azim=36)
+        ax.set_title(f"seccion del cono nef (dim 3) y las {len(walls)} paredes\n"
+                     f"rho = 4, {len(surf.nef_rays)} rayos extremales "
+                     f"({simp_txt})", fontsize=10)
+        print("(plot rho=4: seccion solida.  Para ver las CAMARAS dentro, "
+              "usar plot_chambers_slice.py, que ademas comprueba que teselan)")
     else:
-        print(f"(plot skipped: Pic rank {surf.rho} > 3)")
+        print(f"(plot skipped: Pic rank {surf.rho} > 4; los paneles de "
+              f"plot_chambers_slice.py siguen siendo exactos sin dibujo)")
         return
     fig.tight_layout()
     fig.savefig(path, dpi=140)

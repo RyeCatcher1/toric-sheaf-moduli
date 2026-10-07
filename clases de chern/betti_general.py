@@ -14,6 +14,7 @@ import numpy as np
 from toric_stability import Fan, KlyachkoFiltration, KlyachkoBundle
 from betti_helpers import compute_E_intersection, m_from_E_intersection, classify_weights_fast
 from singularity_enum import enumerate_same_cone_configs
+from fast_arith import ext1_from_m, c2_closed, stable_patterns
 
 def normalize_rays(rays):
     """GL_2(Z) change of coordinates sending rays[0], rays[1] to e1, e2.
@@ -94,7 +95,8 @@ def compute_dual_basis(n1,n2):
     inv=np.linalg.inv(np.array([[n1[0],n1[1]],[n2[0],n2[1]]],dtype=float))
     return (int(round(inv[0,0])),int(round(inv[1,0]))),(int(round(inv[0,1])),int(round(inv[1,1])))
 
-def compute_ext1(bundle,fan):
+def compute_ext1_reference(bundle,fan):
+    """Version original con sympy; oraculo de test_fast_arith.py."""
     from sympy import symbols,expand,cancel
     t1,t2=symbols('t1 t2')
     expr=1
@@ -113,7 +115,8 @@ def compute_ext1(bundle,fan):
         p=mono.as_powers_dict(); result[(int(p.get(t1,0)),int(p.get(t2,0)))]=int(c)
     return {k:v for k,v in result.items() if v!=0}
 
-def compute_ext1_with_m(fan,m_dicts):
+def compute_ext1_with_m_reference(fan,m_dicts):
+    """Version original con sympy; oraculo de test_fast_arith.py."""
     from sympy import symbols,expand,cancel
     t1,t2=symbols('t1 t2')
     expr=1
@@ -131,6 +134,18 @@ def compute_ext1_with_m(fan,m_dicts):
         p=mono.as_powers_dict(); result[(int(p.get(t1,0)),int(p.get(t2,0)))]=int(c)
     return {k:v for k,v in result.items() if v!=0}
 
+def compute_ext1(bundle,fan):
+    """Caracter de Ext^1(E,E) para un fibrado: aritmetica entera exacta
+    (fast_arith.ext1_from_m), mismo resultado que compute_ext1_reference."""
+    md={ci:m_from_E_intersection(compute_E_intersection(bundle,ci,padding=6))
+        for ci in range(fan.num_cones())}
+    return ext1_from_m(fan.rays,fan.cones,md)
+
+def compute_ext1_with_m(fan,m_dicts):
+    """Caracter de Ext^1 a partir de las m_sigma: aritmetica entera exacta,
+    mismo resultado que compute_ext1_with_m_reference."""
+    return ext1_from_m(fan.rays,fan.cones,m_dicts)
+
 def build_bundle(fan,A_vals,deltas,lines):
     r=2; filts={}
     for i in range(fan.num_rays()):
@@ -143,7 +158,9 @@ def build_bundle(fan,A_vals,deltas,lines):
         filts[i]=KlyachkoFiltration(r,levels)
     return KlyachkoBundle(fan,r,filts)
 
-def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
+def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
+    """Version original (bucle sobre cajas y todas las particiones);
+    oraculo de test_fast_arith.py."""
     e=fan.num_rays(); k=len(fan.pic_basis)
     def ivec(d1,d2):
         t=0
@@ -246,6 +263,53 @@ def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
                     for r in g:la[r]=L[li]
                     li+=1
             elif pat=='single' and len(active)==1: la[active[0]]=L[0]
+            results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+    print(f"    Found {len(results)} total ({time.time()-t0:.1f}s)"); sys.stdout.flush()
+    return results
+
+def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
+    """Fibrados de rango 2 mu-estables con c_1 = target_c1 y Delta_i <= max_delta.
+
+    Mismo resultado, en el mismo orden, que search_stable_reference, pero:
+      * c_2 por la formula cerrada (fast_arith.c2_closed) en vez del bucle
+        sobre las cajas de cada cono;
+      * solo se generan las particiones estables (fast_arith.stable_patterns).
+    """
+    e=fan.num_rays(); k=len(fan.pic_basis)
+    def ivec(d1,d2):
+        t=0
+        for a in range(k):
+            for b in range(k): t+=d1[a]*d2[b]*int_matrix[a][b]
+        return t
+    h_weights=[ivec(H_basis,D_in_basis[i]) for i in range(e)]
+    print(f"  H.D_i = {h_weights}"); sys.stdout.flush()
+    assert all(h>0 for h in h_weights)
+    L=[np.array([[1.0,float(i)]]) for i in range(e)]
+    cones=[tuple(c) for c in fan.cones]
+
+    results=[]; t0=time.time()
+    for deltas in iterproduct(*([range(0,max_delta+1)]*e)):
+        if sum(deltas)==0:continue
+        A_vals=[0,0]+[0]*(e-2); valid=True
+        for j in range(k):
+            num=-(target_c1[j]+deltas[0]*D_in_basis[0][j]+deltas[1]*D_in_basis[1][j]+deltas[j+2])
+            if num%2!=0:valid=False;break
+            A_vals[j+2]=num//2
+        if not valid:continue
+        A_vals=tuple(A_vals); active=[i for i in range(e) if deltas[i]>0]
+        weighted=[h_weights[i]*deltas[i] for i in range(e)]; total=sum(weighted)
+        pats=stable_patterns(active,weighted,total)
+        if not pats:continue
+        sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+        sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+        base=ivec(sA,sAD)
+        for pat in pats:
+            c2=c2_closed(A_vals,deltas,pat,cones,base)
+            la=[None]*e
+            li=0
+            for g in pat:
+                for r in g:la[r]=L[li]
+                li+=1
             results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
     print(f"    Found {len(results)} total ({time.time()-t0:.1f}s)"); sys.stdout.flush()
     return results

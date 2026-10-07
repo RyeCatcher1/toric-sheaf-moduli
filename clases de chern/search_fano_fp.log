@@ -1,0 +1,506 @@
+254 superficies | dim 3 | Fano via grafo de fingerprints
+[     1s] F0         c1=[1, 1] c2=2 H=[2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     2s] F0         c1=[1, 1] c2=2 H=[1, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     4s] dP7        c1=[1, 0, 1] c2=1 H=[3, 4, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[     5s] dP7        c1=[1, 0, 1] c2=1 H=[2, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[     6s] dP7        c1=[1, 0, 1] c2=1 H=[5, 6, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     6s] dP7        c1=[1, 0, 1] c2=1 H=[2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    13s] P2+2       c1=[1, 1, 1] c2=2 H=[1, 2, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    15s] P2+2       c1=[1, 1, 1] c2=2 H=[4, 5, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    16s] P2+2       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    17s] P2+2       c1=[1, 1, 1] c2=2 H=[1, 2, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    18s] P2+2       c1=[1, 1, 0] c2=2 H=[4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    19s] P2+2       c1=[1, 1, 0] c2=2 H=[2, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    20s] P2+2       c1=[1, 1, 0] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    21s] P2+2       c1=[1, 1, 0] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    34s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 2, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    36s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    36s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 2, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    37s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    38s] F0+1       c1=[1, 1, 1] c2=2 H=[1, 2, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    39s] F0+1       c1=[1, 1, 1] c2=2 H=[4, 5, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    40s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    41s] F0+1       c1=[1, 1, 1] c2=2 H=[1, 2, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    42s] F0+1       c1=[1, 1, 1] c2=2 H=[5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    43s] F0+1       c1=[1, 1, 1] c2=2 H=[3, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    45s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    45s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    52s] F1+1       c1=[1, 1, 0] c2=2 H=[4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    53s] F1+1       c1=[1, 1, 0] c2=2 H=[2, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    55s] F1+1       c1=[1, 1, 0] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    55s] F1+1       c1=[1, 1, 0] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    70s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    71s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    74s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    77s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    78s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    79s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    80s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    81s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    82s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    83s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    87s] dP6        c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[    90s] dP6        c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[    95s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    98s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   100s] dP6        c1=[1, 0, 1, 0] c2=1 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   101s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   102s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   103s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   104s] dP6        c1=[1, 0, 1, 0] c2=1 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   105s] dP6        c1=[1, 0, 1, 0] c2=1 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   106s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   106s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   111s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   112s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   114s] dP6        c1=[1, 1, 1, 1] c2=2 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   116s] dP6        c1=[1, 1, 1, 1] c2=2 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   118s] dP6        c1=[1, 1, 1, 1] c2=2 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   118s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   120s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   121s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   123s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 4, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   124s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   177s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 6, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   184s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 9, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   247s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 7, 7, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   253s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 4, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   279s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   285s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 5, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   293s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 7, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   297s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   299s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   300s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   302s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   303s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   304s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   305s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[2, 5, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   306s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   323s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   327s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   330s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   333s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   335s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   336s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   340s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   342s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   349s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[3, 7, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   353s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   354s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   356s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   357s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 5, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   358s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   359s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   373s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   375s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   378s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   382s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 5, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   384s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   422s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   427s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   482s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   485s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   488s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   490s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 6]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   491s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   494s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 11]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   497s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   499s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   501s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   503s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   505s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   508s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 8, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   514s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   519s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   534s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 8, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   537s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   541s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   542s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 5, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   543s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 7, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   544s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   549s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   550s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   552s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   554s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   556s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 5, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   557s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   559s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 4, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   561s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 4, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   562s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   576s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   579s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   581s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   582s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   584s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 13, 8, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   587s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   592s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   594s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   595s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[9, 19, 11, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   597s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[5, 11, 7, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   598s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 5, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   600s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   617s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 5, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   621s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 5]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   623s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[7, 8, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   624s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   625s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   626s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 11, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   631s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   635s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   640s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[2, 3, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   641s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   644s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[6, 7, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   647s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   649s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   650s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   651s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 7, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   652s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 3, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   654s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 4, 8, 7]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   658s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   659s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   662s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   665s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   667s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   667s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   668s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   669s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   670s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   671s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   675s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   679s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   684s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   687s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   689s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   690s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   691s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   692s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   693s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   694s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   695s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   695s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   700s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   701s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   703s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   705s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   707s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   708s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   710s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   710s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   712s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 4, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   713s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   731s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   735s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 5, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   739s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[5, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   742s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[5, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   744s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   745s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   750s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   751s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 6, 5, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   753s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 7, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   755s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   755s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   759s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[6, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   761s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[6, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   764s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[7, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   765s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   767s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   771s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 5, 5, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   786s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[9, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   789s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[5, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   791s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[3, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   795s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   796s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 6, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   797s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   799s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   803s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[8, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   805s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   807s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[4, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   809s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   814s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   885s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 8]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   890s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 10]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   929s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 8, 6]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   936s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 9, 8]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   946s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 8, 7]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   952s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 9, 7]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   984s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 5, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   989s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 5]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   991s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[7, 8, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   992s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   993s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   994s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 11, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   999s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1003s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1008s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[2, 3, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1009s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1012s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[6, 7, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1015s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1017s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1018s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1019s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 7, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1020s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 3, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1022s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 4, 8, 7]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1038s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 13, 11, 10]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1042s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 13, 10, 8]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1117s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[10, 21, 12, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1119s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1121s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[6, 13, 8, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1125s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 9, 7, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1127s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1137s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 11, 9, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1141s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 11, 7, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1143s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1145s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[7, 15, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1146s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[11, 23, 13, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1147s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 9, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1148s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 11, 9, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1162s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[6, 7, 9, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1166s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 6, 9, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1168s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 8, 13, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1169s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 10, 17, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1170s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 12, 21, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1175s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[8, 9, 11, 5]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1177s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1178s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[8, 9, 11, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1180s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1184s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 7, 11, 5]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1186s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 9, 15, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1187s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 11, 19, 9]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1203s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 5, 3, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1207s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 6, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1213s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[5, 6, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1217s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 5, 3, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1219s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1221s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 10, 8, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1222s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 11, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1222s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 9, 7, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1227s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 7, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1228s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[5, 6, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1232s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[7, 8, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1233s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1238s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 6, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1238s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 8, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1239s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 9, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1241s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 10, 7, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1241s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 8, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1320s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[10, 11, 13, 4]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1324s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[8, 10, 13, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1350s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[7, 8, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1356s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[7, 9, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1381s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 9, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1387s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1433s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[10, 4, 3, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1438s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 4, 5, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1490s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1492s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1497s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[3, 7, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1498s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1501s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1502s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1503s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1513s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1516s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1518s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1519s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 10, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1521s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1531s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1532s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1536s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1537s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1539s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1541s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1543s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 4, 8, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1560s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1565s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 6, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1567s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1568s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1570s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1577s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 7, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1582s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1584s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1586s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1587s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1588s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1589s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1591s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 5, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1591s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1609s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1614s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1617s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1620s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1622s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1623s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1628s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1630s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1635s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 3, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1636s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1639s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 4, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1641s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 2, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1645s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 4, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1646s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 5, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1647s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 7, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1648s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1649s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 8, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1655s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1658s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1660s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 5, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1662s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 8, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1663s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 8, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1663s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1670s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1674s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1699s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1701s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1705s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1707s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 6]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1708s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1711s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 11]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1714s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1716s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1718s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1721s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1723s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1725s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 8, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1740s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1744s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1746s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1747s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1749s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[6, 13, 8, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1752s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1758s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1761s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1762s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[9, 19, 11, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1763s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[5, 11, 7, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1765s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 5, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1767s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1783s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[6, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1786s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 4, 5, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1788s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 6, 9, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1790s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 8, 13, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1791s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 10, 17, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1794s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[8, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1797s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[6, 3, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1800s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1804s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1806s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[8, 5, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1807s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 7, 11, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1808s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 9, 15, 7]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1815s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[10, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1818s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[8, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1820s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[6, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1822s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[4, 4, 2, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1826s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[4, 6, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1834s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[11, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1837s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[7, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1839s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1844s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1846s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 8, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1847s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 6, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1848s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 8, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1902s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 6, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1910s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 9, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1973s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[2, 7, 7, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1980s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 4, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2006s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2013s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 5, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2019s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[3, 7, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2023s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2025s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2027s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2028s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 5, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2029s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2030s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2045s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2047s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2050s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2055s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[2, 5, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2057s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2103s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2109s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2160s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2165s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2180s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 8, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2183s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2188s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2189s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 5, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2190s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 7, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2191s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2196s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2197s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2200s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2202s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2204s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[3, 5, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2205s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2207s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 4, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2210s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 4, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2210s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2228s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2232s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 5, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2236s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[5, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2239s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[5, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2241s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2242s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[3, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2247s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2248s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[2, 6, 5, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2251s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 7, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2252s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2253s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2256s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[6, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2259s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[6, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2261s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[7, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2262s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[4, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2264s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2269s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[1, 5, 5, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2285s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[9, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2287s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[5, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2290s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[3, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2294s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[1, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2295s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[1, 6, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2296s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2298s] F1+2       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2302s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[8, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2305s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2307s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[4, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2309s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[2, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2314s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2429s] F2+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 8, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2438s] F2+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 12, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2469s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[2, 9, 8, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2477s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 5, 6, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2512s] F2+2       c1=[1, 1, 1, 1] c2=2 H=[2, 9, 9, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2519s] F2+2       c1=[1, 1, 1, 1] c2=2 H=[1, 5, 5, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2542s] F2+2       c1=[1, 0, 1, 0] c2=1 H=[2, 7, 2, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2549s] F2+2       c1=[1, 0, 1, 0] c2=1 H=[1, 4, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2599s] F2+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2605s] F2+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2694s] F2+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2701s] F2+2       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2725s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2731s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2747s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2751s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 5, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2753s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 6, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2754s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 8, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2755s] F2+2       c1=[1, 0, 0, 1] c2=1 H=[1, 10, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2759s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[5, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2761s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[3, 3, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2764s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2768s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[1, 5, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2770s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[1, 5, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2771s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[1, 7, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2772s] F2+2       c1=[1, 1, 0, 0] c2=2 H=[1, 9, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[presupuesto agotado]
+
+==============================================================================
+  Fano                               250
+  componentes de dim > 0             34
+  no Fano                            240
+  ok                                 490
+  pesos dependientes                 380
+  vacio                              197
+
+  FANO encontrados  (rho, indice, (-K)^3, tipo, identificacion):
+    (1, 4, '64', 'unico, coincide', 'P^3')   x103
+    (2, 2, '56', 'unico, coincide', 'V_7 = Bl_pt P^3')   x143
+    (3, 2, '48', 'ambiguo (4), A = compl [1]', '(P^1)^3')   x4
+  escrito search_fano_fp.json
