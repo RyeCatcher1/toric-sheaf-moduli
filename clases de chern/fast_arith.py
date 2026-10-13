@@ -264,6 +264,108 @@ def stable_patterns_rgs(active, weighted, total):
     yield from rec(0)
 
 
+def cone_structure(active, deltas, cones):
+    """Prepara el problema de CORTE que define c_2.
+
+    c_2 = B + pi(pat)  con  pi = suma de Delta_{r1} Delta_{r2} sobre los conos
+    cuyos dos rayos caen en bloques DISTINTOS.  Un cono con algun rayo
+    inactivo (Delta = 0) aporta 0 siempre, asi que solo cuentan los conos con
+    los dos rayos activos: pi es el PESO DEL CORTE en el grafo de rayos
+    adyacentes activos.
+
+    Devuelve (inc, W_total) donde inc[d] son los pares (p, w) de conos cuyo
+    extremo mas tardio en el orden de `active` es active[d] (y el otro es
+    active[p], con p < d), y W_total es el peso total.  Asi, al asignar la
+    posicion d, las aristas de inc[d] quedan DECIDIDAS.
+    """
+    pos = {r: i for i, r in enumerate(active)}
+    inc = [[] for _ in active]
+    W = 0
+    for r1, r2 in cones:
+        d1 = deltas[r1]
+        d2 = deltas[r2]
+        if not d1 or not d2:
+            continue
+        i, j = pos.get(r1), pos.get(r2)
+        if i is None or j is None:
+            continue
+        if i > j:
+            i, j = j, i
+        w = d1 * d2
+        inc[j].append((i, w))
+        W += w
+    return inc, W
+
+
+def stable_patterns_rgs_bb(active, weighted, total, inc, W_total, lo, hi):
+    """stable_patterns_rgs + BRANCH AND BOUND sobre c_2.
+
+    A media recursion, con las posiciones 0..d-1 asignadas, las aristas se
+    parten en DECIDIDAS (ambos extremos asignados; se sabe si estan cortadas)
+    e INDECISAS (al menos un extremo libre).  Siendo pi_dec el peso de las
+    decididas cortadas y W_und el peso de las indecisas, cada indecisa
+    aportara 0 o w_sigma, luego
+
+        pi_dec  <=  pi_final  <=  pi_dec + W_und .
+
+    De ahi las dos podas, EXACTAS (son cotas del valor alcanzable, no
+    estimaciones):
+
+        pi_dec > hi               -> cortar  (pi solo puede crecer)
+        pi_dec + W_und < lo       -> cortar  (ni cortando todo se llega)
+
+    [lo, hi] es la envolvente de los pi admisibles, o sea
+    min/max(c2_keep) - B.  El llamante sigue comprobando la pertenencia exacta
+    a c2_keep en la hoja, porque c2_keep puede no ser un intervalo.
+
+    La condicion de estabilidad 2 w(g) < total solo vuelve las cotas
+    CONSERVADORAS (hay opciones "0 o w" que no son realizables), nunca
+    incorrectas.
+    """
+    n = len(active)
+    if n < 3:
+        return
+    w = [weighted[i] for i in active]
+    rg = []
+    blocks = []
+    pi_dec = 0
+    W_und = W_total
+
+    def rec(mx):
+        nonlocal pi_dec, W_und
+        d = len(rg)
+        if d == n:
+            if lo <= pi_dec <= hi:
+                yield tuple(rg), len(blocks)
+            return
+        wi = w[d]
+        for v in range(mx + 1):
+            new = v == len(blocks)
+            if new:
+                blocks.append(0)
+            blocks[v] += wi
+            if 2 * blocks[v] < total:
+                dpi = 0
+                dw = 0
+                for (pp, ww) in inc[d]:
+                    dw += ww
+                    if rg[pp] != v:
+                        dpi += ww
+                pi_dec += dpi
+                W_und -= dw
+                if pi_dec <= hi and pi_dec + W_und >= lo:
+                    rg.append(v)
+                    yield from rec(max(mx, v + 1))
+                    rg.pop()
+                pi_dec -= dpi
+                W_und += dw
+            blocks[v] -= wi
+            if new:
+                blocks.pop()
+
+    yield from rec(0)
+
+
 def rgs_to_pattern(rg, nblocks, active):
     """La tupla de frozensets que stable_patterns habria devuelto."""
     gr = [[] for _ in range(nblocks)]

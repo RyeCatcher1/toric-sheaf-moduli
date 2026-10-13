@@ -15,8 +15,9 @@ from toric_stability import Fan, KlyachkoFiltration, KlyachkoBundle
 from betti_helpers import compute_E_intersection, m_from_E_intersection, classify_weights_fast
 from singularity_enum import enumerate_same_cone_configs
 from fast_arith import (ext1_from_m, c2_closed, stable_patterns,
-                        stable_patterns_rgs, rgs_to_pattern,
-                        rgs_labels, c2_closed_lab)
+                        stable_patterns_rgs, stable_patterns_rgs_bb,
+                        cone_structure, rgs_to_pattern, rgs_labels,
+                        c2_closed_lab)
 
 def normalize_rays(rays):
     """GL_2(Z) change of coordinates sending rays[0], rays[1] to e1, e2.
@@ -371,12 +372,17 @@ def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10,
             # frozensets y la asignacion de rectas) si el c_2 esta en el
             # conjunto que el llamante va a usar.  Mismo resultado que la
             # rama de arriba, filtrado por c2 in c2_keep.
-            sA=None
-            for rg,nb in stable_patterns_rgs(active,weighted,total):
-                if sA is None:
-                    sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
-                    sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
-                    base=ivec(sA,sAD)
+            if len(active)<3:continue
+            sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+            sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+            base=ivec(sA,sAD)
+            # c_2 = base + pi(pat), con pi = peso del CORTE.  Se poda el arbol
+            # con  pi_dec <= pi_final <= pi_dec + W_und  (ver
+            # fast_arith.stable_patterns_rgs_bb).  La ventana es la envolvente
+            # de los c2 utiles; la pertenencia exacta se sigue comprobando.
+            inc,Wtot=cone_structure(active,deltas,cones)
+            lo=min(c2_keep)-base; hi=max(c2_keep)-base
+            for rg,nb in stable_patterns_rgs_bb(active,weighted,total,inc,Wtot,lo,hi):
                 lab=rgs_labels(rg,active,e)
                 c2=c2_closed_lab(deltas,lab,cones,base)
                 if c2 not in c2_keep:continue
