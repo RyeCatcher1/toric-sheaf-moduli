@@ -1,0 +1,9802 @@
+[
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 0,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 0,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": -3,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -3,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -2,
+    -1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": -3,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -3,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    -2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "P2+2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 4,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F0+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 3,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 8,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 8,
+  "n_odd_rulings": 0,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 6,
+  "n_odd_rulings": 2,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F1+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 2,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 4,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 4,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 4,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 4,
+  "expdim": 5,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": -3,
+  "expdim": 0,
+  "n_chambers": 1,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": true
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -3,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 1,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": true
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 4,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    3
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 4,
+  "expdim": 5,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 5,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "expdim": 0,
+  "n_chambers": 2,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "expdim": 4,
+  "n_chambers": 5,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "expdim": 3,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "expdim": 1,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "expdim": 5,
+  "n_chambers": 3,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "expdim": 2,
+  "n_chambers": 1,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "expdim": 6,
+  "n_chambers": 2,
+  "n_odd_rulings": 0,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "expdim": 2,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "expdim": 6,
+  "n_chambers": 7,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 4,
+  "expdim": 1,
+  "n_chambers": 3,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ },
+ {
+  "surface": "F2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 4,
+  "expdim": 5,
+  "n_chambers": 6,
+  "n_odd_rulings": 1,
+  "n_rulings": 1,
+  "predicted_all_empty": false
+ }
+]

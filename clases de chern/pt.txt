@@ -1,0 +1,3 @@
+OBJETIVO  P(T_P2) = Fl(1,2;3):  dim 3, Betti {0: 1, 2: 2, 4: 2, 6: 1}, e = 6, (-K)^3 = 48, (-K)^3+4e = 72, grafo K_{3,3}
+compara:  V_7 = Bl_pt P^3 tiene los MISMOS Betti y e;  se separan solo por el volumen (56) y el grafo (prisma)
+

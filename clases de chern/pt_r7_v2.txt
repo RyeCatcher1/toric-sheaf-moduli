@@ -1,0 +1,103 @@
+OBJETIVO  P(T_P2): (-K)^3=48, e=6  ->  (-K)^3+4e = 72
+se busca una VIOLACION de  (-K)^3+4e = 80  (628/628 hasta ahora)
+
+1740 casos con dim M = 3 (7..7 rayos), md=5, 14 procesos
+
+  [1/1740] *** TRUNCADO (b_0=0) ***  P2+4 c1=[0, 0, 1, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=7 sat=True: e=10 vol=40 chern=80 loci=10
+  [2/1740] *** TRUNCADO (b_0=0) ***  P2+4 c1=[0, 1, 0, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=7 sat=True: e=10 vol=40 chern=80 loci=10
+  [25/1740] 5 s  (0.21 s/caso)  marcados=2
+  [33/1740] *** TRUNCADO (b_0=0) ***  P2+4 c1=[1, 0, 0, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=6 sat=False: e=9 vol=None chern=None loci=9
+  [35/1740] *** indeterminado (4 componentes de dim > 0) ***  P2+4 c1=[1, 1, 0, 1, 0] c2=1 H=[1, 4, 4, 9, 1]
+        md=5: e=10 vol=None chern=None loci=12 | recheck md=6 sat=True: e=10 vol=None chern=None loci=12
+  [37/1740] *** TRUNCADO (b_0=0) ***  P2+4 c1=[1, 1, 1, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=6 sat=False: e=9 vol=None chern=None loci=9
+  [40/1740] *** TRUNCADO (b_0=0) ***  P2+4 c1=[1, 1, 1, 1, 1] c2=2 H=[1, 3, 9, 8, 1]
+        md=5: e=8 vol=None chern=None loci=8 | recheck md=6 sat=False: e=10 vol=40 chern=80 loci=10
+  [50/1740] 216 s  (4.33 s/caso)  marcados=6
+  [75/1740] 216 s  (2.88 s/caso)  marcados=6
+  [100/1740] 216 s  (2.16 s/caso)  marcados=6
+  [125/1740] 216 s  (1.73 s/caso)  marcados=6
+  [150/1740] 216 s  (1.44 s/caso)  marcados=6
+  [175/1740] 216 s  (1.24 s/caso)  marcados=6
+  [200/1740] 216 s  (1.08 s/caso)  marcados=6
+  [225/1740] 216 s  (0.96 s/caso)  marcados=6
+  [250/1740] 216 s  (0.87 s/caso)  marcados=6
+  [275/1740] 216 s  (0.79 s/caso)  marcados=6
+  [300/1740] 216 s  (0.72 s/caso)  marcados=6
+  [325/1740] 216 s  (0.67 s/caso)  marcados=6
+  [350/1740] 216 s  (0.62 s/caso)  marcados=6
+  [375/1740] 216 s  (0.58 s/caso)  marcados=6
+  [400/1740] 216 s  (0.54 s/caso)  marcados=6
+  [425/1740] 216 s  (0.51 s/caso)  marcados=6
+  [450/1740] 217 s  (0.48 s/caso)  marcados=6
+  [475/1740] 217 s  (0.46 s/caso)  marcados=6
+  [500/1740] 217 s  (0.43 s/caso)  marcados=6
+  [525/1740] 217 s  (0.41 s/caso)  marcados=6
+  [550/1740] 217 s  (0.39 s/caso)  marcados=6
+  [575/1740] 217 s  (0.38 s/caso)  marcados=6
+  [600/1740] 217 s  (0.36 s/caso)  marcados=6
+  [625/1740] 217 s  (0.35 s/caso)  marcados=6
+  [650/1740] 217 s  (0.33 s/caso)  marcados=6
+  [675/1740] 217 s  (0.32 s/caso)  marcados=6
+  [700/1740] 217 s  (0.31 s/caso)  marcados=6
+  [725/1740] 217 s  (0.30 s/caso)  marcados=6
+  [750/1740] 217 s  (0.29 s/caso)  marcados=6
+  [775/1740] 217 s  (0.28 s/caso)  marcados=6
+  [800/1740] 217 s  (0.27 s/caso)  marcados=6
+  [825/1740] 217 s  (0.26 s/caso)  marcados=6
+  [850/1740] 217 s  (0.25 s/caso)  marcados=6
+  [875/1740] 217 s  (0.25 s/caso)  marcados=6
+  [900/1740] 217 s  (0.24 s/caso)  marcados=6
+  [925/1740] 217 s  (0.23 s/caso)  marcados=6
+  [950/1740] 217 s  (0.23 s/caso)  marcados=6
+  [975/1740] 217 s  (0.22 s/caso)  marcados=6
+  [1000/1740] 217 s  (0.22 s/caso)  marcados=6
+  [1025/1740] 217 s  (0.21 s/caso)  marcados=6
+  [1050/1740] 217 s  (0.21 s/caso)  marcados=6
+  [1075/1740] 217 s  (0.20 s/caso)  marcados=6
+  [1100/1740] 217 s  (0.20 s/caso)  marcados=6
+  [1125/1740] 217 s  (0.19 s/caso)  marcados=6
+  [1150/1740] 217 s  (0.19 s/caso)  marcados=6
+  [1175/1740] 217 s  (0.18 s/caso)  marcados=6
+  [1200/1740] 217 s  (0.18 s/caso)  marcados=6
+  [1225/1740] 217 s  (0.18 s/caso)  marcados=6
+  [1250/1740] 217 s  (0.17 s/caso)  marcados=6
+  [1275/1740] 217 s  (0.17 s/caso)  marcados=6
+  [1300/1740] 217 s  (0.17 s/caso)  marcados=6
+  [1325/1740] 217 s  (0.16 s/caso)  marcados=6
+  [1350/1740] 217 s  (0.16 s/caso)  marcados=6
+  [1375/1740] 217 s  (0.16 s/caso)  marcados=6
+  [1400/1740] 217 s  (0.15 s/caso)  marcados=6
+  [1425/1740] 217 s  (0.15 s/caso)  marcados=6
+  [1450/1740] 217 s  (0.15 s/caso)  marcados=6
+  [1475/1740] 217 s  (0.15 s/caso)  marcados=6
+  [1500/1740] 217 s  (0.14 s/caso)  marcados=6
+  [1525/1740] 217 s  (0.14 s/caso)  marcados=6
+  [1550/1740] 217 s  (0.14 s/caso)  marcados=6
+  [1575/1740] 217 s  (0.14 s/caso)  marcados=6
+  [1600/1740] 217 s  (0.14 s/caso)  marcados=6
+  [1625/1740] 217 s  (0.13 s/caso)  marcados=6
+  [1650/1740] 217 s  (0.13 s/caso)  marcados=6
+  [1675/1740] 217 s  (0.13 s/caso)  marcados=6
+  [1700/1740] 217 s  (0.13 s/caso)  marcados=6
+  [1725/1740] 217 s  (0.13 s/caso)  marcados=6
+
+==========================================================================
+evaluados: 1740 de 1740   en 217 s
+
+  (chern, e, (-K)^3) -> casos
+    (None, None, None)             1715
+    (80, 10, '40')                 13
+    (80, 8, '48')                  6
+    (None, 9, None)                4
+    (None, 10, None)               1
+    (None, 8, None)                1
+
+  VIOLACIONES de (-K)^3+4e = 80 : 0
+  casos con e = 6               : 0
+  indeterminados (no descartados): 6
+
+-> C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2_r7.json

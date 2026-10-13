@@ -1,0 +1,745 @@
+254 superficies | dim 3 | Fano via grafo de fingerprints
+[     2s] F0         c1=[1, 1] c2=2 H=[2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     3s] F0         c1=[1, 1] c2=2 H=[1, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     3s] F2         c1=[0, 1] c2=2 H=[1, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     5s] dP7        c1=[1, 0, 1] c2=1 H=[3, 4, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[     7s] dP7        c1=[1, 0, 1] c2=1 H=[2, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[     7s] dP7        c1=[1, 0, 1] c2=1 H=[5, 6, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[     8s] dP7        c1=[1, 0, 1] c2=1 H=[2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    11s] P2+2       c1=[1, 0, 0] c2=1 H=[1, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    11s] P2+2       c1=[1, 0, 0] c2=1 H=[1, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    14s] P2+2       c1=[0, 1, 1] c2=2 H=[1, 2, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    15s] P2+2       c1=[0, 1, 1] c2=2 H=[3, 4, 2]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    16s] P2+2       c1=[1, 1, 1] c2=2 H=[1, 2, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    18s] P2+2       c1=[1, 1, 1] c2=2 H=[4, 5, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    19s] P2+2       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    20s] P2+2       c1=[1, 1, 1] c2=2 H=[1, 2, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    21s] P2+2       c1=[1, 1, 0] c2=2 H=[4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    23s] P2+2       c1=[1, 1, 0] c2=2 H=[2, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    24s] P2+2       c1=[1, 1, 0] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    25s] P2+2       c1=[1, 1, 0] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    28s] P2+2       c1=[0, 1, 0] c2=1 H=[1, 2, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    28s] P2+2       c1=[0, 1, 0] c2=1 H=[1, 2, 6]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    31s] P2+2       c1=[1, 0, 0] c2=1 H=[2, 5, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    32s] P2+2       c1=[1, 0, 0] c2=1 H=[2, 7, 6]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    34s] P2+2       c1=[0, 0, 1] c2=1 H=[6, 7, 2]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    35s] P2+2       c1=[0, 0, 1] c2=1 H=[4, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    37s] P2+2       c1=[0, 1, 0] c2=1 H=[6, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    38s] P2+2       c1=[0, 1, 0] c2=1 H=[4, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    41s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 2, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    42s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    43s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 2, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    44s] F0+1       c1=[0, 1, 1] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    45s] F0+1       c1=[1, 1, 1] c2=2 H=[1, 2, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    46s] F0+1       c1=[1, 1, 1] c2=2 H=[4, 5, 2]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    47s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    48s] F0+1       c1=[1, 1, 1] c2=2 H=[1, 2, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    50s] F0+1       c1=[1, 1, 1] c2=2 H=[5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    51s] F0+1       c1=[1, 1, 1] c2=2 H=[3, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    53s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    54s] F0+1       c1=[1, 1, 1] c2=2 H=[2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    56s] F1+1       c1=[1, 0, 0] c2=1 H=[1, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    57s] F1+1       c1=[1, 0, 0] c2=1 H=[1, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    60s] F1+1       c1=[0, 1, 1] c2=2 H=[1, 2, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    61s] F1+1       c1=[0, 1, 1] c2=2 H=[3, 4, 2]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    63s] F1+1       c1=[1, 1, 0] c2=2 H=[4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    64s] F1+1       c1=[1, 1, 0] c2=2 H=[2, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    66s] F1+1       c1=[1, 1, 0] c2=2 H=[1, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    66s] F1+1       c1=[1, 1, 0] c2=2 H=[1, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    70s] F2+1       c1=[0, 0, 1] c2=2 H=[2, 7, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    71s] F2+1       c1=[0, 0, 1] c2=2 H=[1, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    73s] F2+1       c1=[0, 0, 1] c2=2 H=[2, 3, 2]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    75s] F2+1       c1=[0, 0, 1] c2=2 H=[1, 3, 3]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    78s] F2+1       c1=[0, 1, 1] c2=2 H=[3, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    79s] F2+1       c1=[0, 1, 1] c2=2 H=[1, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[    85s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[    86s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[    90s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    94s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    96s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    97s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[    99s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   101s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   102s] dP6        c1=[0, 1, 0, 1] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   103s] dP6        c1=[0, 1, 0, 1] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   108s] dP6        c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   112s] dP6        c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   118s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   122s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   123s] dP6        c1=[1, 0, 1, 0] c2=1 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   126s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   127s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   129s] dP6        c1=[1, 0, 1, 0] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   131s] dP6        c1=[1, 0, 1, 0] c2=1 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   132s] dP6        c1=[1, 0, 1, 0] c2=1 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   134s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   135s] dP6        c1=[1, 0, 1, 0] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   141s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   142s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   146s] dP6        c1=[1, 1, 1, 1] c2=2 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   148s] dP6        c1=[1, 1, 1, 1] c2=2 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   151s] dP6        c1=[1, 1, 1, 1] c2=2 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   152s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   155s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   155s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   158s] dP6        c1=[1, 1, 1, 1] c2=2 H=[2, 4, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   159s] dP6        c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   170s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   172s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 8, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   174s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 10, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   186s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   197s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   204s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 11, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   207s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   211s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 7, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   214s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 8, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   230s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 6, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   242s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 9, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   257s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   268s] P2+3       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 8, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   275s] P2+3       c1=[1, 0, 1, 1] c2=2 H=[3, 4, 10, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   277s] P2+3       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   279s] P2+3       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 8, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   280s] P2+3       c1=[1, 0, 1, 1] c2=2 H=[1, 3, 10, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   290s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 2, 7, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   292s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 2, 7, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   296s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   297s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   310s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[4, 13, 10, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   314s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[2, 7, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   316s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[1, 5, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   319s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[2, 7, 7, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   319s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   333s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 7, 7, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   340s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 4, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   353s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 7, 4]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   357s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 5, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   359s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[2, 7, 7, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   361s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 5, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   361s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   373s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   381s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 5, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   391s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 7, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   397s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   399s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   400s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   402s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   404s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   404s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   406s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[2, 5, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   407s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   414s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   417s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   419s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[2, 7, 6, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   420s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 6, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   421s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   429s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   434s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   439s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   442s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   444s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   446s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   451s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   454s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   461s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[3, 7, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   466s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   468s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   470s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   472s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 5, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   473s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   474s] P2+3       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   480s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   481s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 7, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   489s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   493s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   495s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   498s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   504s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 5, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   506s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   514s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[2, 3, 5, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   518s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 6, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   520s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[4, 5, 7, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   521s] P2+3       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 6, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   529s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   540s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 6, 5]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   542s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 6, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   545s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   546s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   547s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[2, 4, 7, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   555s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   561s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   570s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   582s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   584s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 5, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   587s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[7, 15, 9, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   596s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   602s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[6, 13, 8, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   606s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 9, 6, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   611s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   614s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 4, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   619s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   624s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   626s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   631s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   634s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   639s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   640s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 6]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   642s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   646s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 11]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   650s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   653s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   655s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   658s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   661s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   664s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 8, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   672s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   678s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   685s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   688s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 3, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   689s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   691s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 2, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   692s] P2+3       c1=[0, 1, 1, 1] c2=2 H=[3, 5, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   699s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 8, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   703s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   710s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   712s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 5, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   713s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 7, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   714s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   722s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   723s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   727s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   730s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   733s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 5, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   734s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   737s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 4, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   740s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 4, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   741s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   745s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 8]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   748s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   753s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   760s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   765s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   768s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   769s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   771s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 13, 8, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   775s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   782s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   786s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   787s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[9, 19, 11, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   789s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[5, 11, 7, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   791s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 5, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   793s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   800s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[2, 3, 7, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   801s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 6, 5]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   805s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[2, 3, 5, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   807s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   808s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 8, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   816s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 5, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   822s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 5]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   824s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[7, 8, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   826s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   828s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   829s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 11, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   837s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   842s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   850s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[2, 3, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   851s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   856s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[6, 7, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   860s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   863s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   865s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   866s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 7, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   867s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 3, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   870s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 4, 8, 7]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   877s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   879s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   882s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   888s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   890s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   891s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   892s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   893s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   895s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   896s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   901s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   905s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  FANO  -> (P^1)^3
+[   912s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 3, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   916s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   918s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   920s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   921s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   922s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 6, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   924s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   924s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   926s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 6, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   927s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   932s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 6, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   933s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 5, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   936s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 5, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   939s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 6, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   941s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   942s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 2, 1]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   945s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 3, 2]  unico, coincide        pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   946s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 6, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   948s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 4, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   949s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   958s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   961s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[1, 3, 3, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[   963s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[1, 6, 7, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   964s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[2, 6, 5, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[   965s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   973s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   978s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 5, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   983s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[5, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[   987s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[5, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   989s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[   991s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[3, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   997s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[   999s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 6, 5, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1001s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 7, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1003s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1003s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1008s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[6, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1011s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[6, 4, 5, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1013s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[7, 4, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1015s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[4, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1017s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[2, 3, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1023s] P2+3       c1=[1, 1, 1, 1] c2=2 H=[1, 5, 5, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1028s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 6, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1029s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 8, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1036s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1040s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[9, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1044s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[5, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1046s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[3, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1051s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1052s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 6, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1053s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1055s] P2+3       c1=[1, 1, 0, 0] c2=2 H=[1, 8, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1060s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[8, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1062s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[6, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1065s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[4, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1067s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[2, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1073s] P2+3       c1=[1, 1, 1, 0] c2=2 H=[1, 6, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1081s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 2, 4, 9]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1083s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 2, 4, 11]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1087s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[1, 2, 4, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1098s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1108s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 4, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1118s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 2, 5, 9]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1120s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 2, 4, 10]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1122s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 2, 4, 12]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1124s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 2, 4, 8]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1133s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[2, 5, 5, 11]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1135s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 3, 4, 10]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1136s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[2, 5, 4, 9]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1137s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 3, 3, 8]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1147s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1156s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 8]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1162s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 10]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1167s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[1, 3, 3, 9]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1170s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[2, 5, 4, 10]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1173s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[1, 3, 4, 11]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1175s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[1, 3, 3, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1177s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[1, 5, 5, 11]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1187s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[2, 3, 9, 7]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1189s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 2, 7, 6]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1194s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[4, 5, 12, 11]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1196s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[2, 3, 8, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1197s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[1, 3, 9, 8]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1208s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 8, 6]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1216s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 9, 8]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1227s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 8, 7]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1234s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 9, 7]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1243s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[2, 3, 9, 7]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1245s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 2, 7, 6]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1249s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1250s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 8]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1253s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[1, 5, 15, 11]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1259s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[2, 3, 7, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1260s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 6, 5]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1263s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[2, 3, 5, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1265s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1266s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 8, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1273s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 5, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1278s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 5]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1280s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[7, 8, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1282s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1283s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1284s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 11, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1290s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1295s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1300s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[2, 3, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1302s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1306s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[6, 7, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1309s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1311s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1312s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1313s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 7, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1314s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 3, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1317s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[1, 4, 8, 7]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1326s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[3, 10, 8, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1336s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 13, 11, 10]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1341s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 13, 10, 8]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1350s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[5, 16, 13, 11]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1352s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[4, 13, 11, 10]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1354s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[4, 14, 11, 9]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1354s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[3, 11, 9, 8]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1363s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[5, 16, 12, 11]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1366s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[3, 10, 8, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1367s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[4, 14, 12, 11]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1369s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[4, 15, 12, 10]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1370s] P2+3       c1=[1, 1, 1, 0] c2=1 H=[3, 12, 10, 9]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1380s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[4, 9, 15, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1390s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[4, 9, 15, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1401s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[4, 9, 15, 7]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1403s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[4, 11, 19, 9]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1405s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[4, 13, 23, 11]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1415s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[5, 11, 19, 9]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1418s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[4, 10, 17, 8]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1420s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[4, 12, 21, 10]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1421s] P2+3       c1=[1, 1, 0, 0] c2=1 H=[4, 14, 25, 12]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1427s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[3, 7, 5, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1434s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[10, 21, 12, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1438s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1442s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[6, 13, 8, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1450s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 9, 7, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1453s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1460s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[3, 9, 7, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1462s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[3, 11, 9, 8]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1473s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 11, 9, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1481s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[5, 11, 7, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1485s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1488s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[7, 15, 9, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1490s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[11, 23, 13, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1492s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 9, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1494s] P2+3       c1=[1, 1, 0, 1] c2=1 H=[3, 11, 9, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1500s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[8, 9, 11, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1504s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[6, 7, 9, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1512s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[4, 5, 7, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1522s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[6, 7, 9, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1530s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 6, 9, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1533s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 8, 13, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1536s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 10, 17, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1538s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[4, 12, 21, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1549s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[8, 9, 11, 5]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1552s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 7, 9, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1554s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[8, 9, 11, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1557s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1565s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 7, 11, 5]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1568s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 9, 15, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1570s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 11, 19, 9]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1577s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[5, 6, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1581s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[6, 7, 3, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1586s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[6, 8, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1588s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[3, 4, 2, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1591s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[3, 5, 3, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1602s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 5, 3, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1609s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[4, 6, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1621s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[5, 6, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1629s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 5, 3, 2]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1633s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1635s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 10, 8, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1638s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[4, 11, 8, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1639s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[3, 9, 7, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1649s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 7, 3, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1651s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[5, 6, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1657s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[7, 8, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1660s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1668s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 6, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1669s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[6, 8, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1672s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 9, 7, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1674s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[4, 10, 7, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1675s] P2+3       c1=[1, 0, 1, 1] c2=1 H=[3, 8, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1693s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[7, 15, 9, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1696s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[13, 27, 15, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1699s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[9, 19, 11, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1711s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[7, 15, 9, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1721s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[9, 19, 11, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1725s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[8, 17, 10, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1727s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[12, 25, 14, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1729s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[10, 21, 12, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1738s] P2+3       c1=[1, 0, 0, 0] c2=1 H=[7, 15, 9, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1745s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[10, 11, 13, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1749s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[11, 13, 16, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1751s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[10, 11, 13, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1751s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[9, 11, 14, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1762s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[7, 8, 10, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1773s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[11, 12, 16, 5]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1777s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[11, 12, 14, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1781s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[7, 8, 10, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1783s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[9, 10, 12, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1785s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[10, 12, 15, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1798s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[10, 11, 13, 4]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1807s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[8, 10, 13, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1818s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[6, 7, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1825s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[7, 9, 3, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1833s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[8, 9, 3, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1835s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[7, 9, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1842s] P2+3       c1=[0, 0, 1, 1] c2=1 H=[11, 15, 5, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1862s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[7, 8, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1876s] P2+3       c1=[0, 1, 0, 1] c2=1 H=[7, 9, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1896s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[11, 12, 5, 4]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1899s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[8, 9, 3, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1902s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[7, 8, 3, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1903s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[6, 7, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1904s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[7, 9, 3, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1916s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 9, 3, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1923s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[6, 8, 3, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  1934s] P2+3       c1=[0, 0, 0, 1] c2=1 H=[7, 3, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1940s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[10, 3, 3, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1943s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[9, 4, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1947s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[10, 4, 3, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1948s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[11, 5, 5, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1955s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[9, 3, 3, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  1961s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[10, 4, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  1968s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[11, 4, 3, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  1970s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[7, 3, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1975s] P2+3       c1=[0, 1, 1, 1] c2=1 H=[11, 5, 5, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  1994s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[10, 4, 3, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2005s] P2+3       c1=[1, 0, 0, 1] c2=1 H=[8, 4, 5, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2028s] P2+3       c1=[0, 0, 1, 0] c2=1 H=[7, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2042s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[13, 4, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2049s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[9, 4, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2056s] P2+3       c1=[0, 1, 0, 0] c2=1 H=[7, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2069s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[12, 4, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2076s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[10, 4, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2083s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[8, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2088s] P2+3       c1=[0, 1, 1, 0] c2=1 H=[9, 5, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2110s] P2+3       c1=[1, 0, 1, 0] c2=1 H=[7, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2118s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2124s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2134s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[3, 7, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2137s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2143s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2146s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 3, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2149s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2160s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2172s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2179s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2184s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 6, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2186s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 10, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2188s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2195s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 5]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2200s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2212s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2214s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2222s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2224s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2230s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2234s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 2, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2239s] F0+2       c1=[0, 0, 1, 1] c2=2 H=[1, 4, 8, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2248s] F0+2       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 6, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2250s] F0+2       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 8, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2263s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 4, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2276s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2287s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 6, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2292s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2294s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2298s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2316s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 7, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2327s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 3]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2332s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2334s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2338s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 6, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2341s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2342s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 5, 5, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2346s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 5, 4, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2347s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2362s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2366s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2370s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[2, 7, 6, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2373s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 6, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2374s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2388s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2398s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2406s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 6]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2412s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2418s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2420s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2432s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2436s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2447s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 3, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2449s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2457s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 4, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2461s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 2, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2471s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 4, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2473s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 5, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2476s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 7, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2479s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[2, 7, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2481s] F0+2       c1=[0, 1, 1, 1] c2=2 H=[1, 8, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2496s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2505s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2510s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 5, 2, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2513s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 8, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2516s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 8, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2518s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2533s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[2, 3, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2544s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2557s] F0+2       c1=[1, 1, 1, 0] c2=2 H=[2, 3, 4, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2560s] F0+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 4, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2566s] F0+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 2, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2568s] F0+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 5, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2573s] F0+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2584s] F0+2       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2594s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[3, 4, 6, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2597s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[5, 6, 8, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2607s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 8]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2613s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2623s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2626s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 6]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2629s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 10]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2639s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 11]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2645s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 7]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2652s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 6, 8, 3]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2656s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2663s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2668s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 2, 4, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2674s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 8, 5]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2682s] F0+2       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 8]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2686s] F0+2       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 6]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2696s] F0+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2708s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[2, 5, 4, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2717s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 4, 6]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2723s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 9, 6, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2725s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[8, 17, 10, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2728s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[6, 13, 8, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2737s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2748s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[3, 7, 5, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2754s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 4]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2757s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[9, 19, 11, 4]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2760s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[5, 11, 7, 4]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2764s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 5, 8]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2768s] F0+2       c1=[1, 0, 1, 1] c2=1 H=[1, 3, 3, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2778s] F0+2       c1=[0, 0, 0, 1] c2=1 H=[4, 3, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2785s] F0+2       c1=[0, 1, 0, 0] c2=1 H=[8, 3, 3, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2790s] F0+2       c1=[0, 1, 0, 0] c2=1 H=[6, 3, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2803s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[6, 4, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2810s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 4, 5, 2]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2815s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 6, 9, 4]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2819s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 8, 13, 6]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2821s] F0+2       c1=[1, 0, 0, 1] c2=1 H=[4, 10, 17, 8]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2830s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[8, 3, 3, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2835s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[6, 3, 3, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2840s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 3, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2848s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 5, 7, 3]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2852s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[8, 5, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2855s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 7, 11, 5]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2857s] F0+2       c1=[1, 1, 0, 1] c2=1 H=[4, 9, 15, 7]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2865s] F0+2       c1=[0, 0, 1, 0] c2=1 H=[3, 4, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2872s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[10, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2876s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[8, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2881s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[6, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2884s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[4, 4, 2, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2892s] F0+2       c1=[0, 1, 0, 1] c2=1 H=[4, 6, 3, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2900s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[3, 6, 4, 3]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2902s] F0+2       c1=[1, 0, 1, 0] c2=1 H=[3, 8, 6, 5]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2909s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[11, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2915s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[7, 4, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2921s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 4, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2932s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 4, 2, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2938s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[5, 8, 4, 1]  ambiguo (4), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  2941s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 6, 4, 3]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  2943s] F0+2       c1=[1, 1, 1, 1] c2=2 H=[3, 8, 6, 5]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2966s] F1+2       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  2970s] F1+2       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 8, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  2974s] F1+2       c1=[0, 1, 0, 0] c2=1 H=[1, 3, 10, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  2996s] F1+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3020s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3033s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 11, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3040s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3047s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 7, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3054s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 8, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3080s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 6, 2]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3098s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 9, 1]  ambiguo (2), A = compl [1] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3123s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3140s] F1+2       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 8, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3150s] F1+2       c1=[1, 0, 1, 1] c2=2 H=[3, 4, 10, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3155s] F1+2       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3157s] F1+2       c1=[1, 0, 1, 1] c2=2 H=[1, 2, 8, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3160s] F1+2       c1=[1, 0, 1, 1] c2=2 H=[1, 3, 10, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3176s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 2, 7, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3179s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 2, 7, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3188s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3190s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 3, 9, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3215s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[4, 13, 10, 1]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3222s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[2, 7, 6, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3227s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[1, 5, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3232s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[2, 7, 7, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3234s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3259s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[2, 7, 7, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3274s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 4, 4, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3299s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 7, 4]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3306s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 4, 5, 2]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3310s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[2, 7, 7, 1]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3314s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 5, 5, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3315s] F1+2       c1=[1, 1, 0, 0] c2=1 H=[1, 5, 5, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3339s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[2, 7, 6, 1]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3351s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 5, 2]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3357s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[3, 7, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3362s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 4, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3364s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3365s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 6, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3366s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 5, 2, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3368s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 7, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3369s] F1+2       c1=[0, 1, 1, 0] c2=2 H=[1, 3, 8, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3373s] F1+2       c1=[1, 0, 0, 0] c2=1 H=[1, 5, 2, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3375s] F1+2       c1=[1, 0, 0, 0] c2=1 H=[1, 7, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3381s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 2, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3384s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 9, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3387s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 7, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3392s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 5, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3403s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[2, 5, 2, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3407s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 3, 3, 1]  ambiguo (4), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3422s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[2, 3, 5, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3431s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 6, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3435s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[4, 5, 7, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3437s] F1+2       c1=[0, 0, 1, 1] c2=2 H=[1, 3, 6, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3453s] F1+2       c1=[0, 1, 0, 0] c2=1 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3467s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 6, 5]  pesos dependientes     pts=8 aristas=16 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3469s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 6, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3471s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 4, 3]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3472s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 6, 3]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3473s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[2, 4, 7, 4]  pesos dependientes     pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3480s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 2, 4, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3485s] F1+2       c1=[1, 0, 1, 0] c2=1 H=[1, 3, 6, 4]  ambiguo (2), A = compl [2] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3496s] F1+2       c1=[0, 0, 1, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3506s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3509s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 7, 5, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3513s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[7, 15, 9, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3526s] F1+2       c1=[1, 0, 0, 0] c2=1 H=[1, 3, 3, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3532s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[6, 13, 8, 4]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3535s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[4, 9, 6, 4]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3539s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[2, 5, 4, 4]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3542s] F1+2       c1=[1, 1, 1, 1] c2=2 H=[1, 4, 4, 5]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3550s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 2, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3561s] F1+2       c1=[0, 1, 0, 1] c2=1 H=[1, 3, 3, 1]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3569s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 3, 1]  pesos dependientes     pts=8 aristas=14 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3571s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 3, 2]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3573s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 4, 2, 1]  pesos dependientes     pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3574s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[1, 2, 2, 1]  pesos dependientes     pts=8 aristas=17 (NO 3-reg)  rho=3 idx=2 vol=48  no Fano
+[  3575s] F1+2       c1=[0, 1, 1, 1] c2=2 H=[3, 5, 3, 1]  pesos dependientes     pts=6 aristas=11 (NO 3-reg)  rho=2 idx=2 vol=56  no Fano
+[  3579s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 8, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3582s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 3, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3588s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 3, 2]  ambiguo (4), A = compl [3] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3589s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 5, 1]  ambiguo (4), A = compl [4] pts=8 aristas=12  rho=3 idx=2 vol=48  no Fano
+[  3591s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 2, 7, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3592s] F1+2       c1=[1, 0, 0, 1] c2=1 H=[1, 3, 8, 1]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3598s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 7, 2]  unico, coincide        pts=6 aristas=9  rho=2 idx=2 vol=56  FANO  -> V_7 = Bl_pt P^3
+[  3599s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[1, 2, 6, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[  3602s] F1+2       c1=[1, 1, 1, 0] c2=2 H=[3, 4, 2, 1]  unico, coincide        pts=4 aristas=6  rho=1 idx=4 vol=64  FANO  -> P^3
+[presupuesto agotado]
+
+==============================================================================
+  Fano                               326
+  componentes de dim > 0             26
+  no Fano                            402
+  ok                                 728
+  vacio                              168
+
+  FANO encontrados  (rho, indice, (-K)^3, tipo, identificacion):
+    (1, 4, '64', 'unico, coincide', 'P^3')   x94
+    (1, 4, '64', 'pesos dependientes', 'P^3')   x74
+    (2, 2, '56', 'unico, coincide', 'V_7 = Bl_pt P^3')   x128
+    (2, 2, '56', 'pesos dependientes', 'V_7 = Bl_pt P^3')   x26
+    (3, 2, '48', 'ambiguo (4), A = compl [1]', '(P^1)^3')   x4
+  escrito search_fano_fp_dep.json

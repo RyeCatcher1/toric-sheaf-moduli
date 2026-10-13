@@ -93,7 +93,12 @@ def precompute_all_loci(rays, H_basis, target_c1, c2_target, max_delta=10, progr
     # be shown.
     say(f"Planning: stable bundles (c2 of layers d=0..{max_d}) ...")
     t_plan = time.time()
-    all_vbs = search_stable(fan, D_in_basis, int_matrix, target_c1, H_basis, max_delta)
+    # Solo se usan los c2 de las capas d = 0..max_d, asi que se pasan a
+    # search_stable para que NO materialice las demas particiones (medido:
+    # 34004 resultados construidos para quedarse con 8).
+    c2_keep = set(c2_target - d for d in range(max_d + 1))
+    all_vbs = search_stable(fan, D_in_basis, int_matrix, target_c1,
+                            H_basis, max_delta, c2_keep=c2_keep)
     plan = []                                   # (d, c2b, [(vb, bundle, cfgs)])
     for d in range(max_d + 1):
         c2b = c2_target - d

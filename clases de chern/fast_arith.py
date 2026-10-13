@@ -220,6 +220,88 @@ def c2_closed(A_vals, deltas, pat, cones, sA_dot_sAD):
     return sA_dot_sAD + pi
 
 
+def stable_patterns_rgs(active, weighted, total):
+    """GENERADOR de las mismas particiones que stable_patterns, pero devuelve
+    la *restricted growth string* en vez de la tupla de frozensets.
+
+    Emite (rg, nblocks) donde rg[idx] es el indice de grupo del rayo
+    active[idx], en el MISMO orden que stable_patterns.  Reconstruir la tupla
+    de frozensets a partir de rg da exactamente el mismo objeto, con los
+    grupos en el mismo orden de aparicion.
+
+    POR QUE.  stable_patterns materializa `tuple(frozenset(g) for g in gr)`
+    para CADA particion estable y las acumula todas en una lista; medido, eso
+    era el 27% del tiempo de get_loci (1.6 M construcciones de frozenset para
+    medio millon de particiones, de las que al final sobreviven unas pocas
+    tras filtrar por c_2).  Con la rg se puede calcular c_2 y filtrar ANTES de
+    construir nada.
+    """
+    n = len(active)
+    if n < 3:
+        return
+    w = [weighted[i] for i in active]
+    rg = []
+    blocks = []
+
+    def rec(mx):
+        if len(rg) == n:
+            yield tuple(rg), len(blocks)
+            return
+        wi = w[len(rg)]
+        for v in range(mx + 1):
+            new = v == len(blocks)
+            if new:
+                blocks.append(0)
+            blocks[v] += wi
+            if 2 * blocks[v] < total:
+                rg.append(v)
+                yield from rec(max(mx, v + 1))
+                rg.pop()
+            blocks[v] -= wi
+            if new:
+                blocks.pop()
+
+    yield from rec(0)
+
+
+def rgs_to_pattern(rg, nblocks, active):
+    """La tupla de frozensets que stable_patterns habria devuelto."""
+    gr = [[] for _ in range(nblocks)]
+    for idx, val in enumerate(rg):
+        gr[val].append(active[idx])
+    return tuple(frozenset(g) for g in gr)
+
+
+def rgs_labels(rg, active, e):
+    """Etiqueta de grupo por RAYO (-1 si el rayo no esta activo).
+
+    Convierte same_line en una comparacion O(1): same_line(r1,r2) pasa a ser
+    lab[r1] >= 0 and lab[r1] == lab[r2].  El same_line original recorre los
+    grupos buscando r1 y r2, y se llamaba 1.9 M de veces.
+    """
+    lab = [-1] * e
+    for idx, val in enumerate(rg):
+        lab[active[idx]] = val
+    return lab
+
+
+def c2_closed_lab(deltas, lab, cones, sA_dot_sAD):
+    """c2_closed con etiquetas: mismo valor, same_line en O(1)."""
+    pi = 0
+    for r1, r2 in cones:
+        d1 = deltas[r1]
+        if not d1:
+            continue
+        d2 = deltas[r2]
+        if not d2:
+            continue
+        l1 = lab[r1]
+        if l1 >= 0 and l1 == lab[r2]:
+            continue                       # misma recta: no contribuye
+        pi += d1 * d2
+    return sA_dot_sAD + pi
+
+
 def stable_patterns(active, weighted, total):
     """Particiones de `active` (tuplas de frozensets, grupos en orden de
     aparicion) con 2 * peso(grupo) < total para todo grupo.  Mismo orden que

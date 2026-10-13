@@ -51,6 +51,7 @@ from search_gkm_fano import SURFACES
 KNOWN = {
     (1, 4, 64): "P^3",
     (1, 3, 54): "Q (cuadrica)",
+    (1, 1, 22): "V_22",
     (1, 2, 40): "V_5",
     (2, 2, 56): "V_7 = Bl_pt P^3",
     (2, 2, 48): "W = P(T_P2)",
@@ -87,6 +88,35 @@ def minus_KC(wp, wq, chi):
     return 2 + m
 
 
+def edge_candidates(wp, wq, als):
+    """-K.C de las curvas invariantes posibles entre p y q.
+
+    Vale tambien con pesos DEPENDIENTES.  Una curva invariante C de p a q
+    tiene peso w en p y -w en q (en su normalizacion P^1), y por
+    localizacion  -K.C = (s_p - s_q) / w  con  s = suma de pesos tangentes
+    (= c_1^T(T_M) en el punto).  Se prueba cada alpha que da el criterio A con
+    alpha en T_p y -alpha en T_q (en las dos orientaciones).  Se descarta un
+    candidato si s_p - s_q no es multiplo ENTERO de alpha: -K.C es entero.
+    Devuelve (lista de candidatos, honesta) -- honesta = algun alpha paralelo.
+    """
+    sp = (sum(w[0] for w in wp), sum(w[1] for w in wp))
+    sq = (sum(w[0] for w in wq), sum(w[1] for w in wq))
+    v = (sp[0] - sq[0], sp[1] - sq[1])
+    cand, honest = set(), False
+    for al in als:
+        for chi in (tuple(al), (-al[0], -al[1])):
+            neg = (-chi[0], -chi[1])
+            if chi not in wp or neg not in wq:
+                continue
+            if v[0] * chi[1] - v[1] * chi[0] != 0:
+                continue
+            honest = True
+            m, exact = gkm_kx._ratio_along(v, chi)
+            if exact:
+                cand.add(int(m))
+    return sorted(cand), honest
+
+
 def analyse(rays, H, c1, c2, md):
     d = loci_safe(rays, H, c1, c2, md)
     loci = [en for L in d["layers"] for en in L["entries"]]
@@ -108,14 +138,16 @@ def analyse(rays, H, c1, c2, md):
     data = quiet(fpm.build, rays, H, c1, c2, md)
     verts = data["vertices"]
     fps = [gkm_kx.FixedPoint(v["label"], v["weights"]) for v in verts]
-    if not gkm_kx.check_pairwise_independent(fps)[0]:
-        return dict(status="pesos dependientes")
+    indep = gkm_kx.check_pairwise_independent(fps)[0]
     EA, _EB, _EC = fpm.graph_edges(verts)
 
     # contraste con el grafo GKM cuando esta forzado
-    res = quiet(gkm_kx.build_edges, fps, gkm_kx.default_general_weight(2))
     eA = sorted(tuple(sorted((i, j))) for i, j, _ in EA)
-    if res["unique"] and res["edges"]:
+    res = (quiet(gkm_kx.build_edges, fps, gkm_kx.default_general_weight(2))
+           if indep else None)
+    if not indep:
+        gkm = "pesos dependientes"
+    elif res["unique"] and res["edges"]:
         gkm = ("unico, coincide"
                if eA == sorted(tuple(sorted(e["pair"])) for e in res["edges"])
                else "unico, NO COINCIDE")
@@ -131,12 +163,7 @@ def analyse(rays, H, c1, c2, md):
     edges, kcs, bad_edges = [], [], 0
     for i, j, als in EA:
         wp, wq = verts[i]["weights"], verts[j]["weights"]
-        cand = set()
-        for al in als:
-            for chi in (al, (-al[0], -al[1])):
-                k_ = minus_KC(wp, wq, chi)
-                if k_ is not None:
-                    cand.add(k_)
+        cand, honest = edge_candidates(wp, wq, als)
         if not cand:
             bad_edges += 1
         edges.append(dict(p=verts[i]["label"], q=verts[j]["label"],
@@ -148,6 +175,7 @@ def analyse(rays, H, c1, c2, md):
         deg[i] += 1
         deg[j] += 1
     regular = all(deg[i] == 3 for i in range(len(verts)))
+    nonpos = [e for e in edges if any(int(x) <= 0 for x in e["mKC"])]
     integral = all(Fraction(k).denominator == 1 for k in kcs)
     fano = bool(kcs) and bad_edges == 0 and all(k > 0 for k in kcs)
     idx = 0
@@ -157,7 +185,7 @@ def analyse(rays, H, c1, c2, md):
     vol_s = str(vol) if vol is not None else None
     name = KNOWN.get((rho, idx, int(vol) if vol is not None
                       and vol.denominator == 1 else None)) if fano else None
-    return dict(status="ok", gkm=gkm, max_delta=md,
+    return dict(status="ok", gkm=gkm, max_delta=md, n_nonpos=len(nonpos),
                 n_fixed=len(verts), n_edges=len(EA), regular=regular,
                 bad_edges=bad_edges, integral=integral, fano=fano,
                 rho=rho, index=idx, volume=vol_s, palindromic=pal,

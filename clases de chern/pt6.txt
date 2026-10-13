@@ -1,0 +1,22 @@
+OBJETIVO  P(T_P2) = Fl(1,2;3):  dim 3, Betti {0: 1, 2: 2, 4: 2, 6: 1}, e = 6, (-K)^3 = 48, (-K)^3+4e = 72, grafo K_{3,3}
+compara:  V_7 = Bl_pt P^3 tiene los MISMOS Betti y e;  se separan solo por el volumen (56) y el grafo (prisma)
+
+
+==========================================================================
+casos en el regimen abierto (c1.F par para todo ruling, dim M = 3): 83
+evaluados (camara x caso): 83
+CANDIDATOS a P(T_P2): 0
+
+  firmas observadas  (Betti, e, (-K)^3, #puntos fijos) -> casos
+    Betti={'0': 1, '2': 3, '4': 3, '6': 1} e=8 (-K)^3=48 pts=8   ->  79
+    Betti={'2': 3, '4': 3, '6': 1} e=7 (-K)^3=None pts=7   ->  2
+    Betti={'0': 1, '2': 2, '4': 3, '6': 1} e=7 (-K)^3=None pts=7   ->  1
+    Betti={'0': 1, '2': 3, '4': 2, '6': 1} e=7 (-K)^3=None pts=7   ->  1
+
+  primer motivo de exclusion -> casos
+    Betti {0: 1, 2: 3, 4: 3, 6: 1} != {0: 1, 2: 2, 4: 2, 6: 1} 79
+    Betti {2: 3, 4: 3, 6: 1} != {0: 1, 2: 2, 4: 2, 6: 1}       2
+    Betti {0: 1, 2: 2, 4: 3, 6: 1} != {0: 1, 2: 2, 4: 2, 6: 1} 1
+    Betti {0: 1, 2: 3, 4: 2, 6: 1} != {0: 1, 2: 2, 4: 2, 6: 1} 1
+
+-> C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\find_PT_P2.json

@@ -53,6 +53,53 @@ def subspace_basis(vectors: np.ndarray, n: int) -> np.ndarray:
     return Vt[:rank]
 
 
+USE_FAST_RANK = True
+
+
+def _rank_small(A: np.ndarray, n: int) -> int:
+    """Rango por MENORES, sin SVD, para n pequeno (1, 2, 3).
+
+    subspace_dim recibe aqui matrices con n = rango del haz = 2 columnas, y
+    para eso una SVD es desproporcionada: medido, np.linalg.svd eran 10 384
+    llamadas y el 15% del tiempo de get_loci a md=4.  El rango de una matriz
+    de 2 columnas es 0 si todo es nulo, 2 si algun menor 2x2 no se anula, y 1
+    en otro caso.
+
+    Se usa la MISMA tolerancia absoluta que el camino por SVD para las
+    entradas, y una escalada para los menores (un menor es un producto de dos
+    entradas, asi que su escala natural es el cuadrado).  Devuelve None si no
+    sabe decidir, y entonces el llamante cae al SVD.
+    """
+    if n > 3:
+        return None
+    # PYTHON PURO a proposito: las matrices aqui tienen 2 columnas y pocas
+    # filas, y el coste no es el algoritmo SVD sino el OVERHEAD de llamar a
+    # numpy.  Medido: reemplazar la SVD por menores hechos tambien con numpy
+    # salia MAS lento (0.212 s contra 0.192 s por 20 000 llamadas).  Con
+    # escalares de Python sobre A.tolist() desaparece ese overhead.
+    rows = A.tolist()
+    mx = 0.0
+    for r in rows:
+        for x in r:
+            ax = -x if x < 0 else x
+            if ax > mx:
+                mx = ax
+    if mx <= _SVD_THRESHOLD:
+        return 0
+    if n == 1:
+        return 1
+    tol2 = _SVD_THRESHOLD * (mx if mx > 1.0 else 1.0)
+    if n == 2:
+        for i in range(len(rows)):
+            ai, bi = rows[i][0], rows[i][1]
+            for j in range(i + 1, len(rows)):
+                d = ai * rows[j][1] - bi * rows[j][0]
+                if (-d if d < 0 else d) > tol2:
+                    return 2
+        return 1
+    return None
+
+
 def subspace_dim(A: np.ndarray, n: int) -> int:
     """Dimension of the row-space of A in R^n.
 
@@ -74,6 +121,10 @@ def subspace_dim(A: np.ndarray, n: int) -> int:
         raise ValueError(
             f"A must be a 2-D array with {n} columns, got shape {A.shape}"
         )
+    if USE_FAST_RANK:
+        r = _rank_small(A, n)
+        if r is not None:
+            return r
     S = np.linalg.svd(A, compute_uv=False)
     return int(np.sum(S > _SVD_THRESHOLD))
 

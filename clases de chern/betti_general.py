@@ -14,7 +14,9 @@ import numpy as np
 from toric_stability import Fan, KlyachkoFiltration, KlyachkoBundle
 from betti_helpers import compute_E_intersection, m_from_E_intersection, classify_weights_fast
 from singularity_enum import enumerate_same_cone_configs
-from fast_arith import ext1_from_m, c2_closed, stable_patterns
+from fast_arith import (ext1_from_m, c2_closed, stable_patterns,
+                        stable_patterns_rgs, rgs_to_pattern,
+                        rgs_labels, c2_closed_lab)
 
 def normalize_rays(rays):
     """GL_2(Z) change of coordinates sending rays[0], rays[1] to e1, e2.
@@ -229,7 +231,9 @@ def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delt
         return res
 
     results=[]; t0=time.time()
-    for deltas in iterproduct(*([range(0,max_delta+1)]*e)):
+    _it=(iterproduct(*([range(0,max_delta+1)]*e)) if c2_keep is None
+         else delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis))
+    for deltas in _it:
         if sum(deltas)==0:continue
         A_vals=[0,0]+[0]*(e-2); valid=True
         for j in range(k):
@@ -267,7 +271,56 @@ def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delt
     print(f"    Found {len(results)} total ({time.time()-t0:.1f}s)"); sys.stdout.flush()
     return results
 
-def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
+def delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis):
+    """Genera SOLO los vectores de deltas para los que los A_i salen enteros.
+
+    POR QUE EXISTE LA CONDICION.  En el dato de Klyachko de un haz de rango 2,
+    el rayo i tiene su filtracion con dos saltos, en A_i y en A_i + Delta_i, y
+
+        c_1(E) = - sum_i (2 A_i + Delta_i) D_i .
+
+    Con la normalizacion de gauge A_0 = A_1 = 0 y tomando D_2..D_{e-1} como
+    base de Picard (asi D_i[j] = delta_{i-2,j} para i >= 2), la componente j
+    de esa igualdad es
+
+        c_1[j] = -(Delta_0 D_0[j] + Delta_1 D_1[j]) - 2 A_{j+2} - Delta_{j+2}
+
+    luego   2 A_{j+2} = -( c_1[j] + Delta_0 D_0[j] + Delta_1 D_1[j]
+                           + Delta_{j+2} ).
+
+    Los saltos A_i son ENTEROS, asi que el parentesis tiene que ser par:
+
+        Delta_{j+2}  ==  c_1[j] + Delta_0 D_0[j] + Delta_1 D_1[j]   (mod 2).
+
+    O sea: elegidos Delta_0 y Delta_1, la PARIDAD de cada Delta_{j+2} queda
+    determinada, y de forma independiente para cada j.
+
+    El bucle original recorria (max_delta+1)^e vectores y descartaba los que
+    fallaban esta prueba; con 12 rayos y max_delta=4 son 244 140 625 para
+    quedarse con ~1.5 millones.  Aqui se generan directamente los validos.
+
+    El ORDEN es el mismo que el del iterproduct original restringido a los
+    validos: Delta_0 y Delta_1 siguen siendo las coordenadas exteriores y el
+    resto va en orden lexicografico, y restringir cada coordenada a un
+    subconjunto preserva el orden lexicografico de las tuplas que sobreviven.
+    """
+    rng=range(0,max_delta+1)
+    ev=[v for v in rng if v%2==0]
+    od=[v for v in rng if v%2==1]
+    for d0 in rng:
+        for d1 in rng:
+            cols=[]
+            for j in range(k):
+                par=(target_c1[j]+d0*D_in_basis[0][j]+d1*D_in_basis[1][j])%2
+                cols.append(od if par else ev)
+            for rest in iterproduct(*cols):
+                if d0==0 and d1==0 and not any(rest):
+                    continue
+                yield (d0,d1)+rest
+
+
+def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10,
+                  c2_keep=None):
     """Fibrados de rango 2 mu-estables con c_1 = target_c1 y Delta_i <= max_delta.
 
     Mismo resultado, en el mismo orden, que search_stable_reference, pero:
@@ -298,19 +351,42 @@ def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
         if not valid:continue
         A_vals=tuple(A_vals); active=[i for i in range(e) if deltas[i]>0]
         weighted=[h_weights[i]*deltas[i] for i in range(e)]; total=sum(weighted)
-        pats=stable_patterns(active,weighted,total)
-        if not pats:continue
-        sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
-        sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
-        base=ivec(sA,sAD)
-        for pat in pats:
-            c2=c2_closed(A_vals,deltas,pat,cones,base)
-            la=[None]*e
-            li=0
-            for g in pat:
-                for r in g:la[r]=L[li]
-                li+=1
-            results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+        if c2_keep is None:
+            pats=stable_patterns(active,weighted,total)
+            if not pats:continue
+            sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+            sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+            base=ivec(sA,sAD)
+            for pat in pats:
+                c2=c2_closed(A_vals,deltas,pat,cones,base)
+                la=[None]*e
+                li=0
+                for g in pat:
+                    for r in g:la[r]=L[li]
+                    li+=1
+                results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+        else:
+            # RUTA RAPIDA: se recorre la restricted growth string, se calcula
+            # c_2 con etiquetas O(1) y SOLO se materializa la particion (los
+            # frozensets y la asignacion de rectas) si el c_2 esta en el
+            # conjunto que el llamante va a usar.  Mismo resultado que la
+            # rama de arriba, filtrado por c2 in c2_keep.
+            sA=None
+            for rg,nb in stable_patterns_rgs(active,weighted,total):
+                if sA is None:
+                    sA=[sum(A_vals[i]*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+                    sAD=[sum((A_vals[i]+deltas[i])*D_in_basis[i][j] for i in range(e)) for j in range(k)]
+                    base=ivec(sA,sAD)
+                lab=rgs_labels(rg,active,e)
+                c2=c2_closed_lab(deltas,lab,cones,base)
+                if c2 not in c2_keep:continue
+                pat=rgs_to_pattern(rg,nb,active)
+                la=[None]*e
+                li=0
+                for g in pat:
+                    for r in g:la[r]=L[li]
+                    li+=1
+                results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
     print(f"    Found {len(results)} total ({time.time()-t0:.1f}s)"); sys.stdout.flush()
     return results
 
