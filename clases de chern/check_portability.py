@@ -35,6 +35,7 @@ import argparse
 import ast
 import io
 import pathlib
+import re
 import sys
 
 def _is_main_guard(n):
@@ -106,6 +107,16 @@ def has_utf8_guard(src):
 API_312 = ("itertools.batched", "typing.override", "@override",
            "TypeAliasType", "sys.monitoring", ".walk(")
 
+# Path.walk() es de 3.12, pero os.walk() y ast.walk() existen desde siempre:
+# el texto ".walk(" solo cuenta si NO va precedido de os / ast.
+_WALK_312 = re.compile(r"(?<!\bos)(?<!\bast)\.walk\(")
+
+
+def _uses(name, src):
+    if name == ".walk(":
+        return bool(_WALK_312.search(src))
+    return name in src
+
 
 SELF = pathlib.Path(__file__).resolve()
 
@@ -128,7 +139,7 @@ def scan(root="."):
             unprotected.append((p, "".join(non_ascii[:8])))
         if not mine:
             for name in API_312:
-                if name in src:
+                if _uses(name, src):
                     api.append((p, name))
     return files, syntax, unprotected, api
 
