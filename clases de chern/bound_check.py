@@ -20,6 +20,14 @@ Este script imprime, para los candidatos con c1,c2 fijos:
   - el maximo Delta_i entre todos los candidatos (estables o no)
 para distinguir "cota sobre estables" de "cota sobre candidatos".
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 from fractions import Fraction

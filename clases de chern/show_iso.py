@@ -1,4 +1,12 @@
 """show_iso.py — muestra el JSON incremental de isolated_vs_toric.py"""
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import json, os
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'plots',
                  'isolated_vs_toric.json')

@@ -20,6 +20,14 @@ Reconstruccion del abanico: los pesos tangentes en un punto fijo son los
 generadores de sigma^dual (base dual de los rayos), asi que
     rayos del cono = COLUMNAS de W^{-1},  W = pesos como filas.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, json, time, signal
 from math import gcd, atan2

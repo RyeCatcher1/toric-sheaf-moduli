@@ -18,6 +18,14 @@ Estrategia: familias que se acercan a cada pared con numeros grandes, mas
 esquinas donde dos paredes se acercan a la vez, mas un barrido aleatorio
 de clases primitivas con coordenadas de 3 digitos.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time, random
 from math import gcd

@@ -23,6 +23,14 @@ verify_odd_H.py — Verifica dos cosas:
     es un invariante del moduli (el orden del subgrupo de T que actua
     trivialmente). Ver justificacion en toric_cert.certify_and_identify.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, json
 from fractions import Fraction

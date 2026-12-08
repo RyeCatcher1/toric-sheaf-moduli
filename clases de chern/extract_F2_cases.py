@@ -2,6 +2,14 @@
 extract_F2_cases.py — Extrae del JSON los datos EXACTOS de los casos que dieron F_2,
 para poder reproducirlos.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import json, os
 

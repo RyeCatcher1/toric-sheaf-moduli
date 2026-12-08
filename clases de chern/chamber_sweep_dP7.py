@@ -21,6 +21,14 @@ c1 = D4 = [0,1,0]:  c1^2 = -1,  c1.H = x - y + z
 Como la estabilidad es homogenea en H, solo importa la clase proyectiva:
 barremos vectores primitivos (gcd=1).
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 from math import gcd

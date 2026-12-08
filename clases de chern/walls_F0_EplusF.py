@@ -1,6 +1,14 @@
 """
 walls_F0_EplusF.py — Cámaras para F_0, c1=E+F, c2=2
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import sys, os, io
 sys.path.insert(0, '.')
 sys.path.insert(0, 'calculo_numeros_de_betti')

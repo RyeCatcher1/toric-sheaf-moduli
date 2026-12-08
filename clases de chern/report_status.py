@@ -2,6 +2,14 @@
 report_status.py — Resumen de lo acumulado por los dos scans en curso.
 Solo lee los JSON, no calcula nada.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import json, os
 from collections import Counter, defaultdict

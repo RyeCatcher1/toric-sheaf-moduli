@@ -2,6 +2,14 @@
 check_4distinct.py — Check if 4-distinct-lines pattern is being generated
 and why it might be excluded for the non-palindromic case.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
