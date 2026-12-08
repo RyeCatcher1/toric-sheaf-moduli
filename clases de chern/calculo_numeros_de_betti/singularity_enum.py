@@ -14,6 +14,14 @@ This correctly reproduces:
   d=2: 5 per cone (no P^1)
   d=3: 9 per cone (8 points + 1 P^1)
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys
 import os

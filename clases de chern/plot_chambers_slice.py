@@ -63,6 +63,14 @@ LOS TRES PANELES
     python plot_chambers_slice.py --rays "(1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)" --c1 1,0,0,0 --c2 1
     python plot_chambers_slice.py --rays "(1,0),(0,1),(-1,1),(-1,0),(0,-1),(1,-1)" --c1 0,1,0,1 --c2 1
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import argparse
 import io
 import math

@@ -8,6 +8,14 @@ Stability depends on the ratio α/β (the "slope" of H in the ample cone).
 Strategy: enumerate coprime (α, β) with α, β > 0 sorted by α+β,
 compute Betti numbers for each, detect chamber walls where P_t changes.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time, json
 from math import gcd

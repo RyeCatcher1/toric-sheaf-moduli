@@ -8,6 +8,14 @@ Generates and prints the tables for:
 
 Run directly to see all tables.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys
 import os
@@ -99,7 +107,7 @@ def print_tables(name: str, bundle: KlyachkoBundle):
 
         print(f"\n  Cone ({rn1},{rn2}):")
         print(f"    E^{{{rn1},{rn2}}}(i,j) = dim(E^{rn1}(i) ∩ E^{rn2}(j)):")
-        print(f"    {'i\\j':>4}", "".join(f"{j:>4}" for j in j_vals))
+        print("    %4s" % "i\\j", "".join(f"{j:>4}" for j in j_vals))
         for i in i_vals:
             print(f"    {i:>4}", "".join(f"{E_int.get((i,j),0):>4}" for j in j_vals))
 
@@ -107,7 +115,7 @@ def print_tables(name: str, bundle: KlyachkoBundle):
             mi = sorted(set(k[0] for k in m.keys()))
             mj = sorted(set(k[1] for k in m.keys()))
             print(f"    m[{rn1},{rn2}](i,j):")
-            print(f"    {'i\\j':>4}", "".join(f"{j:>4}" for j in mj))
+            print("    %4s" % "i\\j", "".join(f"{j:>4}" for j in mj))
             for i in mi:
                 print(f"    {i:>4}", "".join(f"{m.get((i,j),0):>4}" for j in mj))
     print()

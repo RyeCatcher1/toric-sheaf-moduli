@@ -12,6 +12,14 @@ The graph can also be visualized as ASCII or rendered to a matplotlib figure.
 """
 
 from __future__ import annotations
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 from dataclasses import dataclass, field
 
 

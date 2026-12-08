@@ -608,7 +608,7 @@ def print_bifiltration_matrix(m_dict: dict[tuple[int, int], int],
     j_vals = sorted(set(k[1] for k in m_dict.keys()))
 
     print(f"  Cone ({r1_name},{r2_name}): m(i,j)")
-    print(f"  {'i\\j':>6}", end="")
+    print("  %6s" % "i\\j", end="")
     for j in j_vals:
         print(f"  {j:>3}", end="")
     print()
@@ -634,7 +634,7 @@ def print_E_intersection(E_int: dict[tuple[int, int], int],
     j_vals = sorted(set(k[1] for k in E_int.keys()))
 
     print(f"  E^{{{r1_name}{r2_name}}}(i,j) = dim(E^{r1_name}(i) ∩ E^{r2_name}(j)):")
-    print(f"  {'i\\j':>6}", end="")
+    print("  %6s" % "i\\j", end="")
     for j in j_vals:
         print(f"  {j:>3}", end="")
     print()

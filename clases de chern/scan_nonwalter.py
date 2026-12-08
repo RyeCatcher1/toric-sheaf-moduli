@@ -4,6 +4,14 @@ width > perimeter in every ruling direction).
 
   python scan_nonwalter.py --R 9 --nmax 20 --samples 25 --Delta 4-10 --full 3
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import argparse, itertools, json, sys, time
 from multiprocessing import Pool
 import numpy as np

@@ -2,6 +2,14 @@
 Save all computed E-intersection tables, m matrices, Ext1 results, and n_i values
 to a JSON file for persistent storage and reuse.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys
 import os
