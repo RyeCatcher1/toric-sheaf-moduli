@@ -347,6 +347,77 @@ class GeneralModuliViewer:
         self.root.mainloop()
 
 
+def _compute_with_splash(rays, H, c1, c2, max_delta):
+    """Calcula los loci ensenando una ventanita de "calculando...".
+
+    Sin ella, con superficies grandes (dP5: ~30 s) no aparecia NADA en
+    pantalla hasta terminar el calculo, y parecia que el visor no habia
+    arrancado.  El calculo va en un hilo aparte y la ventanita solo lo
+    sondea, asi que tkinter se toca unicamente desde el hilo principal.
+    Si el calculo falla, su excepcion se relanza aqui, igual que antes.
+    Si no se puede abrir ninguna ventana, se calcula directamente.
+    """
+    import threading
+    box = {}
+
+    def work():
+        try:
+            box["res"] = precompute_all_loci(rays, H, c1, c2,
+                                             max_delta=max_delta)
+        except BaseException as e:              # se relanza abajo
+            box["err"] = e
+
+    _load_tk()
+    try:
+        splash = tk.Tk()
+    except tk.TclError:                         # sin pantalla
+        work()
+    else:
+        splash.title("Visor de moduli — calculando…")
+        splash.resizable(False, False)
+        frm = ttk.Frame(splash, padding=18)
+        frm.pack()
+        ttk.Label(frm, justify="left",
+                  text=(f"Calculando los loci fijos de M(2, c₁={c1}, "
+                        f"c₂={c2})\nsobre una superficie de {len(rays)} "
+                        f"rayos.")).pack(anchor="w")
+        ttk.Label(frm, foreground="gray",
+                  text="La ventana del visor se abrirá sola al terminar."
+                  ).pack(anchor="w", pady=(6, 10))
+        bar = ttk.Progressbar(frm, mode="indeterminate", length=340)
+        bar.pack(fill="x")
+        bar.start(12)
+        clock = ttk.Label(frm, text="0 s")
+        clock.pack(anchor="e", pady=(6, 0))
+        t0 = time.time()
+        cancelled = []
+
+        def on_close():
+            cancelled.append(True)
+            splash.destroy()
+
+        def poll():
+            if th.is_alive():
+                clock.config(text=f"{time.time() - t0:.0f} s")
+                splash.after(200, poll)
+            else:
+                bar.stop()
+                splash.destroy()
+
+        splash.protocol("WM_DELETE_WINDOW", on_close)
+        th = threading.Thread(target=work, daemon=True)
+        th.start()
+        splash.after(200, poll)
+        splash.mainloop()
+        if cancelled:
+            print("Cancelado: se cerró la ventana antes de terminar el cálculo.")
+            sys.exit(0)
+        th.join()
+    if "err" in box:
+        raise box["err"]
+    return box["res"]
+
+
 def main():
     # Custom argv pre-processing: convert "--c1 -X,Y" to "--c1=-X,Y"
     # so argparse doesn't interpret -X as a flag
@@ -392,8 +463,9 @@ def main():
     print()
 
     t0 = time.time()
-    layers, betti, exp_dim, total_loci = precompute_all_loci(
-        rays, H, c1, c2, max_delta=args.max_delta)
+    print("Calculando los loci (con superficies grandes puede tardar)...")
+    layers, betti, exp_dim, total_loci = _compute_with_splash(
+        rays, H, c1, c2, args.max_delta)
     print(f"\nTotal: {total_loci} loci in {time.time()-t0:.1f}s")
     print(f"Betti: {betti}")
     print()
