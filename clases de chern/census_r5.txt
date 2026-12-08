@@ -1,0 +1,31 @@
+superficies: 25  (3..5 rayos)
+  CANDIDATO  F2+1       c1=[1, 0, 0]    c2=0   expdim=0   camaras=1   rulings_impares=1
+  CANDIDATO  F2+1       c1=[1, 0, 1]    c2=1   expdim=0   camaras=1   rulings_impares=1
+
+============================================================================
+censo: 270 casos  (expdim en [0, 6])
+candidatos a TODAS LAS CAMARAS VACIAS: 2
+
+  distribucion (camaras, rulings impares) -> casos
+    (1, 0)     37
+    (1, 1)     2   <= TODAS VACIAS
+    (2, 0)     30
+    (2, 1)     23
+    (3, 0)     9
+    (3, 1)     72
+    (3, 2)     7
+    (4, 2)     1
+    (5, 0)     9
+    (5, 1)     11
+    (6, 1)     11
+    (6, 2)     7
+    (7, 1)     37
+    (8, 0)     7
+    (8, 2)     7
+
+  minimo de camaras observado por numero de rulings impares:
+    rulings impares = 0  ->  minimo de camaras = 1
+    rulings impares = 1  ->  minimo de camaras = 1
+    rulings impares = 2  ->  minimo de camaras = 3
+
+-> C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\census_r5.json

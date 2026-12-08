@@ -5,6 +5,14 @@ Cada herramienta del launcher muestra la fecha de última modificación de SU
 script (y de sus dependencias directas), para saber de un vistazo si está
 usando lo último que se implementó o una versión vieja.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import os
 from datetime import datetime
 

@@ -4,6 +4,14 @@ and auto-compute so you can take a screenshot of the real app.
 
 Usage: python pretty_screenshot.py
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 from toric_app import ToricApp
 

@@ -279,6 +279,213 @@ def is_pal(b):
     return all(b.get(d, 0) == b.get(mx - d, 0) for d in ks)
 
 
+
+# ---------------------------------------------------------------------------
+#  De ESTRATOS a COMPONENTES CONEXAS
+# ---------------------------------------------------------------------------
+def component_structure(rays, H, loci):
+    """Clasifica cada estrato enumerado y resume las componentes conexas.
+
+    La enumeracion de Klyachko-Kool produce ESTRATOS, no componentes conexas
+    del locus fijo, y la formula de Bialynicki-Birula
+
+        P_t(Mbar) = sum_alpha t^{2 n_+(alpha)} P_t(F_alpha)
+
+    suma sobre COMPONENTES.  Varios estratos caen en la misma F_alpha, asi que
+    llamarlos todos "puntos fijos" sobrecuenta.
+
+    EL CRITERIO.  Un estrato es el generico (abierto denso) de su componente
+    exactamente cuando su libertad continua total coincide con la dimension de
+    la componente:
+
+        max(b - 3, 0)  +  n_free   ==   n_0        ( = dim F_alpha )
+
+    Las b rectas del patron se mueven en (P^1)^b //_w PGL_2, de dimension b-3;
+    la torsion aporta n_free rectas de Hecke libres; y n_0, el numero de pesos
+    NULOS de Ext^1, es dim F_alpha, porque
+    T_{[E]}F_alpha = (T_{[E]}Mbar)^T = Ext^1(E,E)^T.
+
+    POR QUE LOS DEMAS SON BORDE.  Un patron mas grueso (dos bloques fundidos)
+    es un LIMITE del mas fino: se obtiene haciendo colisionar dos rectas.  Luego
+    vive en la CLAUSURA del estrato generico, o sea en la MISMA componente
+    conexa, ya contada.  Senal necesaria de que dos estratos comparten
+    componente: n_+, n_0 y el multiconjunto entero de pesos de Ext^1 coinciden,
+    porque son localmente constantes en F_alpha.
+
+    Y la estabilidad GIT predice CUALES colisiones existen: con pesos
+    w_i = sum_{rho in bloque i} (H . D_rho) Delta_rho  y  W = sum w_i, una
+    colision S es estable si 2 w(S) <= W (ademas los rayos que colisionan han
+    de ser NO adyacentes en el abanico: si dos adyacentes comparten recta,
+    cambia la contribucion local a c_2 y el haz degenerado cae en OTRO moduli).
+
+    Devuelve un dict con
+        roles          : por estrato, {'role', 'b', 'n_free', 'rule_lhs'}
+        n_isolated     : estratos con n_0 = 0 (puntos fijos de verdad)
+        n_components   : componentes de dimension positiva
+        n_boundary     : estratos de borde descartados
+        components     : detalle de cada componente positivo-dimensional
+        HD             : [H . D_rho]
+        bb_betti       : P_t reensamblado desde los estratos, como control
+        bb_agrees      : si coincide con el betti que ya venia
+    """
+    from betti_bb import HD_of, assemble_entries, betti_dict, n_free_of
+    from betti_corrected import _blocks
+
+    HD = HD_of(rays, H)
+    rec = []
+    for en in loci:
+        nz = en['n_zero']
+        nf = n_free_of(en)
+        bl = [sorted(b) for b in (_blocks(en['pattern']) or []) if b]
+        nb = len(bl)
+        lhs = max(nb - 3, 0) + nf
+        role = ('punto' if nz == 0 else
+                'generico' if lhs == nz else 'borde')
+        rec.append({'role': role, 'b': nb, 'n_free': nf, 'rule_lhs': lhs,
+                    'blocks': bl, 'A': tuple(en['A']),
+                    'Delta': tuple(en['deltas']),
+                    'n_plus': en['n_plus'], 'n_zero': nz})
+
+    kept = [i for i, r in enumerate(rec) if r['role'] == 'generico']
+    disc = [i for i, r in enumerate(rec) if r['role'] == 'borde']
+
+    pred = {i: predicted_boundary(rec[i], HD) for i in kept}
+    own = {i: frozenset(frozenset(b) for b in rec[i]['blocks']) for i in kept}
+    by_ad = {}
+    for i in kept:
+        by_ad.setdefault((rec[i]['A'], rec[i]['Delta']), []).append(i)
+
+    # asignar cada estrato de borde a su componente
+    for j in disc:
+        g = rec[j]
+        gk = frozenset(frozenset(b) for b in g['blocks'])
+        cands = []
+        for i in by_ad.get((g['A'], g['Delta']), ()):
+            f = rec[i]
+            is_line = (gk in pred[i]) and g['n_free'] == f['n_free']
+            is_hecke = ((gk in pred[i] or gk == own[i])
+                        and g['n_free'] < f['n_free'])
+            if not (is_line or is_hecke):
+                continue
+            if (f['n_plus'], f['n_zero']) != (g['n_plus'], g['n_zero']):
+                continue      # n_+, n_0 son localmente constantes: no puede ser
+            cands.append((i, 'line' if is_line else 'hecke'))
+        g['parents'] = [i for i, _ in cands]
+        g['parent_kind'] = [k for _, k in cands]
+
+    P, comps, n_iso, n_bord = assemble_entries(loci, HD)
+    # comps sale en el mismo orden en que assemble_entries recorre loci, que es
+    # el de `kept`; se etiquetan F1, F2, ...
+    label_of = {idx: f"F{n}" for n, idx in enumerate(kept, 1)}
+
+    roles = []
+    for i, r in enumerate(rec):
+        out_r = {'role': r['role'], 'b': r['b'], 'n_free': r['n_free'],
+                 'rule_lhs': r['rule_lhs']}
+        if r['role'] == 'generico':
+            out_r['comp'] = label_of[i]
+            out_r['comp_sure'] = True
+        elif r['role'] == 'borde':
+            ps = r.get('parents') or []
+            if len(ps) == 1:
+                out_r['comp'] = label_of[ps[0]]
+                out_r['comp_sure'] = True
+            elif len(ps) > 1:
+                out_r['comp'] = "|".join(label_of[p] for p in ps)
+                out_r['comp_sure'] = False      # varias candidatas
+            else:
+                out_r['comp'] = None            # huerfano: no deberia pasar
+                out_r['comp_sure'] = False
+            out_r['parent_kind'] = r.get('parent_kind') or []
+        else:
+            out_r['comp'] = None
+            out_r['comp_sure'] = True
+        roles.append(out_r)
+
+    members = {label_of[i]: {'generic': i, 'boundary': []} for i in kept}
+    orphans, ambiguous = [], []
+    for j in disc:
+        ps = rec[j].get('parents') or []
+        if len(ps) == 1:
+            members[label_of[ps[0]]]['boundary'].append(j)
+        elif not ps:
+            orphans.append(j)
+        else:
+            # El estrato es borde predicho de VARIAS componentes con el mismo
+            # (A, Delta, n_+, n_0): localmente no se puede decidir.  La
+            # asignacion global correcta es un EMPAREJAMIENTO bipartito (cada
+            # componente tiene que ver su borde predicho lleno exactamente),
+            # que es lo que hace el test T5 de verify_bb.py.  Aqui se REPORTA
+            # la ambiguedad en vez de elegir una al azar.
+            ambiguous.append({'stratum': j,
+                              'candidates': [label_of[p] for p in ps]})
+
+    comp_out = []
+    for n, (c, i) in enumerate(zip(comps, kept), 1):
+        lab = label_of[i]
+        comp_out.append({
+            'label': lab, 'd': c[0], 'n_plus': c[1], 'dim': c[2], 'b': c[3],
+            # n_free se recupera de la propia igualdad:
+            #   max(b-3,0) + n_free = n_0  =>  n_free = n_0 - max(b-3,0)
+            'n_free': c[2] - max(c[3] - 3, 0),
+            'w': [int(x) for x in c[4]], 'how': c[5], 'pattern': str(c[6]),
+            'generic_stratum': i,
+            'boundary_strata': members[lab]['boundary'],
+            })
+
+    return {
+        'roles': roles,
+        'HD': [int(x) for x in HD],
+        'n_isolated': n_iso,
+        'n_components': len(comps),
+        'n_boundary': n_bord,
+        'n_orphans': len(orphans),
+        'n_ambiguous': len(ambiguous),
+        'ambiguous': ambiguous,
+        'components': comp_out,
+        'bb_betti': betti_dict(P),
+        }
+
+
+def predicted_boundary(f, HD):
+    """Los engrosamientos GIT-ESTABLES del patron de una componente.
+
+    F_alpha = (P^1)^b //_w PGL_2.  Sus estratos de borde son las colisiones
+    estables: se funden subconjuntos disjuntos S de los b bloques, y cada S
+    solo vale si  2 w(S) <= W  (si no, esa colision es inestable y
+    simplemente no es un punto de F_alpha); han de sobrevivir >= 3 bloques.
+    Con c1.H impar no hay semiestables estrictos, asi que 2 w(S) = W no pasa
+    nunca y de cada par complementario exactamente un lado es estable."""
+    blocks = [frozenset(b) for b in f['blocks']]
+    w = [sum(HD[i] * f['Delta'][i] for i in b) for b in blocks]
+    W = sum(w)
+    out = set()
+    nb = len(blocks)
+
+    def rec_(idx, cur, curw):
+        if idx == nb:
+            if 3 <= len(cur) < nb:
+                out.add(frozenset(
+                    frozenset().union(*[blocks[t] for t in grp]) for grp in cur))
+            return
+        for gi in range(len(cur)):
+            nw = curw[gi] + w[idx]
+            if 2 * nw <= W:
+                cur[gi].append(idx)
+                curw[gi] += w[idx]
+                rec_(idx + 1, cur, curw)
+                cur[gi].pop()
+                curw[gi] -= w[idx]
+        cur.append([idx])
+        curw.append(w[idx])
+        rec_(idx + 1, cur, curw)
+        cur.pop()
+        curw.pop()
+
+    rec_(0, [], [])
+    return out
+
+
 def run_case(rays, H, c1, c2, md_min=3, md_max=6):
     """Calcula Betti subiendo max_delta hasta que P_t sea palindromico con b0>=1.
     Devuelve dict con betti, loci, certificado y convergencia."""
@@ -305,14 +512,21 @@ def run_case(rays, H, c1, c2, md_min=3, md_max=6):
         return None
     loci = [en for L in layers for en in L['entries']]
     cert = certify_and_identify(loci)
-    return {'betti': betti, 'P_t': fmt_pt(betti), 'b2': betti.get(2, 0),
-            'chi': sum(betti.values()), 'pal': is_pal(betti),
-            'n_loci': len(loci), 'maxd': mdu, 'converged': conv,
-            'cert': cert, 'ident': cert['ident'],
-            'loci': [{'A': list(en['A']), 'deltas': list(en['deltas']),
-                      'pattern': str(en['pattern']),
-                      'pesos': [list(w) for w in weights_of(en['ext1_weights'])],
-                      'n_i': en['n_i'], 'n_zero': en['n_zero']} for en in loci]}
+    comp = component_structure(rays, H, loci)
+    out = {'betti': betti, 'P_t': fmt_pt(betti), 'b2': betti.get(2, 0),
+           'chi': sum(betti.values()), 'pal': is_pal(betti),
+           'n_loci': len(loci), 'maxd': mdu, 'converged': conv,
+           'cert': cert, 'ident': cert['ident'],
+           'loci': [dict({'A': list(en['A']), 'deltas': list(en['deltas']),
+                          'pattern': str(en['pattern']),
+                          'pesos': [list(w)
+                                    for w in weights_of(en['ext1_weights'])],
+                          'n_i': en['n_i'], 'n_zero': en['n_zero']},
+                         **role)
+                    for en, role in zip(loci, comp['roles'])]}
+    # claves NUEVAS (aditivas: no se toca ninguna de las de arriba)
+    out.update({k: v for k, v in comp.items() if k != 'roles'})
+    return out
 
 
 # ---------------- polarizaciones ----------------

@@ -8,6 +8,14 @@ Known results:
   M(7):  χ=9,  P_t=1+2t²+3t⁴+2t⁶+t⁸
   M(11): χ=48, P_t=1+2t²+6t⁴+9t⁶+12t⁸+9t¹⁰+6t¹²+2t¹⁴+t¹⁶
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time
 from math import comb

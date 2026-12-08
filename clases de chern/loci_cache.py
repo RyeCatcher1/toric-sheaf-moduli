@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                 "calculo_numeros_de_betti"))
 
-from moduli_viewer_general import precompute_all_loci
+from loci_compute import precompute_all_loci
 
 CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_loci_cache")
 
@@ -58,12 +58,52 @@ def get_loci(rays, H, c1, c2, max_delta, force=False, verbose=True):
     d = dict(layers=layers, betti=betti, exp_dim=exp_dim, total=total,
              meta=dict(rays=[tuple(r) for r in rays], H=list(H), c1=list(c1),
                        c2=c2, max_delta=max_delta, seconds=time.time() - t0))
-    with open(p, "wb") as f:
+    # escritura atomica: dos barridos en paralelo comparten la cache
+    tmp = f"{p}.{os.getpid()}.tmp"
+    with open(tmp, "wb") as f:
         pickle.dump(d, f)
+    os.replace(tmp, p)
     if verbose:
         print(f"[loci_cache] wrote {os.path.basename(p)}  "
               f"({total} loci, {d['meta']['seconds']:.0f}s)")
     return d
+
+
+def _palindromic(betti, exp_dim):
+    top = 2 * exp_dim
+    return all(betti.get(k, 0) == betti.get(top - k, 0) for k in set(betti))
+
+
+def get_loci_saturated(rays, H, c1, c2, md_start=4, md_max=14, verbose=False):
+    """get_loci subiendo max_delta hasta SATURAR.
+
+    No hay una cota demostrada para los Delta_i, asi que un max_delta fijo
+    puede truncar la enumeracion sin avisar (con max_delta = 3, c2 = 2 sobre
+    Bl_p F_2 da P_t no palindromicos en las 5 camaras).  Criterio: el mismo
+    numero de loci con md y con md + 1 (la enumeracion con md + 1 contiene a la
+    de md, asi que eso es igualdad de loci) y P_t palindromico.  Es una
+    heuristica, no una prueba: un locus que apareciera recien en md + 2 sin
+    ninguno nuevo en md + 1 pasaria desapercibido.
+
+    Devuelve el dict de get_loci(md) con dos claves mas:
+      max_delta_used : el md con que se satura (o md_max si no se logra)
+      saturated      : True / False
+    """
+    md = md_start
+    cur = get_loci(rays, H, c1, c2, md, verbose=verbose)
+    while md < md_max:
+        nxt = get_loci(rays, H, c1, c2, md + 1, verbose=verbose)
+        if (nxt["total"] == cur["total"]
+                and _palindromic(cur["betti"], cur["exp_dim"])):
+            out = dict(cur)
+            out.update(max_delta_used=md, saturated=True)
+            return out
+        cur, md = nxt, md + 1
+    if verbose:
+        print(f"[loci_cache] NO SATURA hasta max_delta = {md_max}")
+    out = dict(cur)
+    out.update(max_delta_used=md, saturated=False)
+    return out
 
 
 if __name__ == "__main__":

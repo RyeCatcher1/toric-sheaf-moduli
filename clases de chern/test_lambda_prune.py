@@ -41,6 +41,14 @@ RESULTADOS (2026-09-19)
 
     python test_lambda_prune.py
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import io
 import os
 import sys

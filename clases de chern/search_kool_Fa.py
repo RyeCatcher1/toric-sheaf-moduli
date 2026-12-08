@@ -21,6 +21,14 @@ Stability (rank 2, GIT): for each point P in {p_i(1)}:
 """
 
 from __future__ import annotations
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import json, time
 from fractions import Fraction
 from itertools import product as iterproduct

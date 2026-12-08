@@ -55,6 +55,14 @@ PRESETS = {
         c1="1,0,0,1", c2="1", H="1,3,4,2",
         note="Ni camaras ni simetrias deciden el grafo; solo lambda(u). "
              "rho 3, indice 2, (-K)^3 = 48, NO Fano."),
+    "Bl_3 P2 / componente fija P^1": dict(
+        rays="(1,0),(2,1),(1,1),(0,1),(-1,-1),(0,-1)",
+        c1="1,0,0,0", c2="1", H="1,3,2,1",
+        note="El ejemplo trabajado.  dim M = 3 con locus fijo = 6 puntos "
+             "aislados + UNA curva (poligono b=4 = Mbar_{0,4} = P^1); los 3 "
+             "estratos de borde son las colisiones de rectas que GIT permite. "
+             "P_t = 1+3t^2+3t^4+t^6, (-K)^3 = 48, deg(-K|F) = 2.  rho 4 con "
+             "cono nef SIMPLICIAL: 4 paredes, 5 camaras."),
     "dP5": dict(
         rays="(1,0),(0,1),(-1,1),(-1,0),(-1,-1),(0,-1),(1,-1)",
         c1="0,0,1,0,0", c2="1", H="2,3,5,3,2",

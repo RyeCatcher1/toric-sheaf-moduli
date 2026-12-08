@@ -8,6 +8,14 @@ la instalación, el ejemplo guiado y las tres herramientas que cubren el flujo
 completo  superficie -> cámaras -> puntos fijos -> Betti -> GKM / Fano.
 El resto son herramientas auxiliares y versiones anteriores, agrupadas por tema.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import os
 import subprocess

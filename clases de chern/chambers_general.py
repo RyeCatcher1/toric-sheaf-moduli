@@ -323,6 +323,38 @@ def plot_rank3(sd, relevant, vertices, chambers_data, c1, c2, outfile):
 #  Main
 # =========================================================================
 
+def _print_fingerprints(rays, H, c1, c2, res, args):
+    """La FINGERPRINT equivariante de cada componente conexa.
+
+    fp(E) = ( chi_T(X, E (x) L) )_L  con  L en  {O, O(D_0), ..., O(D_{e-1}),
+    O(D_rho1 + D_rho2) }: e + 2 polinomios de Laurent en Z[M], calculados por
+    localizacion igual que Ext^1 (representacion del haz en cada punto fijo,
+    dividida por prod (1 - t^{-u_i}) con u_i la base dual del cono).
+
+    Se evalua en el estrato GENERICO de cada componente: la clase en K_T es
+    localmente constante, asi que los estratos de borde dan lo mismo y no se
+    repiten."""
+    import fingerprints as fp
+    from loci_cache import get_loci
+    extra = tuple(int(x) for x in args.fp_extra.split(","))
+    fam = fp.twist_family(len(rays), extra)
+    d = get_loci(rays, H, c1, c2, res.get("maxd") or args.max_delta,
+                 verbose=False)
+    loci = [en for L in d["layers"] for en in L["entries"]]
+    print(f"    fingerprints ({len(fam)} twists: "
+          f"{', '.join(nm for nm, _ in fam)})")
+    for i, (en, r) in enumerate(zip(loci, res["roles"] if "roles" in res
+                                    else res["loci"])):
+        role = r["role"] if isinstance(r, dict) else None
+        if role == "borde":
+            continue            # misma clase en K_T que su generico
+        lab = (r.get("comp") or f"p{i+1}") if isinstance(r, dict) else f"#{i+1}"
+        print(f"      {lab}:")
+        for nm, P in fp.fingerprint(rays, en, fam):
+            print(f"         {nm:16s} rk={sum(P.values()):<4} "
+                  f"mu={fp.first_moment_vec(P)}   {fp.fmt_poly(P)}")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Cámaras GIT del moduli")
     parser.add_argument("--rays", required=True,
@@ -335,6 +367,13 @@ def main():
     parser.add_argument("--md_max", type=int, default=5)
     parser.add_argument("--outdir", default="plots")
     parser.add_argument("--name", default=None, help="Nombre para archivos de salida")
+    parser.add_argument("--fingerprints", action="store_true",
+                        help="imprimir la FINGERPRINT equivariante de cada "
+                             "componente conexa: la tupla de chi_T(X, E (x) L) "
+                             "para L en {O, O(D_rho), O(D_0+D_1)} (e+2 twists), "
+                             "calculada por localizacion.  Ver fingerprints.py")
+    parser.add_argument("--fp-extra", default="0,1",
+                        help="el par rho1,rho2 del twist extra O(D_i+D_j)")
     parser.add_argument("--walls", choices=["v1", "v2"], default="v2",
                         help="v2 = enumeracion EXHAUSTIVA de paredes numericas "
                              "(numerical_walls_v2). v1 = paredes atestiguadas por "
@@ -434,16 +473,90 @@ def main():
             'converged': res['converged'],
             'n_loci': res['n_loci'],
             'bundles': res['loci'],
+            # estructura de COMPONENTES conexas (no de estratos)
+            'n_isolated': res.get('n_isolated'),
+            'n_components': res.get('n_components'),
+            'n_boundary': res.get('n_boundary'),
+            'components': res.get('components'),
+            'bb_betti': res.get('bb_betti'),
         }
         chambers_data.append(entry)
         print(f"  Cámara sig={sig[:e]}|{sig[e:]}")
         print(f"    H={H}, H·D_i={entry['H_dot_Di']}, c1·H={entry['c1_dot_H']}")
         print(f"    P_t = {res['P_t']}, χ={res['chi']}, pal={res['pal']}, "
               f"conv={res['converged']}")
-        print(f"    {res['n_loci']} puntos fijos:")
-        for b in res['loci']:
-            print(f"      A={b['A']} Δ={b['deltas']} pat={b['pattern']}")
-            print(f"        pesos={b['pesos']} n+={b['n_i']} n0={b['n_zero']}")
+        # La enumeracion da ESTRATOS, no componentes conexas del locus fijo.
+        # El generico de una componente se detecta por la igualdad
+        #     max(b-3, 0) + n_free == n_0   ( = dim F_alpha )
+        # y los demas son estratos de BORDE: patrones mas gruesos, limites en
+        # los que dos rectas colisionan, que viven en la CLAUSURA del generico
+        # -- la misma componente, ya contada.  Ver toric_cert.component_structure.
+        n_iso = res.get('n_isolated')
+        if n_iso is None:                      # por si run_case es una version vieja
+            print(f"    {res['n_loci']} estratos:")
+        else:
+            desc = f"{n_iso} punto(s) fijo(s) aislado(s)"
+            if res['n_components']:
+                desc += f" + {res['n_components']} componente(s) de dim > 0"
+            print(f"    locus fijo: {desc}")
+            if res['n_boundary']:
+                print(f"      ({res['n_boundary']} estrato(s) de borde "
+                      f"descartado(s): clausura de su generico)")
+            for cmp_ in res['components']:
+                lab = cmp_.get('label', '?')
+                mem = ([cmp_.get('generic_stratum')]
+                       + list(cmp_.get('boundary_strata') or []))
+                gen = cmp_.get('generic_stratum')
+                bnd = cmp_.get('boundary_strata') or []
+                print(f"      {lab}: dim={cmp_['dim']} n+={cmp_['n_plus']} "
+                      f"b={cmp_['b']} n_free={cmp_.get('n_free', 0)} "
+                      f"w={cmp_['w']}  [{cmp_['how']}]")
+                frag = f"#{gen+1} (genérico)" if gen is not None else "?"
+                if bnd:
+                    frag += "  +  " + ", ".join(f"#{j+1}" for j in bnd) + " (borde)"
+                print(f"         estratos de {lab}: {frag}")
+            if res.get('n_ambiguous'):
+                print(f"      {res['n_ambiguous']} estrato(s) de borde que "
+                      f"localmente podrian ser de VARIAS componentes:")
+                for am in (res.get('ambiguous') or [])[:6]:
+                    print(f"         #{am['stratum']+1} -> "
+                          f"{' o '.join(am['candidates'])}")
+                if res['n_ambiguous'] > 6:
+                    print(f"         ... y {res['n_ambiguous']-6} mas")
+                print(f"         (la asignacion global es un emparejamiento "
+                      f"bipartito: test T5 de verify_bb.py)")
+            if res.get('n_orphans'):
+                print(f"      AVISO: {res['n_orphans']} estrato(s) de borde sin "
+                      f"componente asignada")
+            if res.get('bb_betti') is not None and res['bb_betti'] != res['betti']:
+                print(f"      AVISO: el reensamblaje BB da {res['bb_betti']}, "
+                      f"distinto de {res['betti']}")
+            print(f"    {res['n_loci']} estratos enumerados:")
+        for bi_, b in enumerate(res['loci'], 1):
+            comp = b.get('comp')
+            if b.get('role') == 'punto':
+                tag = 'punto    '
+            elif b.get('role') == 'generico':
+                tag = f"{comp} genér"
+            elif b.get('role') == 'borde':
+                tag = f"{comp} borde" if comp else "borde  ??"
+            else:
+                tag = '         ' 
+            rule = ""
+            if b.get('role') in ('generico', 'borde'):
+                rule = (f"   (b-3)+n_free = {max(b['b']-3,0)}+{b['n_free']}"
+                        f" = {b['rule_lhs']}"
+                        f" {'=' if b['rule_lhs'] == b['n_zero'] else '!='}"
+                        f" n0={b['n_zero']}")
+            print(f"      #{bi_:<2} [{tag:>9}] A={b['A']} Δ={b['deltas']} "
+                  f"pat={b['pattern']}{rule}")
+            print(f"                 pesos={b['pesos']} n+={b['n_i']} "
+                  f"n0={b['n_zero']}")
+        if args.fingerprints:
+            try:
+                _print_fingerprints(rays, H, c1, c2, res, args)
+            except Exception as ex:                   # noqa: BLE001
+                print(f"      (fingerprints fallaron: {type(ex).__name__}: {ex})")
         print()
 
     # 6. Guardar JSON
@@ -470,8 +583,26 @@ def main():
             plot_rank3(sd, relevant, vertices, chambers_data, c1, c2, outpng)
         else:
             print("  (sin vértices para plotear)")
+    elif k == 4:
+        # La seccion afin del cono amplio es un politopo acotado para cualquier
+        # rho (Nef es poliedrico y fuertemente convexo); para rho = 4 es un
+        # solido de dimension 3 y las camaras se dibujan dentro.  No hace falta
+        # que el cono nef sea simplicial.
+        try:
+            import plot_chambers_slice as pcs
+            geo4 = pcs.collect(rays, c1, c2)
+            adj4 = pcs.adjacency(geo4)
+            tess4 = pcs.tessellation_check(geo4)
+            pcs.make_figure(outpng, rays, c1, c2, geo4, adj4, tess4)
+            if tess4 is not None:
+                print(f"  (rho 4: seccion solida; las camaras "
+                      f"{'TESELAN' if tess4[0] else 'NO teselan'} la seccion, "
+                      f"error relativo {tess4[1]:.1e})")
+        except Exception as ex:                          # noqa: BLE001
+            print(f"  (plot rho 4 fallo: {ex})")
     else:
-        print(f"  (Pic rank {k}: sin plot disponible)")
+        print(f"  (Pic rank {k}: la seccion es de dimension {k-1}, sin dibujo; "
+              f"el detalle de fibrados si se genera)")
 
     # 8. Resumen
     print()
@@ -481,7 +612,20 @@ def main():
     print(f"  Paredes relevantes: {len(relevant)}")
     print(f"  Cámaras: {len(chambers_data)}")
     for cd in chambers_data:
-        print(f"    P_t = {cd['P_t']:<30} χ={cd['chi']}  ({cd['n_loci']} pts fijos)")
+        # OJO: n_loci cuenta ESTRATOS, no puntos fijos.  Varios estratos caen
+        # en la misma componente conexa del locus fijo (los de borde estan en
+        # la clausura del generico), asi que llamarlos "puntos fijos"
+        # sobrecuenta.  Ver toric_cert.component_structure.
+        if cd.get("n_isolated") is None:
+            extra = f"({cd['n_loci']} estratos)"
+        else:
+            extra = f"({cd['n_isolated']} puntos aislados"
+            if cd.get("n_components"):
+                extra += f" + {cd['n_components']} comp. dim>0"
+            if cd.get("n_boundary"):
+                extra += f", {cd['n_boundary']} de borde"
+            extra += f"; {cd['n_loci']} estratos)"
+        print(f"    P_t = {cd['P_t']:<30} χ={cd['chi']}  {extra}")
 
     # 9. Abrir imagenes
     if args.open_img:

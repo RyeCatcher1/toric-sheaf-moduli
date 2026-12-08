@@ -1,0 +1,7382 @@
+[
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": -1,
+  "c1sq": 1,
+  "delta": -5,
+  "expdim": -8,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 0,
+  "c1sq": 1,
+  "delta": -1,
+  "expdim": -4,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "delta": 3,
+  "expdim": 0,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   1
+  ],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "delta": 7,
+  "expdim": 4,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   9
+  ],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1
+  ],
+  "c2": 3,
+  "c1sq": 1,
+  "delta": 11,
+  "expdim": 8,
+  "k": 1,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   48
+  ],
+  "all_empty": false,
+  "n_rulings": 0,
+  "has_odd_ruling": false,
+  "rulings": []
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 1,
+  "delta": -5,
+  "expdim": -8,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 1,
+  "delta": -1,
+  "expdim": -4,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "delta": 3,
+  "expdim": 0,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   1
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "delta": 7,
+  "expdim": 4,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   5,
+   13
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 1,
+  "delta": 11,
+  "expdim": 8,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   9,
+   49,
+   91
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   24,
+   24
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   160,
+   160
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 3,
+  "delta": -7,
+  "expdim": -10,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 3,
+  "delta": -3,
+  "expdim": -6,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 3,
+  "delta": 1,
+  "expdim": -2,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "delta": 5,
+  "expdim": 2,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   3
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "delta": 9,
+  "expdim": 6,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   7,
+   31
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   24,
+   24
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   160,
+   160
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": -1,
+  "delta": -3,
+  "expdim": -6,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": -1,
+  "delta": 1,
+  "expdim": -2,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "delta": 5,
+  "expdim": 2,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   3,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "delta": 9,
+  "expdim": 6,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   31,
+   7,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": -1,
+  "delta": 13,
+  "expdim": 10,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   195,
+   67,
+   11,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 1,
+  "delta": -5,
+  "expdim": -8,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 1,
+  "delta": -1,
+  "expdim": -4,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "delta": 3,
+  "expdim": 0,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   1,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "delta": 7,
+  "expdim": 4,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   13,
+   5,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 1,
+  "delta": 11,
+  "expdim": 8,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   91,
+   49,
+   9,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": -1,
+  "delta": -3,
+  "expdim": -6,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": -1,
+  "delta": 1,
+  "expdim": -2,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": -1,
+  "delta": 5,
+  "expdim": 2,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   3
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": -1,
+  "delta": 9,
+  "expdim": 6,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   7,
+   31
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": -1,
+  "delta": 13,
+  "expdim": 10,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   11,
+   67,
+   195
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   24,
+   24
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   160,
+   160
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 1,
+  "delta": -5,
+  "expdim": -8,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 1,
+  "delta": -1,
+  "expdim": -4,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "delta": 3,
+  "expdim": 0,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   1
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "delta": 7,
+  "expdim": 4,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   5,
+   13
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "P2+1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 1,
+  "delta": 11,
+  "expdim": 8,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   9,
+   49,
+   91
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   6,
+   22
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 5,
+  "n_with_odd_H": 5,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   10,
+   58,
+   146,
+   144
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   2,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   22,
+   6,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 5,
+  "n_with_odd_H": 5,
+  "n_without_odd_H": 0,
+  "totals": [
+   144,
+   146,
+   58,
+   10,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 2,
+  "delta": -6,
+  "expdim": -9,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 2,
+  "delta": -2,
+  "expdim": -5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 2,
+  "delta": 2,
+  "expdim": -1,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "delta": 6,
+  "expdim": 3,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   4,
+   4,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F0",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 2,
+  "delta": 10,
+  "expdim": 7,
+  "k": 2,
+  "n_chambers": 6,
+  "n_with_odd_H": 6,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   8,
+   40,
+   40,
+   8,
+   0
+  ],
+  "all_empty": false,
+  "n_rulings": 2,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     1,
+     0
+    ],
+    "F": [
+     0,
+     1
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   },
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 2,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 1,
+  "delta": -5,
+  "expdim": -8,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 1,
+  "delta": -1,
+  "expdim": -4,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 1,
+  "delta": 3,
+  "expdim": 0,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   1
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 1,
+  "delta": 7,
+  "expdim": 4,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   5,
+   13
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 1,
+  "delta": 11,
+  "expdim": 8,
+  "k": 2,
+  "n_chambers": 4,
+  "n_with_odd_H": 4,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   9,
+   49,
+   91
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   24,
+   24
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   160,
+   160
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 3,
+  "delta": -7,
+  "expdim": -10,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 3,
+  "delta": -3,
+  "expdim": -6,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 3,
+  "delta": 1,
+  "expdim": -2,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 3,
+  "delta": 5,
+  "expdim": 2,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   3
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F1",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 3,
+  "delta": 9,
+  "expdim": 6,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   7,
+   31
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 0,
+  "n_without_odd_H": 1,
+  "totals": [],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 2,
+  "delta": -6,
+  "expdim": -9,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 2,
+  "delta": -2,
+  "expdim": -5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 2,
+  "delta": 2,
+  "expdim": -1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 2,
+  "delta": 6,
+  "expdim": 3,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   4
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   0,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 2,
+  "delta": 10,
+  "expdim": 7,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   8,
+   40
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": -1,
+  "c1sq": 0,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 0,
+  "c1sq": 0,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 1,
+  "c1sq": 0,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 2,
+  "c1sq": 0,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   22
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   0
+  ],
+  "c2": 3,
+  "c1sq": 0,
+  "delta": 12,
+  "expdim": 9,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   148,
+   150
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": false,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 0,
+    "odd": false,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": -1,
+  "c1sq": 4,
+  "delta": -8,
+  "expdim": -11,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 0,
+  "c1sq": 4,
+  "delta": -4,
+  "expdim": -7,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 1,
+  "c1sq": 4,
+  "delta": 0,
+  "expdim": -3,
+  "k": 2,
+  "n_chambers": 1,
+  "n_with_odd_H": 1,
+  "n_without_odd_H": 0,
+  "totals": [
+   0
+  ],
+  "all_empty": true,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 2,
+  "c1sq": 4,
+  "delta": 4,
+  "expdim": 1,
+  "k": 2,
+  "n_chambers": 2,
+  "n_with_odd_H": 2,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   2
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ },
+ {
+  "surface": "F2",
+  "rays": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    -1,
+    2
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "c1": [
+   1,
+   1
+  ],
+  "c2": 3,
+  "c1sq": 4,
+  "delta": 8,
+  "expdim": 5,
+  "k": 2,
+  "n_chambers": 3,
+  "n_with_odd_H": 3,
+  "n_without_odd_H": 0,
+  "totals": [
+   0,
+   6,
+   22
+  ],
+  "all_empty": false,
+  "n_rulings": 1,
+  "has_odd_ruling": true,
+  "rulings": [
+   {
+    "v": [
+     0,
+     1
+    ],
+    "F": [
+     1,
+     0
+    ],
+    "F2": 0,
+    "mKF": 2,
+    "c1F": 1,
+    "odd": true,
+    "is_fibre": true
+   }
+  ]
+ }
+]

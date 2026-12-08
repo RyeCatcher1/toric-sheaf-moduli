@@ -28,6 +28,14 @@ This gives an UPPER BOUND (equals chi when all loci are points).
 Usage:
   python euler_char_general.py --rays "(1,0),(0,1),(-1,-1),(0,-1)" --H "8,7" --c1 "1,1" --max-c2 10
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time, re, argparse
 from fractions import Fraction

@@ -58,6 +58,14 @@ Usage
 """
 
 from __future__ import annotations
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import argparse
 import math
@@ -279,6 +287,93 @@ def nef_extremal_rays(D: list[list[int]], Q: list[list[int]],
 # ======================================================================
 #  short vectors  (exact Fincke-Pohst)
 # ======================================================================
+# Poner en False para volver a la enumeracion en Fraction (misma salida,
+# ~100x mas lenta).  La comparacion brute-vs-fast de --method both sigue
+# siendo el control de que las paredes no cambian.
+USE_FAST_SHORT_VECTORS = False
+
+
+def short_vectors_fast(G: list[list[int]], T: int) -> list[tuple[int, ...]]:
+    """Igual que short_vectors pero ~100x mas rapido, y con el MISMO resultado.
+
+    Dos cambios respecto de la version exacta:
+
+    (1) El LDL y los limites del intervalo se calculan en COMA FLOTANTE.  En
+        la version exacta todo es Fraction y los denominadores del LDL crecen
+        con la profundidad, asi que el 70% del tiempo se va en
+        fractions._from_coprime_ints / forward / __new__.
+
+    (2) El intervalo se toma AJUSTADO.  La version exacta usa
+            span = isqrt(int(rad2)) + 2 ;  lo = floor(-c) - span - 1 ; ...
+        que recorre ~2*sqrt(rad2) + 8 enteros cuando el intervalo real mide
+        2*sqrt(rad2).  Cerca de las hojas rad2 ~ 1, o sea escanea ~10 en vez
+        de ~2, y eso elevado a rho es el verdadero factor de explosion.
+
+    LA EXACTITUD SE CONSERVA porque cada hoja se valida con aritmetica ENTERA
+    (v^T G v <= T).  La coma flotante solo decide que candidatos se visitan;
+    se ensancha un entero a cada lado y se usa un epsilon relativo para no
+    perder los del borde.
+    """
+    k = len(G)
+    Df = [0.0] * k
+    Lf = [[0.0] * k for _ in range(k)]
+    for i in range(k):
+        Lf[i][i] = 1.0
+        ss = float(G[i][i])
+        for j in range(i):
+            ss -= Lf[i][j] * Lf[i][j] * Df[j]
+        Df[i] = ss
+        if Df[i] <= 0:
+            raise ValueError("restricted form is not positive definite "
+                             "(Hodge index expected it to be)")
+        for rr in range(i + 1, k):
+            t = float(G[rr][i])
+            for j in range(i):
+                t -= Lf[rr][j] * Lf[i][j] * Df[j]
+            Lf[rr][i] = t / Df[i]
+
+    out: list[tuple[int, ...]] = []
+    v = [0] * k
+    EPS = 1e-9
+
+    def exact_ok() -> bool:
+        tot = 0
+        for a in range(k):
+            va = v[a]
+            if not va:
+                continue
+            row = G[a]
+            for b in range(k):
+                vb = v[b]
+                if vb:
+                    tot += va * row[b] * vb
+        return tot <= T
+
+    def rec(i: int, remaining: float) -> None:
+        if i < 0:
+            if exact_ok():
+                out.append(tuple(v))
+            return
+        c = 0.0
+        for j in range(i + 1, k):
+            c += Lf[j][i] * v[j]
+        rad2 = remaining / Df[i]
+        if rad2 < -EPS:
+            return
+        r = math.sqrt(rad2) if rad2 > 0 else 0.0
+        lo = int(math.ceil(-c - r)) - 1
+        hi = int(math.floor(-c + r)) + 1
+        for val in range(lo, hi + 1):
+            d2 = (val + c) ** 2
+            if d2 <= rad2 * (1.0 + EPS) + EPS:
+                v[i] = val
+                rec(i - 1, remaining - Df[i] * d2)
+        v[i] = 0
+
+    rec(k - 1, float(T))
+    return out
+
+
 def short_vectors(G: list[list[int]], T: int) -> list[tuple[int, ...]]:
     """All integer v with  v^T G v <= T,  G symmetric positive definite.
 
@@ -458,7 +553,9 @@ def enumerate_walls_fast(surf: Surface, r: int, c1: list[int], c2: int,
                         kernel_cache[key] = (basis, GL)
                     Gpos = [[-GL[p][q] for q in range(len(GL))]
                             for p in range(len(GL))]
-                    for vv in short_vectors(Gpos, T):
+                    for vv in (short_vectors_fast(Gpos, T)
+                               if USE_FAST_SHORT_VECTORS
+                               else short_vectors(Gpos, T)):
                         xi = [sum(vv[p] * basis[p][t] for p in range(len(vv)))
                               for t in range(surf.rho)]
                         if all(x == 0 for x in xi):
@@ -845,8 +942,97 @@ def plot_cones(surf: Surface, walls: list[Wall], path: str,
         ax.set_aspect("equal")
         ax.set_title(f"Nef cone slice (x+y+z=1) & walls  ({surf.rays})", fontsize=10)
         ax.legend(fontsize=7)
+    elif surf.rho == 4:
+        # La seccion afin del cono nef es un politopo ACOTADO para cualquier
+        # rho: Nef(X) es poliedrico racional y fuertemente convexo, luego
+        # existe u con u . H > 0 en todo el cono salvo el origen y
+        #       S = { H en Nef : u . H = 1 }
+        # es un politopo de dimension rho - 1, con vertices N_i / (u . N_i).
+        # No hace falta que el cono sea simplicial.  Para rho = 4 eso es un
+        # solido de dimension 3 y se dibuja; la carta "olvidar la coordenada
+        # k" (con u_k != 0) es un isomorfismo afin del hiperplano, asi que
+        # distorsiona angulos pero preserva convexidad e incidencia.
+        from mpl_toolkits.mplot3d.art3d import Poly3DCollection
+        from fractions import Fraction
+        from plot_chambers_slice import (slice_chart, to_chart,
+                                         polytope_vertices, order_polygon_3d)
+        try:
+            from scipy.spatial import ConvexHull
+        except Exception as exc:                          # noqa: BLE001
+            print(f"(plot rho=4 necesita scipy: {exc})")
+            return
+
+        geo4 = {
+            "rho": 4,
+            "nef": [[int(x) for x in N] for N in surf.nef_rays],
+            "facets": [[sum(surf.Q[j][l] * surf.D[i][l] for l in range(4))
+                        for j in range(4)] for i in range(len(surf.D))],
+            }
+        chart = slice_chart(geo4)
+        if chart is None:
+            print("(plot rho=4: no hay funcional positivo en el cono nef)")
+            return
+        u, kk, base = chart
+        facets = geo4["facets"]
+
+        fig = plt.figure(figsize=(8.2, 7.2))
+        ax = fig.add_subplot(111, projection="3d")
+
+        outer = [to_chart(N, u, kk, base, 4) for N in geo4["nef"]]
+        arr = np.array(outer, dtype=float)
+        try:
+            hl = ConvexHull(arr)
+            for simp in hl.simplices:
+                ax.add_collection3d(Poly3DCollection(
+                    [[tuple(arr[i]) for i in simp]], alpha=.07,
+                    facecolor="#4d5666", edgecolor="#171a21", linewidths=.7))
+        except Exception:                                 # noqa: BLE001
+            pass
+        for i, p in enumerate(outer):
+            ax.scatter(*[[x] for x in p], color="#171a21", s=20)
+            ax.text(p[0], p[1], p[2],
+                    f"  N{i+1}={list(map(int, surf.nef_rays[i]))}",
+                    fontsize=6.5, color="#4d5666")
+
+        cols = ["#a93f2b", "#35418c", "#0d6e5c", "#8a5a2b", "#7a3f8c",
+                "#2b7a8c", "#b07c2b", "#4a6b2b"]
+        for wi, w in enumerate(walls):
+            # la pared en coordenadas de H es  { H : (Q . xi0) . H = 0 }
+            f = [sum(surf.Q[j][l] * w.xi0[l] for l in range(4))
+                 for j in range(4)]
+            # su traza en la seccion: anadir f >= 0 y -f >= 0, que fuerza = 0
+            tv = polytope_vertices(facets + [f, [-x for x in f]], u, 4)
+            pts = [to_chart(H, u, kk, base, 4) for H in tv]
+            pts = [p for p in pts if p is not None]
+            if len(pts) < 3:
+                continue
+            col = cols[wi % len(cols)]
+            # la traza es un poligono PLANO: hay que ordenarlo en su plano,
+            # no pasarlo por ConvexHull (que en 3D es degenerado para puntos
+            # coplanares y falla con 3 vertices)
+            poly = order_polygon_3d(pts)
+            ax.add_collection3d(Poly3DCollection(
+                [poly], alpha=.26, facecolor=col, edgecolor=col,
+                linewidths=1.1))
+            cen = np.array(pts, dtype=float).mean(axis=0)
+            ax.text(cen[0], cen[1], cen[2], f"w{wi+1}", fontsize=7.5,
+                    color=col, weight="bold")
+
+        simp_txt = ("simplicial" if len(surf.nef_rays) == 4
+                    else "NO simplicial")
+        # La carta afin no es una isometria, asi que ninguna proporcion es la
+        # "verdadera": se usa caja cubica, que simplemente se lee mejor.
+        ax.set_box_aspect((1, 1, 1))
+        ax.set_axis_off()
+        ax.view_init(elev=20, azim=36)
+        ax.set_title(f"seccion del cono nef (dim 3) y las {len(walls)} paredes\n"
+                     f"rho = 4, {len(surf.nef_rays)} rayos extremales "
+                     f"({simp_txt})", fontsize=10)
+        print("(plot rho=4: seccion solida.  Para ver las CAMARAS dentro, "
+              "usar plot_chambers_slice.py, que ademas comprueba que teselan)")
     else:
-        print(f"(plot skipped: Pic rank {surf.rho} > 3)")
+        print(f"(plot skipped: Pic rank {surf.rho} > 4; los paneles de "
+              f"plot_chambers_slice.py siguen siendo exactos sin dibujo)")
         return
     fig.tight_layout()
     fig.savefig(path, dpi=140)

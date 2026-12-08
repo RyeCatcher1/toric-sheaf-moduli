@@ -30,6 +30,14 @@ is a segment), so the conic-bundle classes are exactly the opposite-ray pairs.
 Conventions: fans start with (1,0),(0,1); Pic basis is {D3,...,Dn}; a class x
 (basis coords) pairs with H via x . ell_tail, ell_i = H.D_i.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import sys, os, math, argparse, itertools, json, random, time
 from fractions import Fraction
 import numpy as np

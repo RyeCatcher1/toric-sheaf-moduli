@@ -11,6 +11,14 @@ We choose:  F_0 = P1×P1,  S = {3},  c_1 = D_2 + D_3 = F + E = E + F
 
 So we compute M^H(2, E+F, 2) on F_0 with H = 2E + F (ample).
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time
 sys.path.insert(0, os.path.dirname(__file__))

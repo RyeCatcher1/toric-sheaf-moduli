@@ -1,0 +1,159 @@
+OBJETIVO  P(T_P2): (-K)^3=48, e=6  ->  (-K)^3+4e = 72
+se busca una VIOLACION de  (-K)^3+4e = 80  (628/628 hasta ahora)
+
+1740 casos con dim M = 3 (7..7 rayos), md=5, 15 procesos
+
+  [1/1740] *** indeterminado (los dos xi discrepan) ***  P2+4 c1=[0, 0, 1, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=6 sat=True: e=9 vol=None chern=None loci=9
+  [2/1740] *** indeterminado (los dos xi discrepan) ***  P2+4 c1=[0, 1, 0, 0, 0] c2=1 H=[1, 3, 6, 10, 1]
+        md=5: e=9 vol=None chern=None loci=9 | recheck md=6 sat=True: e=9 vol=None chern=None loci=9
+  [25/1740] 41 s  (1.64 s/caso)  marcados=2
+Process SpawnProcess-4:
+Process SpawnProcess-1:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\concurrent\futures\process.py", line 254, in _process_worker
+  File "C:\Program Files\Python313\Lib\concurrent\futures\process.py", line 254, in _process_worker
+Process SpawnProcess-13:
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\concurrent\futures\process.py", line 254, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 149, in work
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 149, in work
+    m = measure(rays, H, c1, c2, md)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 87, in measure
+    m = measure(rays, H, c1, c2, md)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 87, in measure
+    d = quiet(get_loci, rays, list(H), list(c1), c2, md, verbose=False)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 52, in quiet
+    d = quiet(get_loci, rays, list(H), list(c1), c2, md, verbose=False)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 52, in quiet
+    return fn(*a, **k)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_cache.py", line 56, in get_loci
+    return fn(*a, **k)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_cache.py", line 56, in get_loci
+    layers, betti, exp_dim, total = precompute_all_loci(
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_compute.py", line 96, in precompute_all_loci
+    layers, betti, exp_dim, total = precompute_all_loci(
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_compute.py", line 96, in precompute_all_loci
+    all_vbs = search_stable(fan, D_in_basis, int_matrix, target_c1, H_basis, max_delta)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\betti_general.py", line 313, in search_stable
+    all_vbs = search_stable(fan, D_in_basis, int_matrix, target_c1, H_basis, max_delta)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\betti_general.py", line 313, in search_stable
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 149, in work
+    m = measure(rays, H, c1, c2, md)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 87, in measure
+    d = quiet(get_loci, rays, list(H), list(c1), c2, md, verbose=False)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2.py", line 52, in quiet
+    return fn(*a, **k)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_cache.py", line 56, in get_loci
+    layers, betti, exp_dim, total = precompute_all_loci(
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\loci_compute.py", line 96, in precompute_all_loci
+    results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+    all_vbs = search_stable(fan, D_in_basis, int_matrix, target_c1, H_basis, max_delta)
+  File "C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\betti_general.py", line 313, in search_stable
+object address  : 00000198FF2305E0
+object refcount : 3
+object type     : 00007FFF32172E80
+object type name: OSError
+object repr     : OSError(22, 'Recursos insuficientes en el sistema para completar el servicio solicitado')
+    results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+object address  : 0000020CFFB605E0
+object refcount : 3
+object type     : 00007FFF32172E80
+object type name: OSError
+object repr     : OSError(22, 'Recursos insuficientes en el sistema para completar el servicio solicitado')
+lost sys.stderr
+lost sys.stderr
+    results.append({'A':A_vals,'deltas':deltas,'pattern':pat,'c2':c2,'lines':la})
+object address  : 000001E16B6305E0
+object refcount : 3
+object type     : 00007FFF32172E80
+object type name: OSError
+object repr     : OSError(22, 'Recursos insuficientes en el sistema para completar el servicio solicitado')
+lost sys.stderr
+  [50/1740] 65 s  (1.30 s/caso)  marcados=2
+  [75/1740] 65 s  (0.87 s/caso)  marcados=2
+  [100/1740] 65 s  (0.65 s/caso)  marcados=2
+  [125/1740] 65 s  (0.52 s/caso)  marcados=2
+  [150/1740] 65 s  (0.43 s/caso)  marcados=2
+  [175/1740] 65 s  (0.37 s/caso)  marcados=2
+  [200/1740] 65 s  (0.33 s/caso)  marcados=2
+  [225/1740] 65 s  (0.29 s/caso)  marcados=2
+  [250/1740] 65 s  (0.26 s/caso)  marcados=2
+  [275/1740] 65 s  (0.24 s/caso)  marcados=2
+  [300/1740] 65 s  (0.22 s/caso)  marcados=2
+  [325/1740] 65 s  (0.20 s/caso)  marcados=2
+  [350/1740] 65 s  (0.19 s/caso)  marcados=2
+  [375/1740] 65 s  (0.17 s/caso)  marcados=2
+  [400/1740] 65 s  (0.16 s/caso)  marcados=2
+  [425/1740] 65 s  (0.15 s/caso)  marcados=2
+  [450/1740] 65 s  (0.14 s/caso)  marcados=2
+  [475/1740] 65 s  (0.14 s/caso)  marcados=2
+  [500/1740] 65 s  (0.13 s/caso)  marcados=2
+  [525/1740] 65 s  (0.12 s/caso)  marcados=2
+  [550/1740] 65 s  (0.12 s/caso)  marcados=2
+  [575/1740] 65 s  (0.11 s/caso)  marcados=2
+  [600/1740] 65 s  (0.11 s/caso)  marcados=2
+  [625/1740] 65 s  (0.10 s/caso)  marcados=2
+  [650/1740] 65 s  (0.10 s/caso)  marcados=2
+  [675/1740] 65 s  (0.10 s/caso)  marcados=2
+  [700/1740] 65 s  (0.09 s/caso)  marcados=2
+  [725/1740] 65 s  (0.09 s/caso)  marcados=2
+  [750/1740] 65 s  (0.09 s/caso)  marcados=2
+  [775/1740] 65 s  (0.08 s/caso)  marcados=2
+  [800/1740] 65 s  (0.08 s/caso)  marcados=2
+  [825/1740] 65 s  (0.08 s/caso)  marcados=2
+  [850/1740] 65 s  (0.08 s/caso)  marcados=2
+  [875/1740] 65 s  (0.07 s/caso)  marcados=2
+  [900/1740] 65 s  (0.07 s/caso)  marcados=2
+  [925/1740] 65 s  (0.07 s/caso)  marcados=2
+  [950/1740] 65 s  (0.07 s/caso)  marcados=2
+  [975/1740] 65 s  (0.07 s/caso)  marcados=2
+  [1000/1740] 65 s  (0.07 s/caso)  marcados=2
+  [1025/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1050/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1075/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1100/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1125/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1150/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1175/1740] 65 s  (0.06 s/caso)  marcados=2
+  [1200/1740] 65 s  (0.05 s/caso)  marcados=2
+  [1225/1740] 65 s  (0.05 s/caso)  marcados=2
+  [1250/1740] 65 s  (0.05 s/caso)  marcados=2
+  [1275/1740] 65 s  (0.05 s/caso)  marcados=2
+  [1300/1740] 65 s  (0.05 s/caso)  marcados=2
+  [1325/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1350/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1375/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1400/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1425/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1450/1740] 66 s  (0.05 s/caso)  marcados=2
+  [1475/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1500/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1525/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1550/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1575/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1600/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1625/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1650/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1675/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1700/1740] 66 s  (0.04 s/caso)  marcados=2
+  [1725/1740] 66 s  (0.04 s/caso)  marcados=2
+
+==========================================================================
+evaluados: 1740 de 1740   en 66 s
+
+  (chern, e, (-K)^3) -> casos
+    (None, None, None)             1725
+    (80, 10, '40')                 7
+    (80, 8, '48')                  6
+    (None, 9, None)                2
+
+  VIOLACIONES de (-K)^3+4e = 80 : 0
+  casos con e = 6               : 0
+  indeterminados (no descartados): 2
+
+-> C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\search_PT_P2_r7.json

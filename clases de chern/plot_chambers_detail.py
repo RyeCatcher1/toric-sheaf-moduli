@@ -4,6 +4,14 @@ Lee el JSON generado por chambers_general.py.
 
 Uso: python plot_chambers_detail.py plots/dP7_D3pD5.json
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, json
 from math import atan2
@@ -219,8 +227,74 @@ def main():
                  fontsize=7, fontfamily='monospace',
                  verticalalignment='top')
     else:
-        print(f"Pic rank {k} no soportado para plot")
-        return
+        # rho >= 4: el panel GEOMETRICO solo existe para rho <= 3, pero el
+        # detalle de fibrados -- que es el objeto de esta herramienta -- no
+        # depende de rho.  Se dibuja a ancho completo.
+        # (Para rho = 4 la imagen de las camaras la hace chambers_general.py
+        # delegando en plot_chambers_slice.py.)
+        nonempty = [ch for ch in chambers if ch['n_loci'] > 0]
+        text_lines = []
+        for ci, ch in enumerate(chambers):
+            if ch['n_loci'] == 0:
+                continue
+            head = (f"━━━ Cámara C{ci+1}: H={ch['H']}, P_t={ch['P_t']}, "
+                    f"χ={ch['chi']}")
+            if ch.get('n_isolated') is not None:
+                head += (f", {ch['n_isolated']} pts aislados"
+                         f" + {ch.get('n_components', 0)} comp. dim>0")
+            text_lines.append(head + " ━━━")
+            # que se vea DE UN VISTAZO que estratos forman cada componente
+            for cmp_ in (ch.get('components') or []):
+                gen = cmp_.get('generic_stratum')
+                bnd = cmp_.get('boundary_strata') or []
+                frag = f"#{gen+1} (genérico)" if gen is not None else "?"
+                if bnd:
+                    frag += " + " + ", ".join(f"#{j+1}" for j in bnd) + " (borde)"
+                text_lines.append(
+                    f"    {cmp_.get('label','?')} = {cmp_.get('how','')}"
+                    f"   dim {cmp_.get('dim')}, n₊={cmp_.get('n_plus')},"
+                    f" b={cmp_.get('b')}, n_free={cmp_.get('n_free')},"
+                    f" w={cmp_.get('w')}")
+                text_lines.append(f"         estratos: {frag}")
+            import re
+            for bi, b in enumerate(ch['bundles']):
+                pesos_str = ", ".join(f"({w[0]},{w[1]})" for w in b['pesos'])
+                pat_raw = b['pattern']
+                if 'frozenset' in pat_raw:
+                    groups = re.findall(r'frozenset\(\{([^}]*)\}\)', pat_raw)
+                    pat_nice = "|".join(g.replace(' ', '') for g in groups)
+                else:
+                    pat_nice = pat_raw
+                role = b.get('role')
+                comp = b.get('comp')
+                if role == 'punto':
+                    tag = '[punto]   '
+                elif role == 'generico':
+                    tag = f'[{comp} genér]'
+                elif role == 'borde':
+                    tag = f'[{comp} borde]' if comp else '[borde  ??]'
+                else:
+                    tag = ''
+                text_lines.append(f"  {tag:<13} #{bi+1}: A={b['A']} "
+                                  f"Δ={b['deltas']} pat={pat_nice}")
+                extra = ""
+                if role in ('generico', 'borde'):
+                    extra = (f"  (b-3)+n_free={max(b.get('b', 3)-3, 0)}"
+                             f"+{b.get('n_free', 0)}={b.get('rule_lhs')}"
+                             f" vs n0={b['n_zero']}")
+                text_lines.append(f"       Ext¹: {pesos_str}  n₊={b['n_i']}"
+                                  f"{extra}")
+            text_lines.append("")
+        nlines = max(len(text_lines), 1)
+        # ~7pt de fuente a interlineado 1.2 son ~0.117 pulgadas por linea
+        fig = plt.figure(figsize=(13, max(3.5, 0.125 * nlines)))
+        ax2 = fig.add_subplot(111)
+        ax2.axis('off')
+        ax2.set_title(f"detalle de fibrados por cámara  (Pic rank {k}: la "
+                      f"sección es de dimensión {k-1}, sin panel geométrico)",
+                      fontsize=10)
+        ax2.text(0.01, 0.99, "\n".join(text_lines), transform=ax2.transAxes,
+                 fontsize=7, fontfamily='monospace', verticalalignment='top')
 
     outfile = sys.argv[1].replace('.json', '_detail.png')
     fig.tight_layout()

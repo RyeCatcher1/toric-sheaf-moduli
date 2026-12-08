@@ -1,0 +1,23 @@
+poblacion: 0 ya cacheados, 760 nuevos a calcular (4..6 rayos, dim en [2,4]), 2 procesos
+  [40/760] 3 s
+  [80/760] 29 s
+  [120/760] 52 s
+  [160/760] 73 s
+  [200/760] 98 s
+  [240/760] 124 s
+  [280/760] 158 s
+  [320/760] 180 s
+  [360/760] 206 s
+  [400/760] 231 s
+  [440/760] 256 s
+  [480/760] 282 s
+  [520/760] 303 s
+  [560/760] 340 s
+  [600/760] 379 s
+  [640/760] 418 s
+  [680/760] 501 s
+  [720/760] 592 s
+  [760/760] 695 s
+
+cacheados 3780 casos (workers muertos: 0)
+-> C:\Users\mateo\Desktop\archivos\tesis\codigo_principal_proyecto\clases de chern\rank_survey_population.json

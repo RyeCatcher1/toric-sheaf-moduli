@@ -12,6 +12,14 @@ Cross-cone (12): pick one valid d=1 corner from each of 2 different cones.
 
 Total: 5*3 + 12 = 27 sheaves.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys
 import os

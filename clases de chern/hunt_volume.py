@@ -27,6 +27,14 @@ Las camaras salen EXACTAS de exact_chambers (paredes de Hodge + LP racional).
     python hunt_volume.py --max-rays 6 --budget 900
     python hunt_volume.py --known 64,56,48 --surfaces blowups
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 import argparse
 import io
 import json

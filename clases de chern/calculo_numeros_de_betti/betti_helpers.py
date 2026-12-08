@@ -57,6 +57,30 @@ def compute_E_intersection(bundle: KlyachkoBundle, cone_index: int, padding: int
     filt1 = bundle.filtrations[ray1_idx]
     filt2 = bundle.filtrations[ray2_idx]
 
+    # Memoizado: el resultado depende solo del contenido de las dos
+    # filtraciones y del padding.  La clave usa los bytes exactos de cada
+    # nivel, asi que dos filtraciones distintas nunca comparten entrada.
+    key = (n, padding, _filtration_key(filt1), _filtration_key(filt2))
+    hit = _E_INT_CACHE.get(key)
+    if hit is not None:
+        return dict(hit)
+    result = _compute_E_intersection_uncached(filt1, filt2, n, padding)
+    if len(_E_INT_CACHE) > _E_INT_CACHE_MAX:
+        _E_INT_CACHE.clear()
+    _E_INT_CACHE[key] = result
+    return dict(result)
+
+
+_E_INT_CACHE = {}
+_E_INT_CACHE_MAX = 200000
+
+
+def _filtration_key(filt):
+    return tuple(sorted((int(lvl), np.asarray(M).shape, np.asarray(M, dtype=float).tobytes())
+                        for lvl, M in filt.levels.items()))
+
+
+def _compute_E_intersection_uncached(filt1, filt2, n, padding):
     support1 = filt1.support()
     support2 = filt2.support()
     i_values = list(range(support1.start - padding, support1.stop + 2)) if len(support1) else [0, 1]
@@ -584,7 +608,7 @@ def print_bifiltration_matrix(m_dict: dict[tuple[int, int], int],
     j_vals = sorted(set(k[1] for k in m_dict.keys()))
 
     print(f"  Cone ({r1_name},{r2_name}): m(i,j)")
-    print(f"  {'i\\j':>6}", end="")
+    print("  %6s" % "i\\j", end="")
     for j in j_vals:
         print(f"  {j:>3}", end="")
     print()
@@ -610,7 +634,7 @@ def print_E_intersection(E_int: dict[tuple[int, int], int],
     j_vals = sorted(set(k[1] for k in E_int.keys()))
 
     print(f"  E^{{{r1_name}{r2_name}}}(i,j) = dim(E^{r1_name}(i) ∩ E^{r2_name}(j)):")
-    print(f"  {'i\\j':>6}", end="")
+    print("  %6s" % "i\\j", end="")
     for j in j_vals:
         print(f"  {j:>3}", end="")
     print()
