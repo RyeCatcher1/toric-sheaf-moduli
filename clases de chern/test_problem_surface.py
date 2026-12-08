@@ -8,6 +8,14 @@ H = 8*D3 + 7*D4, c1 = D3 + D4, c2 = 3, expected dim = 8
 Before the fix: P_t = 1 + 3t^2 + 10t^4 + 17t^6 + 25t^8 + 19t^10 + 10t^12 + 3t^14 + t^16
                 (chi=89, NOT palindromic: b6=17 vs b10=19)
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 sys.stdout.reconfigure(line_buffering=True)

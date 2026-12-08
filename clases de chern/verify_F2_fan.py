@@ -3,6 +3,14 @@ verify_F2_fan.py — Verificacion a mano del abanico del modulo para
   rayos=(1,0),(0,1),(-1,1),(-1,0),(-1,-1)   c1=[-1,0,1]   c2=1   H=[1,3,6]
 Antes dije que era artefacto; hay que comprobarlo paso a paso.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io
 from math import atan2

@@ -37,6 +37,14 @@ sum_j C(e,j)*Bell(j) = Bell(e+1). Bell(10)=115975 (ok), Bell(11)=678570 (lento),
 Bell(13)=27e6 (imposible). Por eso: e<=8 con max_delta=2, e=9 con max_delta=1,
 e>=10 se saltea. Un negativo en e=9 es menos concluyente que en dP7.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, json, time, signal
 from math import gcd, atan2

@@ -4,6 +4,14 @@ finds for cone 3 of VB A=(0,0,-2,-2), D=(1,1,1,2) on this surface.
 
 Show candidates, min_cost, and which ones pass the staircase + line check.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

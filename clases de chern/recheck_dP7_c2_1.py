@@ -13,6 +13,14 @@ Earlier result (pre-fix, max_delta=2, manual enumeration):
 Also sweeps c1 = D3 and D5 (symmetric rays) as a consistency check,
 and runs a couple of max_delta values to confirm the answer is stable.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 sys.stdout.reconfigure(line_buffering=True)

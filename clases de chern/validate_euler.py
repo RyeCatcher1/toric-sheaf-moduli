@@ -7,6 +7,14 @@ validate_euler.py — Compare euler_char_general against known results.
 
 2. F_0: c1=E=[1,0], H=[1,1], compare with search_gui / search_kool_Fa results.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

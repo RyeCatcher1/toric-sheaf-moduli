@@ -9,6 +9,14 @@ dibujamos la seccion (un poligono convexo en 2D).
 Ademas superpone las paredes GIT (hiperplanos donde algun patron cambia de
 estabilidad) como rectas en la seccion proyectivizada.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import matplotlib
 matplotlib.use('Agg')  # backend no interactivo, no abre ventanas

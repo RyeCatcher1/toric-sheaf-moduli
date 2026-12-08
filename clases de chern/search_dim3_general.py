@@ -4,6 +4,14 @@ sobre superficies tóricas generales (dP7, S5a, S5b, etc.)
 
 dim M = 4c2 - c1^2 - 3 = 3  =>  4c2 = c1^2 + 6
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 from math import gcd

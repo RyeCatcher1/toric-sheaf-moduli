@@ -12,6 +12,14 @@ sigma^dual, o sea la base dual de los rayos del cono. Por lo tanto
     rayos = COLUMNAS de W^{-1},   W = matriz con los pesos como FILAS.
 Se verifica explicitamente <w_i, n_j> = delta_ij en cada punto.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io
 from math import atan2

@@ -16,6 +16,14 @@ Para cada H registra: numeros de Betti, #loci, y reconstruye el abanico del
 modulo (rayos = columnas de W^-1 por cono) para ver si el TIPO de superficie
 cambia de camara a camara, aunque P_t no cambie.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time, random, json
 from math import gcd, atan2

@@ -2,6 +2,14 @@
 check_fix2.py — Verify the get_line_at_cell fix finds the missing singularity
 at (0,-1) in cone 3, then re-validate P2, F0, and the problem surface.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 sys.stdout.reconfigure(line_buffering=True)

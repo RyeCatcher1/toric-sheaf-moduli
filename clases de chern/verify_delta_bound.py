@@ -19,6 +19,14 @@ Este script:
   3. usa la identidad para acotar los Delta y comprobar que la enumeracion
      con max_delta dado fue COMPLETA para c2 = 1
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 from fractions import Fraction

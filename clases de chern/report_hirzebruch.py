@@ -3,6 +3,14 @@ report_hirzebruch.py — Que Hirzebruch F_a aparecen como modulo?
 Busca en los dos JSON todos los abanicos reconstruidos de 4 rayos y reporta
 el valor de 'a'. Tambien lista los de 3 rayos (P^2) y los de >=5 rayos.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import json, os
 from collections import Counter, defaultdict

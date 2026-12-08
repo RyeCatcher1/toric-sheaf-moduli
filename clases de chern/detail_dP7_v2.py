@@ -4,6 +4,14 @@ detail_dP7_v2.py — Detailed loci for dP7, c1=[0,1,0], c2=1, dim=2.
 For c2=1 we only have the VB layer (no torsion-free sheaves since max_d=0).
 Uses max_delta=2 which is sufficient for c2=1.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

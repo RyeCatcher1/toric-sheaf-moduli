@@ -14,6 +14,14 @@ c1·H impar: c1·(alpha*E + beta*F) = c1_E*beta + c1_F*(alpha - a*beta)
 Estrategia: para cada (a, c1_E, c1_F) buscar con varios H,
 contar cuántas paredes relevantes hay, y si hay >=3 cámaras no vacías reportar.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io
 from math import gcd

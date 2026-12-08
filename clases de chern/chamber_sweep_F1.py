@@ -15,6 +15,14 @@ c1^2 = -1               =>  dim = 4*c2 - c1^2 - 3 = 2  para c2 = 1
 Como las condiciones de estabilidad son homogeneas en H, solo importa el
 cociente a/b: barremos pares coprimos con a > b > 0 ordenados por a/b.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 from math import gcd

@@ -20,6 +20,7 @@ except Exception:
 import os
 import subprocess
 import sys
+import threading
 import tkinter as tk
 from tkinter import ttk, messagebox
 
@@ -379,16 +380,68 @@ class LauncherGUI:
         self.root.update_idletasks()
 
     def _gui(self, script_or_cmd, label=None):
-        """Abre una herramienta con ventana propia (sin terminal)."""
+        """Abre una herramienta con ventana propia (sin terminal).
+
+        Vigila al proceso hijo: si muere con error -- al arrancar o mas
+        tarde -- ensena las ultimas lineas de su error y ofrece reabrirlo en
+        una terminal.  Antes se anunciaba "abierto" en cuanto el proceso
+        ARRANCABA, aunque muriera al importar una decima de segundo despues,
+        y el error no se veia en ningun sitio.  La salida de error del hijo
+        se sigue copiando a la consola del lanzador, si la tiene.
+        """
         cmd = ([sys.executable, script_or_cmd] if isinstance(script_or_cmd, str)
                else script_or_cmd)
         label = label or os.path.basename(cmd[1])
         try:
-            subprocess.Popen(cmd, cwd=HERE)
-            self._say(f"{label} abierto")
+            proc = subprocess.Popen(cmd, cwd=HERE, stderr=subprocess.PIPE)
         except Exception as e:                              # noqa: BLE001
             messagebox.showerror("Error", f"No se pudo abrir {label}:\n{e}")
             self._say("Error")
+            return
+        tail = []
+
+        def _drain():
+            # vaciar la tuberia SIN PARAR (si se llena, el hijo se bloquea)
+            # y copiarla a la consola del lanzador si la hay
+            for raw in proc.stderr:
+                line = raw.decode("utf-8", "replace")
+                tail.append(line)
+                del tail[:-200]
+                if sys.stderr is not None:
+                    try:
+                        sys.stderr.write(line)
+                        sys.stderr.flush()
+                    except Exception:                       # noqa: BLE001
+                        pass
+
+        th = threading.Thread(target=_drain, daemon=True)
+        th.start()
+        self._say(f"abriendo {label}...")
+        self._watch_child(proc, th, tail, label, cmd, 0, False)
+
+    def _watch_child(self, proc, th, tail, label, cmd, waited_ms, announced):
+        """Sondea al hijo sin bloquear la ventana del lanzador."""
+        rc = proc.poll()
+        if rc is None:
+            if not announced and waited_ms >= 2500:
+                self._say(f"{label} abierto")       # una sola vez
+                announced = True
+            step = 250 if waited_ms < 2500 else 1000
+            self.root.after(step, lambda: self._watch_child(
+                proc, th, tail, label, cmd, waited_ms + step, announced))
+            return
+        th.join(timeout=1.0)                        # recoger lo ultimo
+        if rc == 0:
+            if not announced:
+                self._say(f"{label} terminó")
+            return
+        self._say(f"{label} falló (código {rc})")
+        msg = "".join(tail[-25:]).strip() or "(no escribió ningún error)"
+        if messagebox.askyesno(
+                f"{label} se cerró con un error",
+                f"{msg}\n\n¿Abrirlo en una terminal para ver la salida "
+                "completa?"):
+            self._terminal(cmd, label)
 
     def _terminal(self, cmd, label, cwd=HERE):
         """Corre `cmd` en una terminal nueva que queda abierta al terminar."""

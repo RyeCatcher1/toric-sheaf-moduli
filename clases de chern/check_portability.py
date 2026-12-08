@@ -21,8 +21,10 @@ QUE COMPRUEBA.
   (a) que los 226 .py COMPILEN con el interprete que ejecuta esto -- correlo
       con el MAS VIEJO que tengas instalado, que es donde salen los fallos:
           py -3.11 check_portability.py
-  (b) que todo entry point (tiene __main__) con caracteres no-ASCII lleve el
-      guardia de UTF-8
+  (b) que todo SCRIPT (tiene __main__ o codigo ejecutable en su nivel
+      superior) con caracteres no-ASCII lleve el guardia de UTF-8, o sea un
+      reconfigure(... encoding=...) real -- reconfigure(line_buffering=True)
+      NO cuenta, porque no toca la codificacion
   (c) que ningun fichero use APIs que solo existan en 3.12+, que no se ven al
       compilar y solo revientan en ejecucion
 
@@ -30,16 +32,90 @@ QUE COMPRUEBA.
     python check_portability.py --list-unprotected
 """
 import argparse
+import ast
 import io
 import pathlib
+import re
 import sys
 
-# proteccion que se espera en los entry points (cualquiera de las dos formas)
-GUARD = ("reconfigure",)
+def _is_main_guard(n):
+    return (isinstance(n, ast.If) and isinstance(n.test, ast.Compare)
+            and "__name__" in ast.dump(n.test))
+
+
+def _runs(stmts, local):
+    """Codigo de nivel superior que IMPRIME o EJECUTA el programa: un bucle,
+    o una llamada suelta a print/write o a una funcion del propio modulo
+    (main() sin guardia).  NO cuentan las llamadas de configuracion como
+    sys.path.insert(...), que hacen las librerias."""
+    for s in stmts:
+        if isinstance(s, (ast.FunctionDef, ast.AsyncFunctionDef,
+                          ast.ClassDef)):
+            continue
+        if _is_main_guard(s):
+            return True
+        if isinstance(s, (ast.For, ast.While, ast.AsyncFor)):
+            return True
+        if isinstance(s, ast.Expr) and isinstance(s.value, ast.Call):
+            f = s.value.func
+            if isinstance(f, ast.Name) and (f.id in ("print", "pprint")
+                                            or f.id in local):
+                return True
+            if isinstance(f, ast.Attribute) and f.attr in ("write", "pprint"):
+                return True
+        if isinstance(s, (ast.If, ast.With, ast.Try)):
+            sub = list(getattr(s, "body", [])) + list(getattr(s, "orelse", []))
+            sub += list(getattr(s, "finalbody", []))
+            for h in getattr(s, "handlers", []):
+                sub += h.body
+            if _runs(sub, local):
+                return True
+    return False
+
+
+def is_script(src):
+    """Se EJECUTA directamente y escribe: tiene __main__, o un bucle, o una
+    llamada suelta a print/write o a una funcion propia en su nivel
+    superior.  Antes solo contaban los que tenian __main__, y los scripts
+    "planos" se escapaban.  Las llamadas de configuracion de las librerias
+    (sys.path.insert...) NO los convierten en script."""
+    try:
+        tree = ast.parse(src)
+    except SyntaxError:
+        return False
+    local = {s.name for s in tree.body
+             if isinstance(s, (ast.FunctionDef, ast.AsyncFunctionDef))}
+    return _runs(tree.body, local)
+
+
+def has_utf8_guard(src):
+    """Hay un reconfigure(... encoding=...) DE VERDAD.  Antes bastaba la
+    palabra "reconfigure", y reconfigure(line_buffering=True) -- que no toca
+    la codificacion -- pasaba por proteccion."""
+    try:
+        tree = ast.parse(src)
+    except SyntaxError:
+        return False
+    for n in ast.walk(tree):
+        if (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
+                and n.func.attr == "reconfigure"
+                and any(k.arg == "encoding" for k in n.keywords)):
+            return True
+    return False
 
 # APIs que solo existen en 3.12+: compilan en 3.11 y revientan al ejecutarse
 API_312 = ("itertools.batched", "typing.override", "@override",
            "TypeAliasType", "sys.monitoring", ".walk(")
+
+# Path.walk() es de 3.12, pero os.walk() y ast.walk() existen desde siempre:
+# el texto ".walk(" solo cuenta si NO va precedido de os / ast.
+_WALK_312 = re.compile(r"(?<!\bos)(?<!\bast)\.walk\(")
+
+
+def _uses(name, src):
+    if name == ".walk(":
+        return bool(_WALK_312.search(src))
+    return name in src
 
 
 SELF = pathlib.Path(__file__).resolve()
@@ -59,12 +135,11 @@ def scan(root="."):
             syntax.append((p, e.lineno, e.msg, (e.text or "").strip()))
             continue
         non_ascii = sorted({c for c in src if ord(c) > 126})
-        if (non_ascii and "__main__" in src
-                and not any(g in src for g in GUARD)):
+        if non_ascii and is_script(src) and not has_utf8_guard(src):
             unprotected.append((p, "".join(non_ascii[:8])))
         if not mine:
             for name in API_312:
-                if name in src:
+                if _uses(name, src):
                     api.append((p, name))
     return files, syntax, unprotected, api
 

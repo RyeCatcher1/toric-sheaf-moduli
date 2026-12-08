@@ -14,6 +14,14 @@ legitimo no poder mover H manteniendo el "vector de signos".
 
 CONCLUSION: hay 3 camaras (no 5 regiones), y las 3 se calcularon.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 sys.stdout.reconfigure(line_buffering=True)

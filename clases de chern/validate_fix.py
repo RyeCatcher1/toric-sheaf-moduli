@@ -5,6 +5,14 @@ validate_fix.py — Validate the check_line_inclusion fix against known results.
 2. F0 with c1=E, c2=1,2 — known palindromic results from session.
 3. The problematic surface with c2=3 — should now be palindromic.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

@@ -12,6 +12,14 @@ Presentation B (standard F1): rays (1,0),(0,1),(-1,1),(0,-1)
 First: identify the isomorphism. Both have K^2=8, one (-1)-curve.
 Then translate H and c1 between the two presentations.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

@@ -3,6 +3,14 @@ diag_dim2_bigbase.py — Por que no hay casos dim=2 en bases de 7..12 rayos?
 Diagnostico: que valores de c1^2 aparecen, y cuantos c1 dan c1^2 = 4c2-5.
 No calcula Betti, solo aritmetica: es instantaneo.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os
 from math import gcd

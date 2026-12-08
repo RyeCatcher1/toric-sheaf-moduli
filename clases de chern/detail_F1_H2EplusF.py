@@ -15,6 +15,14 @@ c1^2 = -1  =>  dim = 4*c2 - c1^2 - 3 = 4 + 1 - 3 = 2
 c2 = 1  =>  max_d = 0, o sea SOLO fibrados vectoriales (no hay capas de
 haces libres de torsion con singularidades).
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, time
 sys.stdout.reconfigure(line_buffering=True)

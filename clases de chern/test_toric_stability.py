@@ -1271,7 +1271,16 @@ def test_serialization_round_trip_tangent_P2():
 # ---------------------------------------------------------------------------
 
 from toric_stability import bundle_from_check_destabilizing_params
-from check_destabilizing import has_destabilizing_subbundle, compute_chern
+
+# check_destabilizing.py vive en una SUBCARPETA: sin anadirla a
+# sys.path esta importacion fallaba y pytest no podia ni recoger
+# el fichero, con lo que caia la suite entera.
+import os as _os  # noqa: E402
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, _os.path.join(
+    _os.path.dirname(_os.path.abspath(__file__)),
+    "primera iteracion de busqueda fv toricos estables"))
+from check_destabilizing import has_destabilizing_subbundle, compute_chern  # noqa: E402
 
 
 class TestCrossValidation:

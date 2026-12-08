@@ -15,6 +15,14 @@ Hipotesis a distinguir:
 Test: recalcular con max_delta creciente y ver si aparece el locus de n_i=0,
 y listar los pesos de Ext^1 de cada locus para inspeccionar la clasificacion.
 """
+# --- consola UTF-8 (cp1252 revienta con no-ASCII) ---
+try:
+    import sys as _sys
+    _sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    _sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
 
 import sys, os, io
 from math import gcd, atan2
