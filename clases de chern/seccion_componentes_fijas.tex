@@ -1,0 +1,231 @@
+% ======================================================================
+% seccion_componentes_fijas.tex
+%
+% Redaccion propuesta para cerrar el hueco del esquema: (a) que las
+% componentes conexas de M^T son espacios de poligonos, con b y los pesos
+% IDENTIFICADOS; (b) que son LISAS, y que eso sale de la hipotesis
+% gcd(r, c_1.H) = 1 del primer paso; (c) como se calculan sus Betti.
+%
+% Se respetan las macros del esquema (\CC \ZZ \PP \E \F \Pic \Ext \Q) y su
+% notacion (A_i, \delta_i, S, w_i, b).  Las \ref{} marcadas con  % <-- AJUSTAR
+% hay que apuntarlas a las etiquetas reales.
+%
+% OJO con la notacion: en el esquema actual aparecen \Delta_i y \delta_i para
+% la misma cosa ("gaps $\Delta_i\ge0$" en step:datos, pero $\delta_i$ en
+% step:chern y en $S=\{i:\delta_i\ge1\}$).  Abajo se usa \delta_i siempre.
+% ======================================================================
+
+
+% ----------------------------------------------------------------------
+% (A)  REEMPLAZO del final de \ref{step:datos}.
+%      Sustituye desde "General torsion-free sheaves..." hasta el final del
+%      item (la frase cortada "and the Betti numbers are those are
+%      described in").
+% ----------------------------------------------------------------------
+
+General torsion-free sheaves are described from reflexive ones through the
+sequence $0\to\E\to\E^{\vee\vee}\to\Q\to0$, which organises the moduli space
+into the strata
+\[
+  M_{X,H}(r,c_1,c_2)=\bigsqcup_{d\ge0}M_{X,H}(r,c_1,c_2,d),
+  \qquad
+  \E\in M_{X,H}(r,c_1,c_2,d)\iff c_2\bigl(\E^{\vee\vee}/\E\bigr)=d,
+\]
+together with the equivariant maps
+$M_{X,H}(r,c_1,c_2,d)\to M_{X,H}(r,c_1,c_2-d)$, $[\E]\mapsto[\E^{\vee\vee}]$.
+The reflexive case is therefore the essential one, and it is the one described
+by the data above.  The next step identifies the resulting fixed components.
+
+
+% ----------------------------------------------------------------------
+% (B)  NUEVO item, a insertar entre \ref{step:datos} y \ref{step:chern}
+%      (o justo despues de \ref{step:chern} si prefieres tener ya a mano la
+%      condicion de estabilidad; en ese caso borra la repeticion de w_i).
+% ----------------------------------------------------------------------
+
+\item\label{step:componentes}\textbf{The fixed components are polygon
+spaces.}
+Fix the discrete data $(A_i,\delta_i)_i$ and let $S=\{i:\delta_i\ge1\}$ be the
+set of \emph{active} rays, so that the remaining freedom is the configuration
+of lines $(p_i)_{i\in S}\in(\PP^1)^S$ modulo $\SL_2$.  A configuration
+determines the partition of $S$ into the fibres of $i\mapsto p_i$; we call its
+parts \emph{blocks}, write $b$ for their number and, for a block $B$,
+\[
+  w_B:=\sum_{i\in B}w_i=\sum_{i\in B}\delta_i\,(D_i\cdot H).
+\]
+The partition is not determined by $(c_1,c_2)$; what is true is the following,
+and it is what makes the enumeration finite and the components well defined.
+For a partition $\pi$ of $S$ put
+\[
+  m(\pi):=\sum_{\substack{i\sim j\\ i,j\ \text{in the same block}}}\delta_i\delta_j ,
+\]
+the sum being over pairs of rays spanning a cone.  By \ref{thm:chern-rango2},
+merging two rays which span a cone lowers $c_2(\E^{\vee\vee})$ by
+$\delta_i\delta_j$, whereas merging two rays which do \emph{not} span a cone
+leaves it unchanged; hence
+\[
+  c_2(\E)=\Bigl(P\cdot Q+\sum_{i\sim j}\delta_i\delta_j\Bigr)-m(\pi)+d ,
+\]
+where the bracket depends only on the discrete data.  So for fixed data the
+prescribed value of $c_2$ determines the single number $m(\pi)-d$, and nothing
+more: in general several partitions $\pi$ --- with several different values of
+$b$ --- occur for the same $(c_1,c_2)$, and each contributes a component of
+$M^T$.  The partitions obtained from a given one by further merging of
+\emph{non-adjacent} rays leave both $c_2$ and $d$ unchanged; these are not new
+components but the boundary strata of the one at hand, and the generic
+partition of a component is singled out by
+$\max(b-3,0)+n_{\mathrm{free}}=\dim$.  On that generic stratum the $b$ blocks
+sit at distinct points of $\PP^1$.
+
+Moreover the stability criterion of \ref{thm:estabilidad-git} reads
+$\sum_{i:p_i=\ell}w_i<\frac12\sum_{i\in S}w_i$ for every $\ell\in\PP^1$, i.e.
+\emph{every block is short} for the weights $w=(w_B)_B$ --- which is precisely
+the Hilbert--Mumford criterion for the linearisation $w$ of the diagonal
+$\SL_2$-action on $(\PP^1)^b$.  Hence:
+
+\begin{proposition}\label{prop:componente-poligono}
+Let $\pi$ be the generic partition of a connected component of $M^T$ and
+$b=|\pi|$.  Then that component is isomorphic to the weighted
+$\mathrm{GIT}$ quotient
+\[
+  F_w\;=\;(\PP^1)^b/\!\!/_{\,w}\,\SL_2,
+  \qquad w=(w_B)_{B},\quad w_B=\sum_{i\in B}\delta_i\,(D_i\cdot H),
+\]
+of complex dimension $b-3$; equivalently, to the polygon space of spatial
+polygons with side lengths $w_B$ modulo rotations.
+\end{proposition}
+
+\begin{remark}
+Three comments on the shape of $w$, since $b$ is \emph{not} the number of rays.
+First, inactive rays are absent, but they carry weight
+$\delta_i(D_i\cdot H)=0$ and so do not affect the total.  Second, active rays
+are merged, but the weight of a block is the \emph{sum} of the weights of its
+rays, so merging does not affect the total either.  Consequently
+\[
+  W:=\sum_{B}w_B=\sum_{i\in S}w_i=\sum_{i}\delta_i\,(D_i\cdot H),
+\tag{$\ast$}\label{eq:peso-total}
+\]
+a fact used in \ref{lem:lisura-poligono} below.  Third, $\SL_2$ acts on
+$\PP^1$ through $\mathrm{PGL}_2=\SL_2/\{\pm1\}$, so the quotient is unchanged
+if one prefers to write $\mathrm{PGL}_2$.
+\end{remark}
+
+\begin{remark}
+When the sheaves carry torsion in the sense of \ref{step:datos}, the component
+acquires a free factor and becomes
+$F_w\times(\PP^1)^{n_{\mathrm{free}}}$; this only multiplies the Poincar\'e
+polynomial by $(1+t^2)^{n_{\mathrm{free}}}$ and does not affect smoothness.
+The boundary of $F_w$, where two blocks collide, is of two kinds.  If the two
+blocks contain no pair of rays spanning a cone, then $c_2(\E^{\vee\vee})$ is
+unchanged and the limit stays in the same stratum
+$M_{X,H}(2,c_1,c_2,d)$: these are the coarser partitions discussed above.  If
+they do contain such a pair, $c_2(\E^{\vee\vee})$ drops by $\delta_i\delta_j$
+and the limit lies in a deeper stratum, the loss being compensated by
+singularities of the sheaf.  Both kinds are genuine points of $M$, which is
+what makes $F_w$ \emph{compact}, and the second is the reason why a component
+may fail to contain any locally free sheaf.
+\end{remark}
+
+
+% ----------------------------------------------------------------------
+% (C)  EL LEMA DE LISURA.  Es el que falta para poder usar la formula de
+%      Betti, y sale de la hipotesis gcd(r, c_1.H) = 1 de \ref{step:hipotesis}.
+% ----------------------------------------------------------------------
+
+The quotient $F_w$ is a smooth projective variety as soon as the weights are
+\emph{generic}, meaning that no subset $I$ satisfies $2\sum_{i\in I}w_i=W$; if
+such an $I$ exists there are strictly semistable configurations, $F_w$ is
+singular, and the Betti number formula below does not apply.  It is therefore
+essential that this never happens here, and it does not:
+
+\begin{lemma}\label{lem:lisura-poligono}
+Assume $\gcd(2,c_1\cdot H)=1$, as in \ref{step:hipotesis}.  Then
+$W\equiv c_1\cdot H\pmod 2$; in particular $W$ is odd, the weights $w$ are
+generic, and $F_w$ is a smooth projective variety of dimension $b-3$ on which
+$\SL_2$ acts with finite stabilisers.
+\end{lemma}
+
+\begin{proof}
+With $P=-\sum_iA_iD_i$ and $Q=-\sum_i(A_i+\delta_i)D_i$ as in
+\ref{step:chern} we have $c_1=P+Q=-\sum_i(2A_i+\delta_i)D_i$, hence
+\[
+  c_1\cdot H=-2\sum_iA_i\,(D_i\cdot H)-\sum_i\delta_i\,(D_i\cdot H)
+           =-2\sum_iA_i\,(D_i\cdot H)-W
+\]
+by \eqref{eq:peso-total}, so $W\equiv c_1\cdot H\pmod2$.  The hypothesis
+$\gcd(2,c_1\cdot H)=1$ says that $c_1\cdot H$ is odd, so $W$ is odd.  As the
+$w_B$ are integers, $2\sum_{i\in I}w_i=W$ is then impossible, so no subset is
+median: there are no strictly semistable points, the stable locus is the whole
+semistable locus and $F_w$ is a geometric quotient.  Finally a stable
+configuration occupies at least three distinct points of $\PP^1$ --- with only
+two blocks one of them would have weight $\ge W/2$ --- so its stabiliser in
+$\mathrm{PGL}_2$ fixes three points and is trivial; the quotient is therefore
+smooth of dimension $b-3$.
+\end{proof}
+
+\begin{remark}
+The numerical hypothesis of \ref{step:hipotesis}, introduced to make
+stability and semistability coincide for sheaves, thus has a second role: it
+makes stability and semistability coincide for the \emph{configurations} too.
+Note also that the argument uses only the total weight $W$, never the
+individual $w_B$, which is why it survives the merging of rays into blocks.
+If one allowed $c_1\cdot H$ even, singular components would genuinely occur.
+\end{remark}
+
+
+% ----------------------------------------------------------------------
+% (D)  LOS NUMEROS DE BETTI.  Reemplaza la frase cortada.
+% ----------------------------------------------------------------------
+
+By \ref{lem:lisura-poligono} the components are smooth projective varieties
+with generic weights, and for these the Betti numbers are known in closed form.
+They are of Tate type with vanishing odd cohomology, so the Poincar\'e
+polynomial is determined by counting points over finite fields, and the count
+is purely combinatorial in the weights:
+
+\begin{theorem}[\cite{klyachko1994spatial}]\label{thm:betti-poligono}% <-- AJUSTAR
+Let $w=(w_1,\dots,w_b)$ be generic and $W=\sum_Bw_B$.  Then
+$H^{\mathrm{odd}}(F_w)=0$ and, writing $q=t^2$,
+\[
+  P_q(F_w)\;=\;\frac1{q(q-1)}
+  \left((1+q)^{\,b-1}-\sum_{\substack{I\subseteq\{1,\dots,b\}\\ w_I\le W/2}}q^{|I|}\right),
+  \qquad w_I:=\sum_{i\in I}w_i .
+\]
+\end{theorem}
+
+\begin{remark}
+The shape of the formula is explained by the point count.  A configuration in
+$\PP^1(\FF_q)^b$ is unstable precisely when some $x\in\PP^1$ carries weight
+$\ge W/2$, and such an $x$ is \emph{unique}, since two of them would account
+for weight $\ge W$.  Summing over the $q+1$ choices of $x$, and describing the
+unstable configurations by the set $I$ of indices \emph{not} sent to $x$ --- so
+that $w_I\le W/2$ and the remaining $|I|$ points range over the $q$ points of
+$\PP^1\setminus\{x\}$ --- gives
+\[
+  \#\{\text{unstable}\}=(q+1)\sum_{w_I\le W/2}q^{|I|} .
+\]
+Since $\mathrm{PGL}_2$ acts freely on the stable locus
+(\ref{lem:lisura-poligono}) and $|\mathrm{PGL}_2(\FF_q)|=(q+1)q(q-1)$,
+dividing $(q+1)^b-\#\{\text{unstable}\}$ by it and cancelling one factor
+$q+1$ yields the stated expression.  This also explains the exponent $b-1$
+and the denominator $q(q-1)$ rather than $|\mathrm{PGL}_2(\FF_q)|$: both have
+had that factor $q+1$ removed.
+\end{remark}
+
+\begin{remark}
+Two degenerate cases are handled by the formula itself.  If some $w_B>W/2$ the
+polygon cannot close, every configuration is unstable, the two terms cancel and
+$P_q(F_w)=0$.  And since $W$ is odd by \ref{lem:lisura-poligono}, the
+distinction between $w_I\le W/2$ and $w_I<W/2$ is immaterial here.
+\end{remark}
+
+\begin{remark}
+For $b\le5$ one recovers familiar surfaces: $F_w$ is a point for $b=3$,
+$\PP^1$ for $b=4$, and for $b=5$ a del Pezzo surface of degree $5-L$, where
+$L$ is the number of pairs $\{i,j\}$ with $w_i+w_j>W/2$; in particular the
+equilateral pentagon gives $P_t=1+5t^2+t^4$.  For $b\ge6$ the space is
+\emph{not} $\overline M_{0,b}$ --- the latter is a blow-up of it, and the two
+agree for $b=5$ only by coincidence --- so the Poincar\'e polynomial genuinely
+depends on the chamber of $w$ and must be computed from
+\ref{thm:betti-poligono}.
+\end{remark}
