@@ -8,7 +8,7 @@ of $H$-stable torsion-free sheaves of rank 2 on a smooth projective toric
 surface $X$. When $c_1\cdot H$ is odd there are no strictly semistable
 sheaves, so $M$ is smooth and projective, and the torus $T=(\mathbb C^*)^2$ of
 $X$ acts on it. The code uses that action. It enumerates the $T$-fixed
-sheaves (Klyachko–Kool) and their tangent weights $\operatorname{Ext}^1(E,E)$.
+sheaves (Klyachko–Kool) and their tangent weights $\mathrm{Ext}^1(E,E)$.
 From those it computes, **for every chamber of the ample cone**:
 
 - the Betti numbers of $M$ (Białynicki-Birula decomposition),
@@ -55,7 +55,7 @@ flowchart LR
 |---|---|---|---|
 | 1. Surface | Picard group, intersection form, $K_X$, smoothness | `numerical_walls_v2.build_surface` | `toricSurface` |
 | 2. Walls and chambers | all numerical walls ($\xi\equiv c_1$ mod 2, $-\Delta\le\xi^2\le-1$), found exhaustively with a Hodge-index bound; one integral $H$ per chamber from an exact rational LP | `exact_chambers.exact_chambers` | `exactChambers` |
-| 3. Fixed points | $T$-fixed stable sheaves from Klyachko filtrations, with $T_{[E]}M=\operatorname{Ext}^1(E,E)$ as a multiset of characters | `gkm_kx.fixed_points_from_moduli` | not ported (reads the Python output) |
+| 3. Fixed points | $T$-fixed stable sheaves from Klyachko filtrations, with $T_{[E]}M=\mathrm{Ext}^1(E,E)$ as a multiset of characters | `gkm_kx.fixed_points_from_moduli` | not ported (reads the Python output) |
 | 4. Betti numbers | $P_t(M)=\sum_F t^{2n_+(F)}P_t(F)$ over connected fixed components; polygon spaces for positive-dimensional $F$ | `betti_bb.assemble` | `bbPoincare`, `assembleBB` |
 | 5. GKM and Fano | invariant curves, $K_M\cdot C$, $-K_M$ ample or nef, Fano index, $(-K_M)^n$ | `gkm_kx.analyze` | `buildEdges`, `fanoVerdict`, `fanoIndex`, `minusKTop` |
 | 6. Non-isolated fixed loci | degrees of the normal bundles of fixed curves, from $\xi$-independence of the localization sum | `normal_degrees.report` | `solveNormalDegrees` |
@@ -370,7 +370,7 @@ folder are scans, searches and one-off checks built on top of them.
 | `build_surface(rays)` | `numerical_walls_v2` | Intersection theory of $X$: `.rho`, `.Q`, `.D` (ray classes), `.K`, `.dot`, `.sq`, `.chi_O`, nef cone |
 | `enumerate_walls_fast(surf, r, c1, c2)` | `numerical_walls_v2` | Exhaustive numerical walls (Fincke–Pohst under the Hodge-index bound), checked against `bruteforce_stable` |
 | `exact_chambers(rays, c1, c2)` | `exact_chambers` | `(walls, [(signs, H)])`: one integral $H$ per chamber, from an exact phase-I simplex. No grid, so thin chambers are not missed |
-| `precompute_all_loci(rays, H, c1, c2, max_delta)` | `moduli_viewer_general` | The Klyachko–Kool enumeration of $T$-fixed stable sheaves, layer by torsion length $d$, with $\operatorname{Ext}^1$ weights |
+| `precompute_all_loci(rays, H, c1, c2, max_delta)` | `moduli_viewer_general` | The Klyachko–Kool enumeration of $T$-fixed stable sheaves, layer by torsion length $d$, with $\mathrm{Ext}^1$ weights |
 | `get_loci(...)` | `loci_cache` | The same, pickled to `_loci_cache/` and reused |
 | `fixed_points_from_moduli(rays, H, c1, c2, max_delta)` | `gkm_kx` | Fixed points of $M$ as `FixedPoint(name, weights)` |
 | `fixed_points_from_Pn(weights)` | `gkm_kx` | Fixed points of a linear torus action on $\mathbb P^n$ |
