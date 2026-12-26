@@ -41,13 +41,16 @@ condicion (3) se cumple vacuamente: el metodo no puede ni empezar.  Eso ocurre
 en toda superficie MINIMAL (P^2, F_0, F_a con a >= 2), que no tiene ninguna
 (-1)-curva.  Se reportan aparte, porque probablemente no es lo que se busca.
 
-LA VACUIDAD EN Y NO ES UN CERTIFICADO.  No existe cota demostrada para los
-Delta_i de la enumeracion de Klyachko (ver loci_cache.py), y el fallo es real:
+LA VACUIDAD EN Y ESTA DEMOSTRADA si Y tiene a lo sumo effective_bound.MAX_RAYS
+rayos: se enumera hasta la cota teorica de los Delta_i (effective_bound.py).
+Por encima se usa el criterio antiguo, que NO es un certificado, y el fallo es
+real:
 en un caso de 7 rayos max_delta = 5 y 6 dieron los MISMOS 9 loci -- lo que
 cualquier criterio de "ya no cambia" declara saturado -- y max_delta = 7
 destapo el decimo.  Asi que la vacuidad se reporta como "vacia hasta
-max_delta = N", con N explicito, validada con b_0 = 1 y P_t palindromico.  Es
-evidencia fuerte, NO una demostracion.
+max_delta = N", con N explicito, validada con b_0 = 1 y P_t palindromico: en
+ese caso es evidencia fuerte, NO una demostracion.  Cada camara lleva
+"demostrado": true/false en el JSON.
 
     python cmr_search.py --budget 28800            # 8 horas
     python cmr_search.py --max-rays 8 --require-minus-one
@@ -222,8 +225,19 @@ def empty_on_Y(rays_Y, c1Y, c2Y, md, md_max, budget):
         return dict(ok=False, n_chambers=len(ch),
                     why="%d camaras sin L con c_{1,Y}.L impar: Borel no "
                         "aplica ahi" % (len(ch) - len(Ls)))
+    from effective_bound import MAX_RAYS, ray_bounds
     per = []
     for L in Ls:
+        if len(rays_Y) <= MAX_RAYS:
+            box = ray_bounds(rays_Y, L, c1Y, c2Y)
+            loci, bet = loci_at(rays_Y, L, c1Y, c2Y, box)
+            if loci:
+                return dict(ok=False, n_chambers=len(Ls),
+                            why="NO vacia en L=%s (cota N=%d, %d loci)"
+                                % (L, max(box), len(loci)))
+            per.append(dict(L=list(L), md_vacio_hasta=max(box), agotado=False,
+                            demostrado=True))
+            continue
         cur = md
         while True:
             loci, bet = loci_at(rays_Y, L, c1Y, c2Y, cur)
@@ -235,9 +249,10 @@ def empty_on_Y(rays_Y, c1Y, c2Y, md, md_max, budget):
                 break
             cur += 1
         per.append(dict(L=list(L), md_vacio_hasta=cur,
-                        agotado=cur < md_max))
+                        agotado=cur < md_max, demostrado=False))
     return dict(ok=True, n_chambers=len(Ls), chambers=per,
-                md_max_usado=max(p["md_vacio_hasta"] for p in per))
+                md_max_usado=max(p["md_vacio_hasta"] for p in per),
+                demostrado=all(p["demostrado"] for p in per))
 
 
 def thm312(rays, c1, c2, budget):
@@ -465,12 +480,14 @@ def main():
               % (r["c1"], r["c2"], r["delta"], r["dimM"], r["cond3"]))
         for e in (r.get("etapa3") or []):
             print("      Y (contraer rayo %s): c1Y=%s c2Y=%s  vacia hasta "
-                  "md=%s en %s camaras"
+                  "md=%s en %s camaras (%s)"
                   % (e.get("ray"), e.get("c1Y"), e.get("c2Y"),
-                     e.get("md_max_usado"), e.get("n_chambers")))
+                     e.get("md_max_usado"), e.get("n_chambers"),
+                     "demostrado" if e.get("demostrado") else
+                     "SIN demostrar"))
     print("")
-    print("RECORDATORIO: la vacuidad en Y es 'vacia hasta max_delta = N', no")
-    print("un certificado: no hay cota demostrada para los Delta_i.")
+    print("RECORDATORIO: 'demostrado' = se alcanzo la cota teorica de los")
+    print("Delta_i (effective_bound.py); 'SIN demostrar' = solo hasta ese md.")
     print("-> %s" % CKPT)
     return 0
 

@@ -45,7 +45,8 @@ def _ext1_str(ext1):
     return " + ".join(parts)
 
 
-def report(rays, H, c1, c2, max_delta, json_path=None, verbose=True):
+def report(rays, H, c1, c2, max_delta, json_path=None, verbose=True,
+           mode=None, md_max=14):
     fan, D_in_basis, int_matrix = build_fan_from_rays(rays)
     e = len(rays)
     k = len(fan.pic_basis)
@@ -55,7 +56,12 @@ def report(rays, H, c1, c2, max_delta, json_path=None, verbose=True):
 
     HD = [iv(H, D_in_basis[i]) for i in range(e)]
 
-    d = get_loci(rays, H, c1, c2, max_delta, verbose=verbose)
+    if mode is None:
+        d = get_loci(rays, H, c1, c2, max_delta, verbose=verbose)
+    else:
+        from loci_cache import get_loci_mode
+        d = get_loci_mode(rays, H, c1, c2, mode, max_delta, md_max, verbose)
+        max_delta = d["max_delta_used"]
     layers, code_betti, exp_dim, total = (d["layers"], d["betti"],
                                           d["exp_dim"], d["total"])
 
@@ -64,6 +70,9 @@ def report(rays, H, c1, c2, max_delta, json_path=None, verbose=True):
     lines.append(f"  H={H}  c1={c1}  c2={c2}   H.D_i = {HD}")
     lines.append(f"  c1^2 = {iv(c1, c1)}   exp dim M = {exp_dim}   "
                  f"max_delta = {max_delta}   total loci = {total}")
+    if "stop" in d:
+        from effective_bound import stop_line
+        lines.append("  " + stop_line(d["stop"]))
     lines.append("")
 
     records = []
@@ -146,7 +155,8 @@ if __name__ == "__main__":
     ap.add_argument("--H", required=True)
     ap.add_argument("--c1", required=True)
     ap.add_argument("--c2", type=int, required=True)
-    ap.add_argument("--max-delta", type=int, default=4)
+    from effective_bound import add_mode_args, resolve_mode
+    add_mode_args(ap)
     ap.add_argument("--json")
     argv = sys.argv[1:]
     fx, i = [], 0
@@ -161,4 +171,5 @@ if __name__ == "__main__":
     rays = [(int(x), int(y)) for x, y in re.findall(r"\((-?\d+),\s*(-?\d+)\)", a.rays)]
     H = [int(x) for x in a.H.split(",")]
     c1 = [int(x) for x in a.c1.split(",")]
-    report(rays, H, c1, a.c2, a.max_delta, json_path=a.json)
+    mode, md = resolve_mode(a)
+    report(rays, H, c1, a.c2, md, mode=mode, md_max=a.md_max, json_path=a.json)

@@ -15,8 +15,8 @@ si el invariante sale != 80, o si e = 6, ese caso se marca y se re-examina
 entero (todas las camaras, md mas alto).  Eso evita el coste de
 exact_chambers, que a 7 rayos es el 75% del total.
 
-CUIDADO CON max_delta.  No hay cota demostrada para los Delta_i (ver
-loci_cache.py).  Truncar da MENOS loci, o sea e mas chico -- y P(T_P2) necesita
+CUIDADO CON max_delta.  Este script no usa la cota demostrada de
+effective_bound.py (es anterior a ella).  Truncar da MENOS loci, o sea e mas chico -- y P(T_P2) necesita
 e = 6, por debajo del 8 habitual.  O sea un md bajo FABRICA falsos positivos.
 Por eso todo lo marcado se re-verifica subiendo md hasta que el conteo deje de
 moverse, y el md usado queda en el JSON.

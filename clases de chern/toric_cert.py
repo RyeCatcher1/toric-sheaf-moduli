@@ -10,7 +10,7 @@ CERTIFICADO (ver justificacion):
   Los rayos del cono en ese punto son las COLUMNAS de W^{-1}, W = [w1; w2].
 """
 
-import sys, os, io
+import sys, os, io, contextlib
 from math import gcd, atan2
 from fractions import Fraction
 from itertools import product as iterproduct
@@ -486,12 +486,22 @@ def predicted_boundary(f, HD):
     return out
 
 
-def run_case(rays, H, c1, c2, md_min=3, md_max=6):
+def run_case(rays, H, c1, c2, md_min=3, md_max=6, mode=None):
     """Calcula Betti subiendo max_delta hasta que P_t sea palindromico con b0>=1.
-    Devuelve dict con betti, loci, certificado y convergencia."""
-    layers = betti = None
+    Devuelve dict con betti, loci, certificado y convergencia.
+
+    mode=None es ese criterio original (un vacio se acepta con md_min).  Con
+    mode="bound" | "converge" | "fixed" decide loci_cache.get_loci_mode y el
+    resultado lleva out["stop"] (effective_bound.stop_line)."""
+    layers = betti = stop = None
     conv, mdu = False, None
-    for md in range(md_min, md_max + 1):
+    if mode is not None:
+        from loci_cache import get_loci_mode
+        with contextlib.redirect_stdout(io.StringIO()):
+            dat = get_loci_mode(rays, H, c1, c2, mode, md_min, md_max)
+        layers, betti, stop = dat['layers'], dat['betti'], dat['stop']
+        conv, mdu = dat['saturated'], dat['meta']['max_delta']
+    for md in range(md_min, md_max + 1) if mode is None else ():
         old = sys.stdout
         sys.stdout = io.StringIO()
         try:
@@ -526,6 +536,8 @@ def run_case(rays, H, c1, c2, md_min=3, md_max=6):
                     for en, role in zip(loci, comp['roles'])]}
     # claves NUEVAS (aditivas: no se toca ninguna de las de arriba)
     out.update({k: v for k, v in comp.items() if k != 'roles'})
+    if stop is not None:
+        out['stop'] = stop
     return out
 
 

@@ -362,9 +362,10 @@ def main():
     parser.add_argument("--c1", required=True,
                         help="c1 en base Pic, e.g. '1,1' o '0,0,-1'")
     parser.add_argument("--c2", type=int, required=True)
-    parser.add_argument("--max_delta", type=int, default=4)
-    parser.add_argument("--md_min", type=int, default=3)
-    parser.add_argument("--md_max", type=int, default=5)
+    from effective_bound import add_mode_args, resolve_mode, stop_line
+    add_mode_args(parser)
+    parser.add_argument("--md_min", type=int, default=None,
+                        help="converge: valor inicial (igual que --max-delta)")
     parser.add_argument("--outdir", default="plots")
     parser.add_argument("--name", default=None, help="Nombre para archivos de salida")
     parser.add_argument("--fingerprints", action="store_true",
@@ -390,6 +391,9 @@ def main():
         else:
             _fixed.append(_argv[_i]); _i += 1
     args = parser.parse_args(_fixed)
+    if args.max_delta is None:
+        args.max_delta = args.md_min
+    mode, args.max_delta = resolve_mode(args, legacy="converge")
 
     from presets import parse_rays
     rays = parse_rays(args.rays)      # acepta "(1,0),(0,1)" y "1,0;0,1"
@@ -458,7 +462,7 @@ def main():
     print("="*70)
     chambers_data = []
     for sig, H in sorted(chambers.items(), key=lambda kv: sum(kv[1])):
-        res = run_case(rays, H, c1, c2, args.md_min, args.md_max)
+        res = run_case(rays, H, c1, c2, args.max_delta, args.md_max, mode)
         if res is None:
             continue
         entry = {
@@ -471,6 +475,7 @@ def main():
             'chi': res['chi'],
             'pal': res['pal'],
             'converged': res['converged'],
+            'stop': res['stop'],
             'n_loci': res['n_loci'],
             'bundles': res['loci'],
             # estructura de COMPONENTES conexas (no de estratos)
@@ -485,6 +490,7 @@ def main():
         print(f"    H={H}, H·D_i={entry['H_dot_Di']}, c1·H={entry['c1_dot_H']}")
         print(f"    P_t = {res['P_t']}, χ={res['chi']}, pal={res['pal']}, "
               f"conv={res['converged']}")
+        print(f"    {stop_line(res['stop'])}")
         # La enumeracion da ESTRATOS, no componentes conexas del locus fijo.
         # El generico de una componente se detecta por la igualdad
         #     max(b-3, 0) + n_free == n_0   ( = dim F_alpha )

@@ -30,6 +30,8 @@ import threading
 from math import gcd
 from fractions import Fraction
 from itertools import product as iterproduct, combinations
+from effective_bound import stop_line
+from mode_selector import ModeSelector
 
 
 class SearchModuliGUI:
@@ -103,9 +105,9 @@ class SearchModuliGUI:
         row += 1
 
         # max_delta
-        tk.Label(crit_frame, text="max_delta:").grid(row=row, column=0, sticky="w", padx=5, pady=3)
-        self.maxd_var = tk.StringVar(value="3")
-        tk.Entry(crit_frame, textvariable=self.maxd_var, width=8).grid(row=row, column=1, sticky="w", padx=5)
+        tk.Label(crit_frame, text="Parar la búsqueda en:").grid(row=row, column=0, sticky="w", padx=5, pady=3)
+        self.mode_sel = ModeSelector(crit_frame, max_delta=3)
+        self.mode_sel.grid(row=row, column=1, columnspan=3, sticky="w", padx=5)
         row += 1
 
         # c2 range
@@ -215,14 +217,15 @@ class SearchModuliGUI:
         min_pts_str = self.min_pts_var.get().strip()
         min_pts = int(min_pts_str) if min_pts_str else 0
         target_betti = self.betti_var.get().strip()
-        maxd = int(self.maxd_var.get())
+        mode, maxd = self.mode_sel.get()
+        mode_args = self.mode_sel.cli_args()
         c2_min = int(self.c2_min_var.get())
         c2_max = int(self.c2_max_var.get())
 
         surfaces = self._get_surfaces()
         self._append(f"Buscando: dim={target_dim}, min_cámaras={min_chambers}, "
                      f"min_pts={min_pts or 'any'}, P_t={target_betti or 'any'}")
-        self._append(f"Superficies: {[s[0] for s in surfaces]}, max_delta={maxd}, c₂∈[{c2_min},{c2_max}]")
+        self._append(f"Superficies: {[s[0] for s in surfaces]}, modo={mode}, c₂∈[{c2_min},{c2_max}]")
         self._append("=" * 70)
         self._append("")
 
@@ -287,7 +290,7 @@ class SearchModuliGUI:
                 for sv, H in chambers.items():
                     if not self._running:
                         break
-                    res = run_case(rays, H, c1, c2, 3, min(maxd + 1, 5))
+                    res = run_case(rays, H, c1, c2, maxd, 14, mode)
                     if res:
                         every.append({'H': H, 'res': res})
                     if res and res['n_loci'] > 0:
@@ -299,6 +302,7 @@ class SearchModuliGUI:
                         self._append(f"     H={c['H']}  "
                                      f"{c['res']['n_loci']} pts  "
                                      f"P_t = {c['res']['P_t'] or 'vacío'}")
+                        self._append(f"        {stop_line(c['res']['stop'])}")
 
                 if len(nonempty) < min_chambers:
                     continue
@@ -320,6 +324,7 @@ class SearchModuliGUI:
                 for r in nonempty:
                     self._append(f"  Cámara H={r['H']}: P_t={r['res']['P_t']}, "
                                  f"χ={r['res']['chi']}, #pts={r['res']['n_loci']}")
+                    self._append(f"    {stop_line(r['res']['stop'])}")
                     # Show bundle detail
                     for bi, b in enumerate(r['res']['loci']):
                         import re
@@ -339,12 +344,13 @@ class SearchModuliGUI:
                     'surface': surf_name, 'rays': [list(r) for r in rays],
                     'c1': c1, 'c2': c2, 'n_nonempty': len(nonempty),
                     'chambers': [{'H': r['H'], 'P_t': r['res']['P_t'],
-                                  'chi': r['res']['chi'], 'n_loci': r['res']['n_loci']}
+                                  'chi': r['res']['chi'], 'n_loci': r['res']['n_loci'],
+                                  'stop': r['res']['stop']}
                                  for r in nonempty]
                 })
 
                 # Generate detailed output
-                self._generate_detail(surf_name, rays, c1, c2, maxd, want_gkm)
+                self._generate_detail(surf_name, rays, c1, c2, mode_args, want_gkm)
 
         self._append("")
         self._append("=" * 70)
@@ -357,7 +363,7 @@ class SearchModuliGUI:
             self._append(f"Abriendo {len(paths)} imagen(es) de esta búsqueda...")
             self.root.after(0, lambda: ResultViewer(self.root, paths))
 
-    def _generate_detail(self, surf_name, rays, c1, c2, maxd,
+    def _generate_detail(self, surf_name, rays, c1, c2, mode_args,
                          want_gkm=False):
         """Run chambers_general.py and plot_chambers_detail.py for a result."""
         here = os.path.dirname(os.path.abspath(__file__))
@@ -374,7 +380,7 @@ class SearchModuliGUI:
             result = subprocess.run(
                 [sys.executable, "chambers_general.py",
                  f"--rays={rays_str}", f"--c1={c1_str}", "--c2", str(c2),
-                 "--max_delta", str(maxd), f"--name={name}"],
+                 *mode_args, f"--name={name}"],
                 capture_output=True, text=True, timeout=300, cwd=here)
 
             if os.path.exists(json_path):
@@ -397,7 +403,7 @@ class SearchModuliGUI:
                 r2 = subprocess.run(
                     [sys.executable, "chamber_gkm_report.py",
                      f"--rays={rays_str}", f"--c1={c1_str}", "--c2", str(c2),
-                     "--max-delta", str(maxd),
+                     *mode_args,
                      "--png", rep_png, "--json", rep_json],
                     capture_output=True, text=True, timeout=900, cwd=here)
                 if os.path.exists(rep_png):

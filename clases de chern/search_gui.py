@@ -28,6 +28,8 @@ import os
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+from mode_selector import ModeSelector
+
 
 class SearchGUI:
     def __init__(self):
@@ -71,9 +73,9 @@ class SearchGUI:
         self.max_c2_var = tk.StringVar(value="10")
         ttk.Entry(input_frame, textvariable=self.max_c2_var, width=5).grid(row=row, column=1, sticky='w')
 
-        ttk.Label(input_frame, text="max Δ:").grid(row=row, column=2, sticky='e', padx=(20, 0))
-        self.max_delta_var = tk.StringVar(value="10")
-        ttk.Entry(input_frame, textvariable=self.max_delta_var, width=5).grid(row=row, column=3, sticky='w')
+        ttk.Label(input_frame, text="Stop search at:").grid(row=row, column=2, sticky='e', padx=(20, 0))
+        self.mode_sel = ModeSelector(input_frame, lang="en")
+        self.mode_sel.grid(row=row, column=3, columnspan=3, sticky='w')
         row += 1
 
         # Info display
@@ -166,7 +168,7 @@ class SearchGUI:
         try:
             a, alpha, beta, f3, f4 = self._get_params()
             max_c2 = int(self.max_c2_var.get())
-            max_delta = int(self.max_delta_var.get())
+            mode, max_delta = self.mode_sel.get()
         except ValueError:
             return
 
@@ -185,6 +187,7 @@ class SearchGUI:
         self.results_text.config(state='disabled')
 
         def do_search():
+            nonlocal max_delta
             import time
             from search_kool_Fa import search_stable_Fa
 
@@ -197,6 +200,20 @@ class SearchGUI:
             results = []
             by_c2 = {}
 
+            # Todos los c2 <= max_c2 a la vez: la cota se toma en c2 = max_c2,
+            # que tiene el discriminante mayor.  H = alpha E + beta F con
+            # E = D3, F = D4 - a D3.
+            from effective_bound import ray_bounds, stop_info, stop_line
+            fan_rays = [(1, 0), (0, 1), (-1, a), (0, -1)]
+            H_pic, c1_pic = [alpha - a * beta, beta], [f3, f4]
+            box = ray_bounds(fan_rays, H_pic, c1_pic, max_c2)
+            N_bound = max(box)
+            md_top = 14                         # tope del modo convergencia
+            if mode == "bound":
+                max_delta = N_bound
+            elif mode == "converge":
+                md_top = max(max_delta, min(md_top, N_bound))
+
             # Run search with progress callbacks
             from search_kool_Fa import (compute_c1_c2_kool_Fa, is_stable_kool,
                                         generate_patterns_4rays, get_effective_patterns,
@@ -207,48 +224,67 @@ class SearchGUI:
             patterns = generate_patterns_4rays()
 
             total_checked = 0
-            for d1 in range(0, max_delta + 1):
-                t_d1 = time.time()
-                found_this = 0
-                for d2 in range(0, max_delta + 1):
-                    for d3 in range(0, max_delta + 1):
-                        for d4 in range(0, max_delta + 1):
-                            if d1 + d2 + d3 + d4 == 0:
-                                continue
-                            num_A4 = -(c1_F + d2 + d4)
-                            if num_A4 % 2 != 0:
-                                continue
-                            A4 = num_A4 // 2
-                            num_A3 = -c1_E - d1 - d3 + a * (c1_F + d2)
-                            if num_A3 % 2 != 0:
-                                continue
-                            A3 = num_A3 // 2
 
-                            deltas_tuple = (d1, d2, d3, d4)
-                            A_tuple = (0, 0, A3, A4)
-                            active = [i for i in range(4) if deltas_tuple[i] > 0]
-                            eff_pats = get_effective_patterns(active, patterns)
-
-                            for pat in eff_pats:
-                                total_checked += 1
-                                if not is_stable_kool(deltas_tuple, pat, h_weights):
+            def sweep(lo, hi):
+                """Añade los fibrados con lo < max(Delta) <= hi; devuelve
+                cuántos nuevos tienen c2 <= max_c2."""
+                nonlocal total_checked
+                before = len(results)
+                for d1 in range(0, min(hi, box[0]) + 1):
+                    t_d1 = time.time()
+                    found_this = 0
+                    for d2 in range(0, min(hi, box[1]) + 1):
+                        for d3 in range(0, min(hi, box[2]) + 1):
+                            for d4 in range(0, min(hi, box[3]) + 1):
+                                if max(d1, d2, d3, d4) <= lo:
                                     continue
-                                ce, cf, c2v = compute_c1_c2_kool_Fa(
-                                    a, A_tuple, deltas_tuple, pat)
-                                if int(ce) != c1_E or int(cf) != c1_F:
+                                num_A4 = -(c1_F + d2 + d4)
+                                if num_A4 % 2 != 0:
                                     continue
-                                c2_int = int(c2v)
-                                r = {'A': A_tuple, 'deltas': deltas_tuple,
-                                     'pattern': str(pat), 'c2': c2_int}
-                                results.append(r)
-                                by_c2.setdefault(c2_int, []).append(r)
-                                found_this += 1
+                                A4 = num_A4 // 2
+                                num_A3 = -c1_E - d1 - d3 + a * (c1_F + d2)
+                                if num_A3 % 2 != 0:
+                                    continue
+                                A3 = num_A3 // 2
 
-                elapsed = time.time() - t0
-                msg = (f"  d1={d1:2d}/{max_delta} | {elapsed:5.1f}s | "
-                       f"checked={total_checked:,} | found={len(results)} | "
-                       f"+{found_this}\n")
-                update_progress(msg)
+                                deltas_tuple = (d1, d2, d3, d4)
+                                A_tuple = (0, 0, A3, A4)
+                                active = [i for i in range(4) if deltas_tuple[i] > 0]
+                                eff_pats = get_effective_patterns(active, patterns)
+
+                                for pat in eff_pats:
+                                    total_checked += 1
+                                    if not is_stable_kool(deltas_tuple, pat, h_weights):
+                                        continue
+                                    ce, cf, c2v = compute_c1_c2_kool_Fa(
+                                        a, A_tuple, deltas_tuple, pat)
+                                    if int(ce) != c1_E or int(cf) != c1_F:
+                                        continue
+                                    c2_int = int(c2v)
+                                    r = {'A': A_tuple, 'deltas': deltas_tuple,
+                                         'pattern': str(pat), 'c2': c2_int}
+                                    results.append(r)
+                                    by_c2.setdefault(c2_int, []).append(r)
+                                    found_this += 1
+
+                    elapsed = time.time() - t0
+                    msg = (f"  d1={d1:2d}/{hi} | {elapsed:5.1f}s | "
+                           f"checked={total_checked:,} | found={len(results)} | "
+                           f"+{found_this}\n")
+                    update_progress(msg)
+                return sum(1 for r in results[before:] if r['c2'] <= max_c2)
+
+            sweep(0, max_delta)
+            converged = None
+            if mode == "converge":
+                converged = False
+                while max_delta < md_top:
+                    if sweep(max_delta, max_delta + 1) == 0:
+                        converged = True
+                        break
+                    max_delta += 1
+            stop = stop_info(fan_rays, H_pic, c1_pic, max_c2, max_delta, mode,
+                             converged)
 
             # Classify
             def classify(r):
@@ -272,6 +308,7 @@ class SearchGUI:
             lines.append(f"F_{a}, rank 2, c1 = {c1_E}E + {c1_F}F, H = {alpha}E + {beta}F")
             lines.append(f"max_delta = {max_delta}, total found = {len(results)}, "
                          f"time = {time.time()-t0:.1f}s")
+            lines.append(f"{stop_line(stop, 'en')}   (all rows c2 <= {max_c2})")
             lines.append(f"{'='*75}")
             lines.append("")
             lines.append(f"  c2 | total | 4act_dist | 4act_pair | 3act_dist | max_Δ | euler char")

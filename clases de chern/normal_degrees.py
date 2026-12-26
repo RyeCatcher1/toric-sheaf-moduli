@@ -340,7 +340,16 @@ def _gauss(A, b, n):
 
 
 # ------------------------------------------------------------------- informe
-def report(rays, H, c1, c2, max_delta=4, quiet=False, check_sat=True):
+def report(rays, H, c1, c2, max_delta=4, quiet=False, check_sat=True,
+           mode=None, md_max=14):
+    """mode=None: max_delta fijo, comprobado contra max_delta + 1.  Si no,
+    decide loci_cache.get_loci_mode (ver effective_bound.py)."""
+    stop = None
+    if mode is not None:
+        from loci_cache import get_loci_mode
+        with redirect_stdout(io.StringIO()):
+            d = get_loci_mode(rays, H, c1, c2, mode, max_delta, md_max)
+        stop, max_delta, check_sat = d["stop"], d["meta"]["max_delta"], False
     comps, dim, skipped = components_of(rays, H, c1, c2, max_delta)
     pts = [c for c in comps if c.n_zero == 0]
     crv = [c for c in comps if c.n_zero > 0]
@@ -352,6 +361,13 @@ def report(rays, H, c1, c2, max_delta=4, quiet=False, check_sat=True):
     # suma de localizacion deja de ser independiente de xi y el solver ajusta
     # numeros sin sentido.  Mas vale detectarlo aqui que creerse el resultado.
     saturated = None
+    if stop is not None:
+        from effective_bound import stop_line
+        saturated = d["saturated"]
+        p("  " + stop_line(stop))
+        if not comps:
+            return dict(status="M vacio", dim=dim, saturated=saturated,
+                        stop=stop, max_delta=max_delta)
     if check_sat:
         c2_, _d2, s2 = components_of(rays, H, c1, c2, max_delta + 1)
         saturated = (len(c2_) == len(comps) and s2 == skipped)
@@ -367,11 +383,13 @@ def report(rays, H, c1, c2, max_delta=4, quiet=False, check_sat=True):
         res = solve_degrees(comps, dim)
     except NotImplementedError as exc:
         p(f"\nno aplicable: {exc}")
-        return dict(status=f"dim F > 1: {exc}", dim=dim)
+        return dict(status=f"dim F > 1: {exc}", dim=dim, stop=stop,
+                    max_delta=max_delta)
     res["dim"] = dim
     res["n_points"] = len(pts)
     res["n_curves"] = len(crv)
     res["saturated"] = saturated
+    res["stop"], res["max_delta"] = stop, max_delta
     p(f"\nincognitas d_chi: {res.get('n_unknowns', 0)}   "
       f"rango del sistema: {res.get('rank')}   -> {res['status']}")
     if res.get("degrees") and res.get("integral") is False:
@@ -546,7 +564,8 @@ if __name__ == "__main__":
     ap.add_argument("--c1")
     ap.add_argument("--c2", type=int)
     ap.add_argument("--H")
-    ap.add_argument("--max-delta", type=int, default=4)
+    from effective_bound import add_mode_args, resolve_mode
+    add_mode_args(ap)
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--validate", action="store_true",
                     help="resuelve SIN usar c_1c_2=24 y luego lo predice")
@@ -573,7 +592,14 @@ if __name__ == "__main__":
             _w, ch = exact_chambers(rays, c1, a.c2)
         H = next(h for _s, h in ch if h is not None)
         print(f"(H exacto de la primera camara: {H})")
-    report(rays, H, c1, a.c2, a.max_delta)
+    mode, md = resolve_mode(a)
+    if mode == "fixed":                     # incluye la comprobacion con md + 1
+        report(rays, H, c1, a.c2, md)
+        from effective_bound import stop_info, stop_line
+        print(stop_line(stop_info(rays, H, c1, a.c2, md)))
+    else:
+        r = report(rays, H, c1, a.c2, md, mode=mode, md_max=a.md_max)
+        md = r["max_delta"]
     if a.validate:
         print("\nVALIDACION (sin usar c_1 c_2 = 24 en el ajuste):")
-        validate(rays, H, c1, a.c2, a.max_delta)
+        validate(rays, H, c1, a.c2, md)

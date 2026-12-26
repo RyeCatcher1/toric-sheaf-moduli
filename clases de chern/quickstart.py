@@ -26,6 +26,7 @@ sys.path.insert(0, HERE)
 from numerical_walls_v2 import build_surface      # step 1
 from exact_chambers import exact_chambers          # step 3
 import gkm_kx                                      # steps 4-6
+from effective_bound import stop_line              # step 4
 
 
 def quiet(fn, *args, **kwargs):
@@ -47,7 +48,6 @@ rays = [(1, 0), (0, 1), (-1, 1), (0, -1), (1, -1)]
 c1 = [1, 1, 0]
 c2 = 2
 H = [1, 3, 1]
-MAX_DELTA = 4      # search bound for the fixed-point enumeration (step 4)
 
 # ---------------------------------------------------------------------------
 print("1. The surface")
@@ -75,13 +75,11 @@ for signs, Hc in chambers:
 
 # ---------------------------------------------------------------------------
 print("\n4. Torus-fixed points and their tangent weights Ext^1(E,E)")
-fps, extra = quiet(gkm_kx.fixed_points_from_moduli, rays, H, c1, c2, MAX_DELTA)
+fps, extra = quiet(gkm_kx.fixed_points_from_moduli, rays, H, c1, c2,
+                   mode="bound")
 for fp in fps:
     print(f"   {fp.name}: {fp.weights}")
-more, _ = quiet(gkm_kx.fixed_points_from_moduli, rays, H, c1, c2, MAX_DELTA + 1)
-print(f"   saturation check: max_delta {MAX_DELTA} -> {len(fps)} points, "
-      f"{MAX_DELTA + 1} -> {len(more)} points "
-      f"({'OK' if len(more) == len(fps) else 'NOT saturated: raise MAX_DELTA'})")
+print("   " + stop_line(extra["stop"], "en"))
 
 # ---------------------------------------------------------------------------
 res = gkm_kx.analyze(fps, log=lambda *a: None)

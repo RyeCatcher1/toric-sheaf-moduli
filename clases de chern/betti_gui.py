@@ -25,6 +25,8 @@ import io
 import re
 import time
 
+from mode_selector import ModeSelector
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 # --- Surface presets ---
@@ -119,9 +121,9 @@ class BettiGUI:
         self.c2_var = tk.StringVar(value="1")
         ttk.Entry(input_frame, textvariable=self.c2_var, width=5).grid(row=row, column=1, sticky='w')
 
-        ttk.Label(input_frame, text="max Δ:").grid(row=row, column=2, sticky='e', padx=(20, 5))
-        self.max_delta_var = tk.StringVar(value="10")
-        ttk.Entry(input_frame, textvariable=self.max_delta_var, width=5).grid(row=row, column=3, sticky='w')
+        ttk.Label(input_frame, text="Stop search at:").grid(row=row, column=2, sticky='e', padx=(20, 5))
+        self.mode_sel = ModeSelector(input_frame, lang="en")
+        self.mode_sel.grid(row=row, column=3, columnspan=3, sticky='w')
         row += 1
 
         # Info line
@@ -244,7 +246,7 @@ class BettiGUI:
             H = self._parse_vec(self.H_var)
             c1 = self._parse_vec(self.c1_var)
             c2 = int(self.c2_var.get())
-            max_delta = int(self.max_delta_var.get())
+            mode, max_delta = self.mode_sel.get()
         except (ValueError, IndexError) as e:
             messagebox.showerror("Error", f"Invalid input: {e}")
             return
@@ -261,7 +263,7 @@ class BettiGUI:
         self._append(f"Computing Betti numbers...\n")
         self._append(f"  Surface: {e} rays, Pic rank {k}\n")
         self._append(f"  Rays: {rays}\n")
-        self._append(f"  H = {H}, c₁ = {c1}, c₂ = {c2}, max_Δ = {max_delta}\n\n")
+        self._append(f"  H = {H}, c₁ = {c1}, c₂ = {c2}, search mode: {mode}\n\n")
 
         def do_compute():
             # Redirect stdout to capture betti_general output
@@ -271,7 +273,8 @@ class BettiGUI:
             try:
                 from betti_general import compute_betti
                 t0 = time.time()
-                betti = compute_betti(rays, H, c1, c2, max_delta)
+                betti = compute_betti(rays, H, c1, c2, max_delta,
+                                      mode=mode, lang="en")
                 elapsed = time.time() - t0
 
                 output = captured.getvalue()

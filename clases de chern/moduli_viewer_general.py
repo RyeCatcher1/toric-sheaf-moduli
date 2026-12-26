@@ -60,7 +60,8 @@ def _load_tk():
 class GeneralModuliViewer:
     """Tkinter viewer for fixed loci on any toric surface."""
 
-    def __init__(self, rays, H, c1, c2, layers, betti, exp_dim, total_loci):
+    def __init__(self, rays, H, c1, c2, layers, betti, exp_dim, total_loci,
+                 stop=None):
         _load_tk()
         self.rays = rays
         self.H = H
@@ -70,6 +71,7 @@ class GeneralModuliViewer:
         self.betti = betti
         self.exp_dim = exp_dim
         self.total_loci = total_loci
+        self.stop = stop            # por que se detuvo la busqueda
         self.e = len(rays)
         self.nc = self.e  # number of cones = number of rays for complete fan
 
@@ -127,6 +129,9 @@ class GeneralModuliViewer:
         bottom.pack(fill='x', padx=10, pady=5)
 
         betti_text = self._format_betti()
+        if self.stop is not None:
+            from effective_bound import stop_line
+            betti_text += "\n" + stop_line(self.stop, "en")
         tk.Label(bottom, text=betti_text, font=("Consolas", 9),
                  bg='#e8e8e8', justify='left').pack(padx=5, pady=3)
 
@@ -347,7 +352,7 @@ class GeneralModuliViewer:
         self.root.mainloop()
 
 
-def _compute_with_splash(rays, H, c1, c2, max_delta):
+def _compute_with_splash(rays, H, c1, c2, max_delta, mode="fixed", md_max=14):
     """Calcula los loci ensenando una ventanita de "calculando...".
 
     Sin ella, con superficies grandes (dP5: ~30 s) no aparecia NADA en
@@ -362,8 +367,10 @@ def _compute_with_splash(rays, H, c1, c2, max_delta):
 
     def work():
         try:
-            box["res"] = precompute_all_loci(rays, H, c1, c2,
-                                             max_delta=max_delta)
+            from loci_cache import get_loci_mode
+            d = get_loci_mode(rays, H, c1, c2, mode, max_delta, md_max)
+            box["res"] = (d["layers"], d["betti"], d["exp_dim"], d["total"],
+                          d["stop"])
         except BaseException as e:              # se relanza abajo
             box["err"] = e
 
@@ -438,8 +445,10 @@ def main():
     parser.add_argument("--H", help="Ample class in Pic basis, comma-separated")
     parser.add_argument("--c1", help='c1 in Pic basis, comma-separated')
     parser.add_argument("--c2", type=int, help="Target c2")
-    parser.add_argument("--max-delta", type=int, default=10)
+    from effective_bound import add_mode_args, resolve_mode, stop_line
+    add_mode_args(parser)
     args = parser.parse_args(fixed_argv)
+    mode, md = resolve_mode(args)
 
     if args.preset:
         p = PRESETS[args.preset]
@@ -459,18 +468,20 @@ def main():
     print(f"Surface: {len(rays)} rays")
     print(f"  Rays: {rays}")
     print(f"  H={H}, c1={c1}, c2={c2}")
-    print(f"  max_delta={args.max_delta}")
+    print(f"  modo de búsqueda: {mode}")
     print()
 
     t0 = time.time()
     print("Calculando los loci (con superficies grandes puede tardar)...")
-    layers, betti, exp_dim, total_loci = _compute_with_splash(
-        rays, H, c1, c2, args.max_delta)
+    layers, betti, exp_dim, total_loci, stop = _compute_with_splash(
+        rays, H, c1, c2, md, mode, args.md_max)
     print(f"\nTotal: {total_loci} loci in {time.time()-t0:.1f}s")
     print(f"Betti: {betti}")
+    print(stop_line(stop))
     print()
 
-    viewer = GeneralModuliViewer(rays, H, c1, c2, layers, betti, exp_dim, total_loci)
+    viewer = GeneralModuliViewer(rays, H, c1, c2, layers, betti, exp_dim, total_loci,
+                                 stop=stop)
     viewer.run()
 
 

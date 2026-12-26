@@ -128,10 +128,14 @@ def betti_dict(P):
     return {2 * i: c for i, c in enumerate(P) if c}
 
 
-def assemble(rays, H, c1, c2, max_delta, verbose=True):
-    from loci_cache import get_loci          # local: avoids an import cycle
+def assemble(rays, H, c1, c2, max_delta=4, verbose=True, mode=None, md_max=14):
+    """mode=None: one fixed max_delta.  Otherwise "bound", "converge" or
+    "fixed" (see effective_bound.py), and the stop line is printed."""
+    from loci_cache import get_loci, get_loci_mode   # avoids an import cycle
     HD = HD_of(rays, H)
-    d = get_loci(rays, H, c1, c2, max_delta, verbose=verbose)
+    d = (get_loci(rays, H, c1, c2, max_delta, verbose=verbose)
+         if mode is None else
+         get_loci_mode(rays, H, c1, c2, mode, max_delta, md_max, verbose))
     layers, exp_dim = d["layers"], d["exp_dim"]
     P, comps, isolated, skipped = assemble_layers(layers, HD)
 
@@ -147,6 +151,9 @@ def assemble(rays, H, c1, c2, max_delta, verbose=True):
               f"   chi={sum(raw)}  palindromic={_pal(raw)}")
         print(f"  BB-ASSEMBLED          P_t = {_fmt(P)}"
               f"   chi={sum(P)}  palindromic={_pal(P)}")
+        if "stop" in d:
+            from effective_bound import stop_line
+            print("  " + stop_line(d["stop"]))
     return P
 
 
@@ -158,7 +165,8 @@ if __name__ == "__main__":
     ap.add_argument("--H", required=True)
     ap.add_argument("--c1", required=True)
     ap.add_argument("--c2", type=int, required=True)
-    ap.add_argument("--max-delta", type=int, default=4)
+    from effective_bound import add_mode_args, resolve_mode
+    add_mode_args(ap)
     argv = sys.argv[1:]
     fx, i = [], 0
     while i < len(argv):
@@ -168,5 +176,7 @@ if __name__ == "__main__":
             fx.append(argv[i]); i += 1
     a = ap.parse_args(fx)
     rays = [(int(x), int(y)) for x, y in re.findall(r"\((-?\d+),\s*(-?\d+)\)", a.rays)]
+    mode, md = resolve_mode(a)
     assemble(rays, [int(x) for x in a.H.split(",")],
-             [int(x) for x in a.c1.split(",")], a.c2, a.max_delta)
+             [int(x) for x in a.c1.split(",")], a.c2, md, mode=mode,
+             md_max=a.md_max)

@@ -25,6 +25,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 from codeversion import tool_stamp, project_stamp
+from mode_selector import LABELS, mode_from_label
 from presets import PRESETS, DEFAULT_PRESET, parse_rays, format_rays
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -59,6 +60,22 @@ KINDS = {"gui": "ventana", "term": "terminal", "dialog": "con parámetros",
 
 PIPELINE = ["superficie X", "paredes y\ncámaras", "puntos fijos\n(Klyachko–Kool)",
             "Betti\n(Białynicki-Birula)", "grafo GKM\nFano · (−K)ⁿ"]
+
+# campos comunes a los diálogos que enumeran puntos fijos (effective_bound.py)
+MODE_FIELDS = [
+    ("mode", "Parar la búsqueda en", LABELS["es"]["bound"],
+     list(LABELS["es"].values())),
+    ("md", "max Δ  (la cota lo ignora)", "4")]
+MODE_NOTE = ("«cota demostrada» recorre hasta el máximo teórico de los Δᵢ: el "
+             "resultado es completo.  «esperar convergencia» sube max Δ desde "
+             "el valor dado hasta que el resultado no cambia (heurístico).  "
+             "Cada resultado impreso dice cuál de los dos fue el caso.")
+
+
+def mode_args(v):
+    mode = mode_from_label(v["mode"])
+    return ["--mode", mode] + ([] if mode == "bound"
+                               else ["--max-delta", v["md"]])
 
 
 class LauncherGUI:
@@ -536,7 +553,7 @@ class LauncherGUI:
                      ).grid(row=r, column=0, sticky="w", padx=(0, 10), pady=3)
             if len(spec) > 3:
                 w = ttk.Combobox(frm, textvariable=v, values=spec[3],
-                                 state="readonly", width=12)
+                                 state="readonly", width=22)
                 w.grid(row=r, column=1, sticky="w", pady=3)
             else:
                 w = tk.Entry(frm, textvariable=v, font=(MONO, 9), relief="solid",
@@ -587,26 +604,24 @@ class LauncherGUI:
     def _dlg_report(self):
         def run(v):
             cmd = [sys.executable, "chamber_gkm_report.py", "--rays", v["rays"],
-                   "--c1", v["c1"], "--c2", v["c2"], "--max-delta", v["md"]]
+                   "--c1", v["c1"], "--c2", v["c2"], *mode_args(v)]
             if v["show"]:
                 cmd.append("--show")
             self._terminal(cmd, "chamber_gkm_report.py")
         self._dialog("Informe completo — parámetros",
                      [("rays", "Rayos  (1,0),(0,1),…", ""),
                       ("c1", "c₁  (base de Pic {D3..De})", ""),
-                      ("c2", "c₂", ""),
-                      ("md", "max_delta", "3")],
+                      ("c2", "c₂", ""), *MODE_FIELDS],
                      run, checks=[("show", "Abrir la imagen al terminar", True)],
                      note="Las cámaras salen EXACTAS de las paredes numéricas (cota "
                           "de Hodge) + un LP racional por cámara: sin caja ni "
-                          "rejilla.  Recorre todas, así que puede tardar.  "
-                          "max_delta acota la enumeración de puntos fijos: si al "
-                          "subirlo cambia el número de puntos, no estaba saturado.")
+                          "rejilla.  Recorre todas, así que puede tardar.\n"
+                          + MODE_NOTE)
 
     def _dlg_chambers(self):
         def run(v):
             cmd = [sys.executable, "chambers_general.py", "--rays", v["rays"],
-                   "--c1", v["c1"], "--c2", v["c2"], "--max_delta", v["md"],
+                   "--c1", v["c1"], "--c2", v["c2"], *mode_args(v),
                    "--name", v["name"], "--walls", "v2"]
             if v["open"]:
                 cmd.append("--open")
@@ -615,9 +630,10 @@ class LauncherGUI:
                      [("rays", "Rayos  (1,0),(0,1),…", ""),
                       ("c1", "c₁  (base de Pic)", ""),
                       ("c2", "c₂", ""),
-                      ("md", "max_delta", "4"),
+                      *MODE_FIELDS,
                       ("name", "Nombre (para los archivos)", "caso1")],
-                     run, checks=[("open", "Abrir las imágenes al terminar", True)])
+                     run, checks=[("open", "Abrir las imágenes al terminar", True)],
+                     note=MODE_NOTE)
 
     def _dlg_numwalls(self):
         def run(v):
@@ -647,15 +663,15 @@ class LauncherGUI:
             rays = format_rays(parse_rays(v["rays"]))
             cmd = [sys.executable, "moduli_viewer_general.py", f"--rays={rays}",
                    f"--c1={v['c1']}", "--c2", v["c2"], f"--H={v['H']}",
-                   "--max-delta", v["md"]]
+                   *mode_args(v)]
             self._terminal(cmd, "moduli_viewer_general.py")
         self._dialog("Visor de puntos fijos — parámetros",
                      [("rays", "Rayos  (1,0),(0,1),…", ""),
                       ("c1", "c₁  (base de Pic)", ""),
                       ("c2", "c₂", ""),
                       ("H", "H  (base de Pic)", ""),
-                      ("md", "max_delta", "4")],
-                     run, run_label="Calcular y mostrar")
+                      *MODE_FIELDS],
+                     run, run_label="Calcular y mostrar", note=MODE_NOTE)
 
     def _dlg_viewer_p2(self):
         def run(v):

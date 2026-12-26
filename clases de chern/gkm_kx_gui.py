@@ -42,6 +42,8 @@ from tkinter import ttk, messagebox
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import gkm_kx
+from effective_bound import stop_line
+from mode_selector import ModeSelector
 from gkm_kx import (
     FixedPoint, analyze, fixed_points_from_Pn, fixed_points_from_moduli,
     default_general_weight,
@@ -126,6 +128,7 @@ class GkmKxGUI:
         flag.pack(fill="x", padx=8)
         self.flag_vars = {}
         for key, text in [
+            ("stop", "fixed pts complete?"),
             ("c1", "pairwise lin. indep."),
             ("c2", "finitely many fixed pts"),
             ("pal", "Betti palindromic"),
@@ -220,9 +223,9 @@ class GkmKxGUI:
         ttk.Label(self.surf_panel, text="c2:").grid(row=r, column=0, sticky="e")
         self.surf_c2 = tk.StringVar(value="1")
         ttk.Entry(self.surf_panel, textvariable=self.surf_c2, width=6).grid(row=r, column=1, sticky="w", padx=4)
-        ttk.Label(self.surf_panel, text="max Delta:").grid(row=r, column=2, sticky="e")
-        self.surf_md = tk.StringVar(value="4")
-        ttk.Entry(self.surf_panel, textvariable=self.surf_md, width=6).grid(row=r, column=3, sticky="w", padx=4)
+        ttk.Label(self.surf_panel, text="stop search at:").grid(row=r, column=2, sticky="e")
+        self.surf_mode = ModeSelector(self.surf_panel, lang="en")
+        self.surf_mode.grid(row=r, column=3, columnspan=2, sticky="w", padx=4)
         r += 1
         ttk.Label(self.surf_panel,
                   text="fixed points = stable equivariant sheaves;  T_p M = Ext^1(E,E).  "
@@ -317,12 +320,12 @@ class GkmKxGUI:
         H = [int(x) for x in self.surf_H.get().split(",")]
         c1 = [int(x) for x in self.surf_c1.get().split(",")]
         c2 = int(self.surf_c2.get())
-        md = int(self.surf_md.get())
+        mode, md = self.surf_mode.get()
         k = len(rays) - 2
         if len(H) != k or len(c1) != k:
             raise ValueError(f"H and c1 must have Pic rank = {k} entries")
         xi = self._get_xi(2)
-        return ("surface", dict(rays=rays, H=H, c1=c1, c2=c2, md=md, xi=xi))
+        return ("surface", dict(rays=rays, H=H, c1=c1, c2=c2, md=md, mode=mode, xi=xi))
 
     def _work(self, job):
         kind, p = job
@@ -346,13 +349,26 @@ class GkmKxGUI:
 
                 fps, extra = fixed_points_from_moduli(
                     p["rays"], p["H"], p["c1"], p["c2"],
-                    max_delta=p["md"], progress_cb=prog)
+                    max_delta=p["md"], progress_cb=prog, mode=p["mode"])
                 log(f"betti = {extra['betti']}   expected dim = {extra['exp_dim']}"
                     f"   #loci = {extra['total_loci']}")
                 ref_betti = extra["betti"]
+                stop = extra["stop"]
+                log(stop_line(stop, "en"))
+                self.root.after(0, self.flag_vars["stop"].set, {
+                    "bound": "PROVEN", "converged": "converged",
+                    "not_converged": "TRUNCATED?", "fixed": "not checked",
+                }[stop["reason"]])
+                if not fps:
+                    self.root.after(0, self.status_var.set, "done: M is empty"
+                                    if stop["proven"] else
+                                    "done: no fixed points found")
+                    return
                 self.root.after(0, self.status_var.set, "analysing...")
 
             res = analyze(fps, xi=p["xi"], log=log, ref_betti=ref_betti)
+            if kind == "surface":
+                log("\n" + stop_line(stop, "en"))
             self._last_result = res
             self.root.after(0, self._fill_flags_and_table, res)
             self.root.after(0, self.status_var.set, "done")

@@ -169,7 +169,8 @@ def build_bundle(fan,A_vals,deltas,lines):
         filts[i]=KlyachkoFiltration(r,levels)
     return KlyachkoBundle(fan,r,filts)
 
-def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10):
+def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10,
+                            c2_keep=None):
     """Version original (bucle sobre cajas y todas las particiones);
     oraculo de test_fast_arith.py."""
     e=fan.num_rays(); k=len(fan.pic_basis)
@@ -240,9 +241,7 @@ def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delt
         return res
 
     results=[]; t0=time.time()
-    _it=(iterproduct(*([range(0,max_delta+1)]*e)) if c2_keep is None
-         else delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis))
-    for deltas in _it:
+    for deltas in iterproduct(*([range(0,max_delta+1)]*e)):
         if sum(deltas)==0:continue
         A_vals=[0,0]+[0]*(e-2); valid=True
         for j in range(k):
@@ -269,6 +268,7 @@ def search_stable_reference(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delt
                     if 2*sum(weighted[i] for i in g if deltas[i]>0)>=total:stable=False;break
             if not stable:continue
             _,c2=c2_arith(A_vals,deltas,pat)
+            if c2_keep is not None and c2 not in c2_keep:continue
             la=[None]*e
             if pat not in(None,'single'):
                 li=0
@@ -313,15 +313,14 @@ def delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis):
     resto va en orden lexicografico, y restringir cada coordenada a un
     subconjunto preserva el orden lexicografico de las tuplas que sobreviven.
     """
-    rng=range(0,max_delta+1)
-    ev=[v for v in rng if v%2==0]
-    od=[v for v in rng if v%2==1]
-    for d0 in rng:
-        for d1 in rng:
+    # max_delta puede ser un tope por rayo (effective_bound.ray_bounds)
+    top=(max_delta,)*e if isinstance(max_delta,int) else tuple(max_delta)
+    for d0 in range(top[0]+1):
+        for d1 in range(top[1]+1):
             cols=[]
             for j in range(k):
                 par=(target_c1[j]+d0*D_in_basis[0][j]+d1*D_in_basis[1][j])%2
-                cols.append(od if par else ev)
+                cols.append(range(par,top[j+2]+1,2))
             for rest in iterproduct(*cols):
                 if d0==0 and d1==0 and not any(rest):
                     continue
@@ -350,7 +349,7 @@ def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10,
     cones=[tuple(c) for c in fan.cones]
 
     results=[]; t0=time.time()
-    for deltas in iterproduct(*([range(0,max_delta+1)]*e)):
+    for deltas in delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis):
         if sum(deltas)==0:continue
         A_vals=[0,0]+[0]*(e-2); valid=True
         for j in range(k):
@@ -463,7 +462,11 @@ def _report_locus(idx,d,vb,ext1,wc,cfg=None):
     sys.stdout.flush()
 
 
-def compute_betti(rays,H_basis,target_c1,c2_target,max_delta=10,show_loci=False):
+def compute_betti(rays,H_basis,target_c1,c2_target,max_delta=10,show_loci=False,
+                  mode=None,md_max=14,lang="es"):
+    """mode=None: un solo max_delta, sin mas (comportamiento original).
+    mode="bound"|"converge"|"fixed": ver effective_bound.py; imprime por que
+    se detuvo la busqueda."""
     fan,D_in_basis,int_matrix=build_fan_from_rays(rays)
     e=len(rays);k=len(fan.pic_basis)
     def iv(d1,d2):
@@ -483,7 +486,25 @@ def compute_betti(rays,H_basis,target_c1,c2_target,max_delta=10,show_loci=False)
     # bundles).
     min_c2_base=-(-c1sq//4)
     max_d=max(0,c2_target-min_c2_base); all_ni=[]; entries=[]
-    for d in range(max_d+1):
+    stop=None
+    if mode is not None:
+        from loci_cache import get_loci_mode
+        data=get_loci_mode(rays,H_basis,target_c1,c2_target,mode,max_delta,md_max)
+        stop=data['stop']
+        for layer in data['layers']:
+            d=layer['d']
+            print(f"  d={d}: VBs with c2={layer['c2_base']}: {len(layer['entries'])} loci")
+            for en in layer['entries']:
+                cfg=en.get('config') or {}
+                all_ni.append((en['n_i'],en['n_zero']))
+                entries.append({'n_zero':en['n_zero'],'n_plus':en['n_i'],
+                                'deltas':en['deltas'],'pattern':en['pattern'],
+                                'n_free':cfg.get('n_free',0)})
+                if show_loci:
+                    wc={'n_i':en['n_i'],'zero':en['n_zero'],
+                        'positive':en['n_plus'],'negative':en['n_minus']}
+                    _report_locus(len(all_ni),d,en,en['ext1_weights'],wc,cfg if d else None)
+    for d in range(max_d+1 if mode is None else 0):
         c2b=c2_target-d
         print(f"\n  d={d}: VBs with c2={c2b}..."); sys.stdout.flush()
         vbs=[v for v in search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta) if v['c2']==c2b]
@@ -549,6 +570,9 @@ def compute_betti(rays,H_basis,target_c1,c2_target,max_delta=10,show_loci=False)
     _show("",betti)
     if betti_raw!=betti:
         _show("(old per-stratum rule, over-counts)  ",betti_raw)
+    if stop is not None:
+        from effective_bound import stop_line
+        print("  "+stop_line(stop,lang))
     print(f"{'='*60}"); sys.stdout.flush()
     return betti
 
@@ -558,7 +582,8 @@ if __name__=="__main__":
     parser.add_argument("--H",required=True)
     parser.add_argument("--c1",required=True)
     parser.add_argument("--c2",type=int,required=True)
-    parser.add_argument("--max-delta",type=int,default=10)
+    from effective_bound import add_mode_args,resolve_mode
+    add_mode_args(parser)
     parser.add_argument("--show-loci",action="store_true",
                         help="imprime Ext^1, pesos, n_i y n_0 de cada punto fijo")
     # permitir valores negativos en --c1 y --H  (argparse los toma como flags)
@@ -572,4 +597,6 @@ if __name__=="__main__":
     rays=[(int(x),int(y)) for x,y in re.findall(r'\((-?\d+),\s*(-?\d+)\)',args.rays)]
     H=[int(x) for x in args.H.split(',')]
     c1=[int(x) for x in args.c1.split(',')]
-    compute_betti(rays,H,c1,args.c2,args.max_delta,show_loci=args.show_loci)
+    mode,md=resolve_mode(args)
+    compute_betti(rays,H,c1,args.c2,md,show_loci=args.show_loci,mode=mode,
+                  md_max=args.md_max)

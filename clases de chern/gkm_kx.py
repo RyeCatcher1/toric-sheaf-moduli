@@ -730,17 +730,31 @@ def fixed_points_from_Pn(weight_columns, names=None):
     return fps
 
 
-def fixed_points_from_moduli(rays, H, c1, c2, max_delta=4, progress_cb=None):
+def fixed_points_from_moduli(rays, H, c1, c2, max_delta=4, progress_cb=None,
+                             mode=None, md_max=14):
     """Fixed points of the residual (C^*)^2 action on  M(r=2, c1, c2)  over a
     smooth toric surface, with  T_{p} M = Ext^1(E, E)  as a multiset of
     characters.  Thin wrapper over moduli_viewer_general.precompute_all_loci.
 
     Returns (fps, extra) with extra = {betti, exp_dim, total_loci, layers}.
+
+    mode=None uses the single value max_delta.  mode="bound" | "converge" |
+    "fixed" (see effective_bound.py) adds extra["stop"], which says whether
+    the list is proven complete; print it with effective_bound.stop_line.
     """
     from moduli_viewer_general import precompute_all_loci
 
-    layers, betti, exp_dim, total_loci = precompute_all_loci(
-        rays, H, c1, c2, max_delta=max_delta, progress_cb=progress_cb)
+    stop = None
+    if mode is None:
+        layers, betti, exp_dim, total_loci = precompute_all_loci(
+            rays, H, c1, c2, max_delta=max_delta, progress_cb=progress_cb)
+    else:
+        from loci_cache import get_loci_mode
+        dat = get_loci_mode(rays, H, c1, c2, mode, max_delta, md_max,
+                            progress_cb=progress_cb)
+        layers, betti, exp_dim, total_loci, stop = (
+            dat["layers"], dat["betti"], dat["exp_dim"], dat["total"],
+            dat["stop"])
 
     fps = []
     for layer in layers:
@@ -757,7 +771,7 @@ def fixed_points_from_moduli(rays, H, c1, c2, max_delta=4, progress_cb=None):
                 pattern=ent.get("pattern"), n_i=ent.get("n_i"),
                 n_zero=ent.get("n_zero"))))
     extra = dict(betti=betti, exp_dim=exp_dim, total_loci=total_loci,
-                 layers=layers)
+                 layers=layers, stop=stop)
     return fps, extra
 
 
@@ -786,7 +800,8 @@ if __name__ == "__main__":
     p_mod.add_argument("--H", required=True)
     p_mod.add_argument("--c1", required=True)
     p_mod.add_argument("--c2", type=int, required=True)
-    p_mod.add_argument("--max-delta", type=int, default=4)
+    from effective_bound import add_mode_args, resolve_mode, stop_line
+    add_mode_args(p_mod)
 
     # let negative values through for --c1/--H
     import sys
@@ -811,9 +826,13 @@ if __name__ == "__main__":
                 for a, b in re.findall(r"\((-?\d+),\s*(-?\d+)\)", args.rays)]
         H = [int(x) for x in args.H.split(",")]
         c1 = [int(x) for x in args.c1.split(",")]
-        fps, extra = fixed_points_from_moduli(rays, H, c1, args.c2, args.max_delta)
+        mode, md = resolve_mode(args)
+        fps, extra = fixed_points_from_moduli(rays, H, c1, args.c2, md,
+                                              mode=mode, md_max=args.md_max)
         print(f"betti = {extra['betti']}   exp dim = {extra['exp_dim']}   "
               f"loci = {extra['total_loci']}")
-        analyze(fps, ref_betti=extra["betti"])
+        if fps:
+            analyze(fps, ref_betti=extra["betti"])
+        print(stop_line(extra["stop"], "en"))
     else:
         _demo_P3()

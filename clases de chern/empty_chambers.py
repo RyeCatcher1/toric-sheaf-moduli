@@ -21,8 +21,10 @@ fibra de una fibracion en P^1.  No hace falta enumerar en una caja.
 
 VACUIDAD.  M es proyectivo con accion de T, asi que M = vacio <=> M^T = vacio,
 y M^T lo da la enumeracion de Klyachko.  Por eso la vacuidad SI se detecta
-toricamente.  Se exige total = 0 con max_delta y con max_delta + 2 para que no
-sea un truncamiento de la enumeracion.
+toricamente.  Se enumera hasta la cota demostrada de los Delta_i
+(effective_bound.py), asi que total = 0 es una demostracion.  Solo con mas de
+effective_bound.MAX_RAYS rayos se usa el criterio antiguo: total = 0 con
+--md y con --md-check, que es heuristico.
 
 NORMALIZACION.  Torcer E -> E (x) L da M(2,c1,c2) = M(2,c1+2L,c2+L.c1+L^2),
 asi que basta c1 en {0,1}^k.  La condicion de paridad c1.F mod 2 solo depende
@@ -96,6 +98,7 @@ def ruling_report(sd, c1):
 def chamber_status(rays, c1, c2, md, md_check, budget):
     """[(signos, H, total)] por camara; total = numero de loci de M^T."""
     from exact_chambers import exact_chambers
+    from effective_bound import MAX_RAYS, ray_bounds
     from loci_cache import get_loci
     try:
         _walls, ch = quiet(exact_chambers, rays, list(c1), c2)
@@ -109,9 +112,11 @@ def chamber_status(rays, c1, c2, md, md_check, budget):
             continue
         if time.time() - t0 > budget:
             return None, "presupuesto agotado"
-        d = quiet(get_loci, rays, list(H), list(c1), c2, md, verbose=False)
+        proven = len(rays) <= MAX_RAYS
+        box = ray_bounds(rays, H, c1, c2) if proven else md
+        d = quiet(get_loci, rays, list(H), list(c1), c2, box, verbose=False)
         tot = d["total"]
-        if tot == 0:
+        if tot == 0 and not proven:
             d2 = quiet(get_loci, rays, list(H), list(c1), c2, md_check,
                        verbose=False)
             if d2["total"] != 0:
@@ -147,6 +152,9 @@ def main():
 
     surfs = [(n, r) for n, r in surfaces(a.min_rays, a.max_rays)]
     print("superficies: %d" % len(surfs))
+    from effective_bound import MAX_RAYS
+    print("vacuidad: demostrada (cota teorica de los Delta_i) hasta %d rayos; "
+          "heuristica por encima" % MAX_RAYS)
 
     rows = []
     for name, rays in surfs:

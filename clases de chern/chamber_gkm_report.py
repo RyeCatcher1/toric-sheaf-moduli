@@ -30,8 +30,12 @@ Para cada cámara:
     python chamber_gkm_report.py --rays "(1,0),(0,1),(-1,0),(-1,-1),(0,-1)" \
         --c1 0,1,0 --c2 1 --png informe.png
 
-max_delta: cada cámara sube max_delta desde --max-delta (4 por defecto)
-hasta que la enumeración SATURA (loci_cache.get_loci_saturated).  Antes se
+Cuándo se detiene la enumeración (--mode, ver effective_bound.py):
+  bound     (por defecto) hasta la cota demostrada: resultado completo;
+  converge  sube max_delta desde --max-delta (4) hasta que SATURA
+            (loci_cache.get_loci_saturated): heurístico;
+  fixed     un solo max_delta.
+Cada cámara imprime cuál fue el caso.  Antes se
 usaba un max_delta fijo = 3, que para c2 = 2 sobre Bl_p F_2 daba P_t
 incorrectos y no palindrómicos en las 5 cámaras sin ninguna advertencia.
 """
@@ -48,6 +52,7 @@ import io
 import json
 import os
 import sys
+import textwrap
 from contextlib import redirect_stdout
 from fractions import Fraction
 from itertools import product
@@ -62,6 +67,7 @@ import gkm_kx
 from betti_corrected import _fmt, _pal
 from betti_general import build_fan_from_rays
 from codeversion import tool_stamp
+from effective_bound import add_mode_args, resolve_mode, stop_line
 from presets import PRESETS, parse_rays
 
 
@@ -90,12 +96,12 @@ def chambers_from_walls(rays, c1, c2):
     return walls, chambers, skipped
 
 
-def load_chamber(rays, H, c1, c2, max_delta, md_max=14):
-    """Carga los loci de esa cámara, subiendo max_delta hasta saturar, y
-    devuelve (conjunto de haces fijos, datos).  d["max_delta_used"] y
-    d["saturated"] dicen con qué max_delta se cerró y si saturó."""
-    from loci_cache import get_loci_saturated
-    d = quiet(get_loci_saturated, rays, H, c1, c2, max_delta, md_max,
+def load_chamber(rays, H, c1, c2, max_delta, md_max=14, mode="converge"):
+    """Carga los loci de esa cámara con el criterio de parada `mode` y
+    devuelve (conjunto de haces fijos, datos).  d["stop"] dice por qué se
+    detuvo la búsqueda (effective_bound.stop_line)."""
+    from loci_cache import get_loci_mode
+    d = quiet(get_loci_mode, rays, H, c1, c2, mode, max_delta, md_max,
               verbose=False)
     keys = []
     for L in d["layers"]:
@@ -134,8 +140,7 @@ def analyse_chamber(rays, H, c1, c2, d, dim):
         try:
             import normal_degrees
             cps, dim_, _sk = normal_degrees.components_of(
-                rays, H, c1, c2, d.get("max_delta_used",
-                                       d["meta"]["max_delta"]))
+                rays, H, c1, c2, d["meta"]["max_delta"])
             r = normal_degrees.solve_degrees(cps, dim_)
             out["nd_status"] = r["status"]
             if r.get("volume") is not None:
@@ -184,11 +189,11 @@ def analyse_chamber(rays, H, c1, c2, d, dim):
 
 
 # --------------------------------------------------------------- salida
-def text_report(rays, c1, c2, max_delta, rows, dim, out=sys.stdout):
+def text_report(rays, c1, c2, mode, rows, dim, out=sys.stdout):
     w = out.write
     w("=" * 86 + "\n")
     w(f"MODULI  M(r=2, c1={c1}, c2={c2})   sobre  {len(rays)} rayos {rays}\n")
-    w(f"dim M = {dim}      max_delta inicial = {max_delta} (se sube hasta saturar)      "
+    w(f"dim M = {dim}      modo de búsqueda = {mode}      "
       f"paredes numéricas = {rows[0].get('n_walls', '?') if rows else '?'}"
       f"      cámaras = {len(rows)}\n")
     w(f"código: {tool_stamp(__file__)}\n")
@@ -196,9 +201,7 @@ def text_report(rays, c1, c2, max_delta, rows, dim, out=sys.stdout):
     for n, r in enumerate(rows, 1):
         w(f"\nCÁMARA {n}   H = {r['H']}\n")
         w("-" * 86 + "\n")
-        w(f"  max_delta = {r.get('max_delta_used', '?')}   "
-          + ("saturado\n" if r.get("saturated", True) else
-             "*** NO SATURADO: resultados posiblemente TRUNCADOS ***\n"))
+        w(f"  {stop_line(r['stop'])}\n")
         w(f"  puntos fijos: {r['n_fixed']}   "
           f"(aislados {r['isolated']}, componentes {r['n_components']})\n")
         w(f"  P_t = {r['P_t']}    chi = {r['chi']}   "
@@ -345,6 +348,8 @@ def make_png(path, rays, c1, c2, dim, rows, walls):
         t = f"CÁMARA {n}   H = {r['H']}\n"
         t += f"{r['n_fixed']} puntos fijos ({r['isolated']} aislados, " \
              f"{r['n_components']} componentes)\n"
+        if "stop" in r:
+            t += textwrap.fill(stop_line(r["stop"]), 58) + "\n"
         t += f"P_t = {r['P_t']}\nchi = {r['chi']}    " \
              f"palindrómico: {r['palindromic']}\n"
         if r.get("forced"):
@@ -423,10 +428,7 @@ def main():
     ap.add_argument("--rays")
     ap.add_argument("--c1")
     ap.add_argument("--c2", type=int)
-    ap.add_argument("--max-delta", type=int, default=4,
-                    help="max_delta inicial; se sube hasta saturar")
-    ap.add_argument("--md-max", type=int, default=14,
-                    help="tope de max_delta en la saturación")
+    add_mode_args(ap)
     ap.add_argument("--png", default=None,
                     help="por defecto plots/chamber_gkm_<caso>_<fecha>.png")
     ap.add_argument("--json", default=None)
@@ -439,6 +441,7 @@ def main():
         else:
             fx.append(argv[i]); i += 1
     a = ap.parse_args(fx)
+    mode, md0 = resolve_mode(a, legacy="converge")
 
     if a.preset:
         p = PRESETS[a.preset]
@@ -467,19 +470,17 @@ def main():
 
     rows = []
     for n, (sv, H) in enumerate(sorted(chambers.items()), 1):
-        key, d = load_chamber(rays, H, c1, c2, a.max_delta, a.md_max)
-        sat = ("" if d["saturated"] else
-               f"   *** NO SATURA hasta max_delta = {d['max_delta_used']}:"
-               f" resultados posiblemente TRUNCADOS ***")
-        print(f"   cámara {n}/{len(chambers)}: H={H}  ({len(key)} puntos fijos,"
-              f" max_delta = {d['max_delta_used']}){sat}", flush=True)
+        key, d = load_chamber(rays, H, c1, c2, md0, a.md_max, mode)
+        print(f"   cámara {n}/{len(chambers)}: H={H}  ({len(key)} puntos fijos)"
+              f"\n      {stop_line(d['stop'])}", flush=True)
         r = analyse_chamber(rays, H, c1, c2, d, dim)
         r["n_walls"] = len(walls)
         r["max_delta_used"] = d["max_delta_used"]
         r["saturated"] = d["saturated"]
+        r["stop"] = d["stop"]
         rows.append(r)
 
-    text_report(rays, c1, c2, a.max_delta, rows, dim)
+    text_report(rays, c1, c2, mode, rows, dim)
     if a.png is None or a.json is None:
         from datetime import datetime
         tag = (f"{len(rays)}rays_c1-{'_'.join(map(str, c1))}_c2{c2}"

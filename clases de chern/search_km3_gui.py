@@ -26,6 +26,7 @@ from tkinter import ttk, messagebox
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from search_km3_ample import BASES, FANO_BASES
+from mode_selector import ModeSelector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -101,7 +102,7 @@ class SearchKm3GUI:
         self.p = {}
         specs = [("max_rays", "max rayos", "6"), ("max_surfaces", "max superficies", "24"),
                  ("blowups", "niveles blow-up", "0"), ("c1_box", "caja c1  (1={0,1})", "1"),
-                 ("c2_max", "c2 máx", "3"), ("max_delta", "max Delta", "4"),
+                 ("c2_max", "c2 máx", "3"),
                  ("time_min", "tiempo TOTAL (min)", "20"),
                  ("out", "salida (sin ext.)", "km3_ample")]
         for i, (kk, lab, dv) in enumerate(specs):
@@ -113,6 +114,11 @@ class SearchKm3GUI:
                 row=i // 3, column=(i % 3) * 2 + 1, sticky="w", padx=4, pady=2)
         self.quiet_var = tk.BooleanVar(value=False)
         r = (len(specs) + 2) // 3
+        ttk.Label(lf4, text="parar la búsqueda en:").grid(
+            row=r, column=0, sticky="e", padx=4, pady=2)
+        self.mode_sel = ModeSelector(lf4)
+        self.mode_sel.grid(row=r, column=1, columnspan=5, sticky="w", padx=4)
+        r += 1
         ttk.Checkbutton(lf4, text="solo HITs limpios y ALARMAS  (si no: también "
                                   "NEF / INDETERMINADO, sin ruido)",
                         variable=self.quiet_var).grid(row=r, column=0, columnspan=6,
@@ -167,7 +173,7 @@ class SearchKm3GUI:
                "--blowups", self.p["blowups"].get(),
                "--c1-box", self.p["c1_box"].get(),
                "--c2-max", self.p["c2_max"].get(),
-               "--max-delta", self.p["max_delta"].get(),
+               *self.mode_sel.cli_args(),
                "--time", f"{total_s:.0f}",
                "--out", self.p["out"].get()]
         if self.quiet_var.get():

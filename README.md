@@ -205,14 +205,19 @@ ec#"representatives"              -- {{1, 3, 1}, {1, 5, 1}, {1, 7, 1}, {2, 2, 1}
 ### Step 4: the fixed points and their tangent weights
 
 This step exists only in Python: the Klyachko–Kool enumeration is not
-ported. `max_delta` bounds the search. Raising it to 5 still gives 6 points,
-so the enumeration has saturated.
+ported. With `mode="bound"` the search runs up to a proven bound for the
+filtration jumps $\Delta_i$, so the list is complete
+(see [When does the search stop?](#when-does-the-search-stop)).
 
 ```python
 import gkm_kx
 
-fps, extra = gkm_kx.fixed_points_from_moduli(rays, H, c1, c2, max_delta=4)
+from effective_bound import stop_line
+
+fps, extra = gkm_kx.fixed_points_from_moduli(rays, H, c1, c2, mode="bound")
 len(fps)                 # 6
+stop_line(extra["stop"], "en")
+# '[search] COMPLETE (proven): max_delta = 4 reaches the theoretical bound N = 4'
 fps[0].weights           # [(1, 0), (0, -1), (1, 1)]   characters of Ext^1(E, E)
 ```
 
@@ -237,7 +242,7 @@ $P_t(M)=1+2t^2+2t^4+t^6$, so $b_2(M)=2$.
 ```python
 import betti_bb
 
-betti_bb.assemble(rays, H, c1, c2, max_delta=4, verbose=False)   # [1, 2, 2, 1]   (b0, b2, b4, b6)
+betti_bb.assemble(rays, H, c1, c2, mode="bound", verbose=False)   # [1, 2, 2, 1]   (b0, b2, b4, b6)
 ```
 
 ```m2
@@ -313,11 +318,39 @@ take minutes.
 - **$c_1\cdot H$ must be odd.** The tools check this, and `exact_chambers`
   only returns such $H$.
 - $\dim M = 4c_2-c_1^2-3$.
-- **`max_delta`** bounds the search for fixed sheaves. Rerun with
-  `max_delta + 1`: if the number of fixed points changes, the result was
-  truncated. `normal_degrees.py` does this check automatically.
+- **`--mode`** decides how far the search for fixed sheaves goes; see the
+  next section. The default is the proven bound.
 - Fixed-point enumerations are cached in `_loci_cache/`. Delete that folder
   to force recomputation.
+
+### When does the search stop?
+
+The enumeration runs over the jumps $\Delta_i\le$ `max_delta`. Every tool that
+prints a result also prints why its search stopped:
+
+| `--mode` | What it does | Status line |
+|---|---|---|
+| `bound` (default) | searches up to the theoretical bound $N$ | `COMPLETE (proven)`; an empty search proves $M=\varnothing$ |
+| `converge` | raises `max_delta` from `--max-delta` (4) until nothing changes and $P_t$ is palindromic; stops at `--md-max` (14) or $N$ | `CONVERGED (heuristic)`, or `NOT CONVERGED` |
+| `fixed` | one value, `--max-delta` | `NOT CHECKED` |
+
+Any mode reports `COMPLETE (proven)` if it happens to reach $N$. Passing
+`--max-delta` without `--mode` keeps the older behaviour of each tool (`fixed`;
+`converge` in `chamber_gkm_report.py` and `chambers_general.py`). The windows
+have the same choice in a drop-down.
+
+The bound and its proof are in `documentos/effective_bound.tex`. It is
+computed in exact integer arithmetic, in under a second up to 7 rays; the cost
+grows quickly after that (about 10 s with 9 rays, minutes with 10). With more
+than 9 rays it is computed only if you ask for `--mode bound`.
+
+Convergence can stop too early. Here it settles on $1+t^2+t^4$, while the
+complete answer is $1+2t^2+t^4$:
+
+```bash
+python betti_bb.py --rays "(1,0),(0,1),(-1,5),(-1,4),(-1,3),(0,-1)" --H 1,2,4,5 --c1 0,0,1,0 --c2 1 --mode converge
+python betti_bb.py --rays "(1,0),(0,1),(-1,5),(-1,4),(-1,3),(0,-1)" --H 1,2,4,5 --c1 0,0,1,0 --c2 1 --mode bound
+```
 
 ### Command line
 
@@ -372,6 +405,8 @@ folder are scans, searches and one-off checks built on top of them.
 | `exact_chambers(rays, c1, c2)` | `exact_chambers` | `(walls, [(signs, H)])`: one integral $H$ per chamber, from an exact phase-I simplex. No grid, so thin chambers are not missed |
 | `precompute_all_loci(rays, H, c1, c2, max_delta)` | `moduli_viewer_general` | The Klyachko–Kool enumeration of $T$-fixed stable sheaves, layer by torsion length $d$, with $\mathrm{Ext}^1$ weights |
 | `get_loci(...)` | `loci_cache` | The same, pickled to `_loci_cache/` and reused |
+| `get_loci_mode(..., mode)` | `loci_cache` | The same with a stopping mode; the result has a `"stop"` entry |
+| `ray_bounds(rays, H, c1, c2)` | `effective_bound` | Proven bound for each $\Delta_i$; `stop_line` prints the status |
 | `fixed_points_from_moduli(rays, H, c1, c2, max_delta)` | `gkm_kx` | Fixed points of $M$ as `FixedPoint(name, weights)` |
 | `fixed_points_from_Pn(weights)` | `gkm_kx` | Fixed points of a linear torus action on $\mathbb P^n$ |
 | `analyze(fps)` | `gkm_kx` | Pairwise independence, BB Poincaré polynomial, $\rho$, GKM edges (forced or not), $K_M\cdot C$, ample/nef verdict, $(-K_M)^n$ |
@@ -470,6 +505,9 @@ the tool is **★ principal**, *auxiliar* or a *versión anterior*.
   computed by the Python to `m2/m2_fixtures.m2`, and `runSelfTest` in M2
   compares all 192 of them. No expected number in the M2 tests is typed by
   hand. Regenerate the fixtures with `python gen_m2_fixtures.py`.
+- `test_effective_bound.py` checks the proven bound against brute-force
+  enumeration, and the stopping modes, including a case where convergence
+  gives a wrong answer.
 - Internal consistency checks are printed by the tools themselves:
   - $P_t$ is palindromic;
   - $\chi_{top}(M)$ equals the number of fixed points;
@@ -511,7 +549,8 @@ The reports and HTML notes are in Spanish.
     ├── numerical_walls_v2.py    exhaustive numerical walls
     ├── exact_chambers.py        one H per chamber, exact LP
     ├── moduli_viewer_general.py Klyachko–Kool enumeration of fixed sheaves (+ a viewer)
-    ├── loci_cache.py            disk cache of the enumeration
+    ├── loci_cache.py            disk cache of the enumeration, stopping modes
+    ├── effective_bound.py       proven bound for the enumeration
     ├── betti_bb.py, polygon_space.py, betti_general.py   Betti numbers
     ├── gkm_kx.py                GKM graph, K_M·C, Fano, Atiyah–Bott
     ├── gkm_chamber_transfer.py, explore_unresolved_case.py, lambda_bundles.py   ambiguous graphs
@@ -535,8 +574,10 @@ The reports and HTML notes are in Spanish.
 ## Limitations
 
 - Rank 2 only, and only polarizations with $c_1\cdot H$ odd.
-- The fixed-point enumeration is bounded by `max_delta`. A result is only as
-  good as its saturation check.
+- "Proven" refers to the enumeration of fixed sheaves. It does not cover the
+  later steps (see the next two items). Results in modes `converge` and
+  `fixed`, and those of the older exploratory scripts that pass their own
+  `max_delta`, are not certified.
 - Polygon spaces with $n\ge6$ blocks: the code returns the
   Deligne–Mumford value $P_t(\overline M_{0,n})$, an **upper bound** away
   from that chamber, and says so in its output. Hausmann–Knutson is not

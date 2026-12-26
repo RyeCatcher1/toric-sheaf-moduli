@@ -379,7 +379,28 @@ def _evaluate_full(rays, H, c1, c2, max_delta):
     return res
 
 
-def evaluate(rays, H, c1, c2, max_delta):
+def evaluate(rays, H, c1, c2, max_delta, mode=None, md_max=14):
+    if mode in ("bound", "converge"):       # res["_stop"] dice por que paro
+        with redirect_stdout(io.StringIO()):
+            fps, extra = fixed_points_from_moduli(
+                rays, list(H), list(c1), c2, max_delta=max_delta, mode=mode,
+                md_max=md_max)
+            if not fps:
+                return dict(_empty=True, _stop=extra["stop"])
+            res = analyze(fps, log=lambda *a: None, ref_betti=extra["betti"])
+        res.update(_extra_betti=extra["betti"], _n_fixed=len(fps),
+                   _dims=sorted({fp.dim for fp in fps}), _stop=extra["stop"])
+        return res
+    res = _evaluate_fixed(rays, H, c1, c2, max_delta)
+    if mode == "fixed":
+        from effective_bound import stop_info
+        res = res or dict(_empty=True)
+        res["_stop"] = stop_info(rays, H, c1, c2, max_delta,
+                                 empty="_empty" in res)
+    return res
+
+
+def _evaluate_fixed(rays, H, c1, c2, max_delta):
     if c2 != 1:
         return _evaluate_full(rays, H, c1, c2, max_delta)
 
@@ -485,7 +506,8 @@ def main():
                          "repr.; util para verificar invariancia por twist)")
     ap.add_argument("--c2-max", type=int, default=3,
                     help="mayor c2 a considerar (dim 3 fija c2 = (c1^2+6)/4)")
-    ap.add_argument("--max-delta", type=int, default=4)
+    from effective_bound import add_mode_args, resolve_mode, stop_line, stop_tag
+    add_mode_args(ap)
     ap.add_argument("--time", type=float, default=600.0,
                     help="presupuesto TOTAL de tiempo (s)")
     ap.add_argument("--time-per", default=None,
@@ -494,6 +516,8 @@ def main():
                          "blow-ups heredan el de su base")
     ap.add_argument("--out", default="km3_ample")
     args = ap.parse_args()
+    mode, md0 = resolve_mode(args)
+    print(f"modo de búsqueda: {mode}", flush=True)
 
     names = None
     if args.surfaces:
@@ -530,7 +554,8 @@ def main():
               "betti_palindromic", "edges_unique",
               "minusK_nef", "minusK_ample",
               "minusK_dimM", "rank_Pic_b2", "index_gcd",
-              "KC_multiset", "P_t", "n_fixed", "n_curves"]
+              "KC_multiset", "P_t", "n_fixed", "n_curves",
+              "search_stop", "max_delta", "bound"]
 
     vol_only = []        # casos con volumen pero sin veredicto de amplitud
     csv_path = args.out + ".csv"
@@ -545,6 +570,7 @@ def main():
     n_runs = 0
     n_dim3 = 0
     n_nonpal = 0
+    n_stop = {}                      # por que se detuvo cada busqueda
     nonpal = []
     stop = False
 
@@ -595,13 +621,16 @@ def main():
                 assert c1H % 2 == 1, (nm, c1, H, c1H)     # invariante del algoritmo
                 _e0 = time.time()
                 try:
-                    res = evaluate(rays, H, c1, c2, args.max_delta)
+                    res = evaluate(rays, H, c1, c2, md0, mode, args.md_max)
                 except Exception as ex:
                     print(f"  [err]  {nm} c1={list(c1)} c2={c2} H={list(H)}: {ex}",
                           flush=True)
                     continue
                 tag = f"{nm} c1={list(c1)} c2={c2} H={list(H)} c1.H={c1H}"
-                if res is None:
+                st = res["_stop"]
+                tag += "  " + stop_tag(st)
+                n_stop[st["reason"]] = n_stop.get(st["reason"], 0) + 1
+                if "_empty" in res:
                     v2(f"  {tag}  -> moduli vacio")
                     continue
 
@@ -618,7 +647,8 @@ def main():
                                c1_dot_H=c1H, P_t=pt,
                                betti=res.get("_extra_betti"),
                                check1=res.get("check1"), check2=res.get("check2"),
-                               n_fixed=res.get("_n_fixed"), max_delta=args.max_delta)
+                               n_fixed=res.get("_n_fixed"), max_delta=st["max_delta"],
+                               stop=st)
                     nonpal.append(bad)
                     json.dump(nonpal, open(args.out + "_NONPAL.json", "w",
                                            encoding="utf-8"), indent=1)
@@ -626,9 +656,12 @@ def main():
                     print(f"  !!! ALARMA: BETTI NO PALINDROMICO  {tag}", flush=True)
                     print(f"  !!!   P_t = {pt}   ({res.get('_n_fixed')} ptos fijos "
                           f"AISLADOS, check1={res.get('check1')}, "
-                          f"max_delta={args.max_delta})", flush=True)
-                    print(f"  !!!   -> dualidad de Poincare rota: enumeracion "
-                          f"truncada (subi --max-delta) o BUG.  Ver "
+                          f"max_delta={st['max_delta']})", flush=True)
+                    print(f"  !!!   {stop_line(st)}", flush=True)
+                    why = ("la enumeracion esta completa, asi que es un BUG"
+                           if st["proven"] else
+                           "enumeracion truncada (usa --mode bound) o BUG")
+                    print(f"  !!!   -> dualidad de Poincare rota: {why}.  Ver "
                           f"{args.out}_NONPAL.json", flush=True)
                     print("  " + "!" * 66, flush=True)
                     continue
@@ -662,6 +695,8 @@ def main():
                             rank_Pic_b2=res.get("pic_rank"), index_gcd=None,
                             KC_multiset=json.dumps([]),
                             P_t=_pt, n_fixed=res["_n_fixed"], n_curves=0,
+                            search_stop=st["reason"], max_delta=st["max_delta"],
+                            bound=st["bound"],
                         )
                         writer.writerow(row)
                         cf.flush()
@@ -733,6 +768,8 @@ def main():
                     KC_multiset=json.dumps([str(x) for x in kc_ms]),
                     P_t=_poincare_str(res.get("poincare") or {}),
                     n_fixed=res["_n_fixed"], n_curves=len(edges),
+                    search_stop=st["reason"], max_delta=st["max_delta"],
+                    bound=st["bound"],
                 )
                 writer.writerow(row)
                 cf.flush()
@@ -750,6 +787,10 @@ def main():
         print(f"     volumenes: {vols}   ->  {args.out}_volumen.json")
     print(f"runs={n_runs}   dim3 cases={n_dim3}   CLEAN dim3 & -K ample = {len(hits)}   "
           f"({dt:.0f}s)")
+    print(f"búsquedas: {n_stop.get('bound', 0)} completas (demostrado), "
+          f"{n_stop.get('converged', 0)} convergieron sin llegar a la cota, "
+          f"{n_stop.get('not_converged', 0)} NO convergieron, "
+          f"{n_stop.get('fixed', 0)} con max_delta fijo sin comprobar")
     if n_nonpal:
         print("!" * 78)
         print(f"!!!  {n_nonpal} CASO(S) CON BETTI NO PALINDROMICO  -- algo esta MAL, "
