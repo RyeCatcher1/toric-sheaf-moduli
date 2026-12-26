@@ -592,6 +592,8 @@ if __name__ == "__main__":
             _w, ch = exact_chambers(rays, c1, a.c2)
         H = next(h for _s, h in ch if h is not None)
         print(f"(H exacto de la primera camara: {H})")
+    from effective_bound import cli_check
+    cli_check(rays, H, c1)
     mode, md = resolve_mode(a)
     if mode == "fixed":                     # incluye la comprobacion con md + 1
         report(rays, H, c1, a.c2, md)

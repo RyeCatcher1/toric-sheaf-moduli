@@ -369,6 +369,10 @@ class GkmKxGUI:
             res = analyze(fps, xi=p["xi"], log=log, ref_betti=ref_betti)
             if kind == "surface":
                 log("\n" + stop_line(stop, "en"))
+                if not stop["even"]:
+                    from betti_bb import check_line
+                    log(check_line(p["rays"], p["H"], p["c1"], p["c2"],
+                                   ref_betti, "en"))
             self._last_result = res
             self.root.after(0, self._fill_flags_and_table, res)
             self.root.after(0, self.status_var.set, "done")

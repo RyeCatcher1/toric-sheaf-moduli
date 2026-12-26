@@ -68,63 +68,61 @@ def _solve_phase1(A, b):
     if m == 0:
         return []
     n = len(A[0])
-    # columnas: u (n), v (n), s (m), a (m)
+    # columnas: u (n), v (n), s (m), a (m).  El tableau es T / d con T entero:
+    # pivoteo de Edmonds-Bareiss, division exacta.  Mismos pivotes que con
+    # Fraction, unas 15 veces mas rapido.
     ncols = 2 * n + 2 * m
+    d = 1
     T = []
     for i in range(m):
-        row = [Fraction(0)] * (ncols + 1)
-        for j in range(n):
-            row[j] = Fraction(A[i][j])
-            row[n + j] = -Fraction(A[i][j])
-        row[2 * n + i] = Fraction(-1)               # holgura
-        row[2 * n + m + i] = Fraction(1)            # artificial
-        row[-1] = Fraction(b[i])
+        Ai = [Fraction(x) for x in A[i]] + [Fraction(b[i])]
+        den = 1
+        for x in Ai:
+            den = den * x.denominator // gcd(den, x.denominator)
+        Ai = [int(x * den) for x in Ai]             # misma desigualdad
+        row = Ai[:n] + [-x for x in Ai[:n]] + [0] * (2 * m) + [Ai[n]]
+        row[2 * n + i] = -1                         # holgura
         if row[-1] < 0:                             # mantener b >= 0
             row = [-x for x in row]
-            row[2 * n + m + i] = Fraction(1)        # la artificial vuelve a +1
+        row[2 * n + m + i] = 1                      # artificial
         T.append(row)
     basis = [2 * n + m + i for i in range(m)]
     # objetivo: minimizar suma de artificiales
-    cost = [Fraction(0)] * (ncols + 1)
+    cost = [-sum(c) for c in zip(*T)]
     for i in range(m):
-        for j in range(ncols + 1):
-            cost[j] -= T[i][j]
-    for i in range(m):
-        cost[2 * n + m + i] = Fraction(0)
+        cost[2 * n + m + i] = 0
 
     for _ in range(20000):
-        piv = -1
-        for j in range(ncols):                      # regla de Bland
-            if cost[j] < 0:
-                piv = j
-                break
+        piv = next((j for j in range(ncols) if cost[j] < 0), -1)   # Bland
         if piv < 0:
             break
-        best, row = None, -1
+        row = -1
         for i in range(m):
-            if T[i][piv] > 0:
-                r = T[i][-1] / T[i][piv]
-                if best is None or r < best or (r == best and basis[i] < basis[row]):
-                    best, row = r, i
+            t = T[i][piv]
+            if t > 0:
+                if row >= 0:
+                    c = T[i][-1] * T[row][piv] - T[row][-1] * t
+                if row < 0 or c < 0 or (c == 0 and basis[i] < basis[row]):
+                    row = i
         if row < 0:
             return None                             # no acotado (no debería)
-        pv = T[row][piv]
-        T[row] = [x / pv for x in T[row]]
+        R = T[row]
+        P = R[piv]
         for i in range(m):
-            if i != row and T[i][piv] != 0:
+            if i != row:
                 f = T[i][piv]
-                T[i] = [a - f * c for a, c in zip(T[i], T[row])]
-        if cost[piv] != 0:
-            f = cost[piv]
-            cost = [a - f * c for a, c in zip(cost, T[row])]
+                T[i] = ([(x * P - f * y) // d for x, y in zip(T[i], R)] if f
+                        else [x * P // d for x in T[i]])
+        f = cost[piv]
+        cost = [(x * P - f * y) // d for x, y in zip(cost, R)]
+        d = P
         basis[row] = piv
 
-    if -cost[-1] != 0:                              # valor óptimo > 0
+    if cost[-1] != 0:                               # valor óptimo > 0
         return None
     sol = [Fraction(0)] * ncols
     for i, bi in enumerate(basis):
-        if bi < ncols:
-            sol[bi] = T[i][-1]
+        sol[bi] = Fraction(T[i][-1], d)
     return [sol[j] - sol[n + j] for j in range(n)]
 
 
@@ -162,14 +160,18 @@ def exact_chambers(rays, c1, c2, want_odd=True, max_shift=3):
     walls = [list(f) for f in numerical_walls(sd, c1, c2)]
 
     out = []
+    from effective_bound import feasible_point
 
-    def rec(idx, signs):
+    def rec(idx, signs, pt):
+        # pt: punto estrictamente interior del prefijo.  El lado de la pared
+        # siguiente en que esta pt es factible sin resolver nada; el otro se
+        # decide con un simplex entero condensado (feasible_point).
         rows = list(facets) + [[s * x for x in walls[j]]
                                for j, s in enumerate(signs)]
-        x = strictly_feasible(rows)
-        if x is None:
-            return                                   # prefijo infactible: podar
         if idx == len(walls):
+            x = strictly_feasible(rows)
+            if x is None:                            # no puede pasar
+                raise ArithmeticError("los dos simplex discrepan")
             H = _to_integer(x)
             if not all(iv(H, D[i]) > 0 for i in range(e)):
                 return
@@ -183,11 +185,28 @@ def exact_chambers(rays, c1, c2, want_odd=True, max_shift=3):
                     return
             out.append((tuple(signs), H))
             return
+        side = sum(a * b for a, b in zip(walls[idx], pt))
         for s in (1, -1):
-            rec(idx + 1, signs + [s])
+            q = pt if side * s > 0 else feasible_point(
+                rows + [[s * x for x in walls[idx]]])
+            if q is not None:                        # si no, podar
+                rec(idx + 1, signs + [s], q)
 
-    rec(0, [])
+    pt0 = feasible_point(facets)
+    if pt0 is not None:
+        rec(0, [], pt0)
     return walls, out
+
+
+def chambers_by_sign(rays, c1, c2):
+    """(paredes, {vector de signos: H}) de TODAS las camaras, con c1.H impar.
+
+    Mismo formato que chambers_general.sample_chambers (signos de las e
+    facetas y luego de las paredes), sin rejilla: no se pierde ninguna."""
+    walls, ch = exact_chambers(rays, c1, c2)
+    e = len(rays)
+    return ([tuple(w) for w in walls],
+            {(1,) * e + tuple(s): H for s, H in ch if H is not None})
 
 
 def _make_odd(H, rows, iv, c1, D, e, k, max_shift):
@@ -203,7 +222,18 @@ def _make_odd(H, rows, iv, c1, D, e, k, max_shift):
                 continue
             if iv(c1, P) % 2 and inside(P):
                 return _primitive(P) if iv(c1, _primitive(P)) % 2 else P
-    return None
+    # Camara muy fina: H + u/N con c1.u impar y N par grande esta dentro.
+    # Solo falla si c1.u es par para todo u, es decir si c1 esta en 2 Pic(X).
+    u = next(([int(i == j) for i in range(k)] for j in range(k)
+              if iv(c1, [int(i == j) for i in range(k)]) % 2), None)
+    if u is None:
+        return None
+    N = 8
+    while True:
+        P = [N * x + y for x, y in zip(H, u)]
+        if inside(P):
+            return P
+        N *= 2
 
 
 # ------------------------------------------------------------ selftest

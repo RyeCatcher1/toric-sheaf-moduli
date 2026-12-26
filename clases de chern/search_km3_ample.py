@@ -77,7 +77,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
 
 from betti_general import build_fan_from_rays
 from gkm_kx import fixed_points_from_moduli, analyze
-from numerical_walls_v2 import surface_from_QD, chamber_representatives
+from exact_chambers import exact_chambers
+from numerical_walls_v2 import surface_from_QD
 
 
 def _normalize_rays(rays):
@@ -599,7 +600,11 @@ def main():
             # EXHAUSTIVAS, ya movido a  c1 . H  IMPAR  (moduli fino).
             _w0 = time.time()
             try:
-                Hs = chamber_representatives(surf, 2, list(c1), c2, odd=True)
+                # exactas: chamber_representatives muestrea y con rango de
+                # Picard 4 se saltaba camaras (en un caso hallaba 4 de 16)
+                with redirect_stdout(io.StringIO()):
+                    Hs = [h for _s, h in exact_chambers(rays, list(c1), c2)[1]
+                          if h is not None]
             except Exception as ex:
                 print(f"  {nm} c1={list(c1)} c2={c2}: [walls err] {ex}", flush=True)
                 continue

@@ -91,6 +91,101 @@ def test_muchos_rayos_no_cuelga():
     R = V7[0]
     while len(R) <= eb.MAX_RAYS:
         R = R[:1] + [(R[0][0] + R[1][0], R[0][1] + R[1][1])] + R[1:]
-    s = eb.stop_info(R, [1] * (len(R) - 2), [1] * (len(R) - 2), 1, 4)
+    M = eb.intersection_matrix(R)
+    x = eb.feasible_point([row[2:] for row in M])               # H amplio
+    den = 1
+    for v in x:
+        den *= v.denominator
+    s = eb.stop_info(R, [int(v * den) for v in x], [1] * (len(R) - 2), 1, 4)
     assert s["bound"] is None and not s["proven"]
     eb.stop_line(s), eb.stop_line(s, "en"), eb.stop_tag(s)
+
+
+# ------------------------------------------------ busqueda podada y entradas
+def _setup(case):
+    from betti_general import build_fan_from_rays
+    rays, H, c1, c2 = case
+    fan, D, Q = build_fan_from_rays(rays)
+    sq = sum(a * b * Q[i][j] for i, a in enumerate(c1) for j, b in enumerate(c1))
+    return fan, D, Q, set(range(-(-sq // 4), c2 + 1))
+
+
+@pytest.mark.parametrize("md", [2, 4, (3, 5, 2, 4, 3)])
+def test_busqueda_podada_igual_que_la_original(md):
+    """search_stable con c2_keep usa las desigualdades por rayo; debe dar lo
+    mismo, en el mismo orden, que recorrer todos los Delta."""
+    from betti_general import search_stable, search_stable_reference
+    case = ([(1, 0), (0, 1), (-1, 2), (0, -1), (1, -1)], [1, 2, 1], [0, 0, 1], 2)
+    fan, D, Q, keep = _setup(case)
+    top = max(md) if isinstance(md, tuple) else md
+    with contextlib.redirect_stdout(io.StringIO()):
+        new = search_stable(fan, D, Q, case[2], case[1], md, c2_keep=keep)
+        ref = search_stable_reference(fan, D, Q, case[2], case[1], top,
+                                      c2_keep=keep)
+    if isinstance(md, tuple):
+        ref = [v for v in ref if all(x <= y for x, y in zip(v["deltas"], md))]
+    key = lambda v: (v["A"], v["deltas"], v["pattern"], v["c2"])
+    assert new and [key(v) for v in new] == [key(v) for v in ref]
+
+
+def test_entradas_no_validas():
+    R = V7[0]
+    for rays, H, c1, txt in [
+            (R, [1, -3, 1], [1, 1, 0], "amplio"),
+            (R, [1, 3], [1, 1, 0], "coordenadas"),
+            ([(1, 0), (0, 1), (-1, 0)], [1], [1], "liso"),
+            ([(1, 0), (0, 1), (-1, -1)] * 2, [1] * 4, [1] * 4, "repetidos")]:
+        with pytest.raises(eb.InputError, match=txt):
+            eb.check_input(rays, H, c1)
+
+
+def test_c1H_par_avisa_y_no_demuestra_vacio():
+    s = loci((V7[0], [2, 3, 1], V7[2], 2))["stop"]
+    assert s["even"] and "PAR" in eb.stop_line(s)
+    assert "demostrado" not in eb.stop_line(dict(s, empty=True)).split("OJO")[1]
+
+
+def test_contraste_con_cruce_de_paredes():
+    import betti_bb
+    for case in (V7, FALSE_PLATEAU,
+                 ([(1, 0), (0, 1), (-1, 2), (0, -1), (1, -1)], [1, 2, 1],
+                  [1, 0, 1], 2)):
+        W = betti_bb.wallcrossing_betti(*case)
+        if W is not None:
+            assert betti_bb.betti_dict(W) == dict(loci(case)["betti"])
+    assert "OK" in betti_bb.check_line(*V7, loci(V7)["betti"])
+    assert "DISCREPA" in betti_bb.check_line(*V7, {0: 1})
+
+
+def test_cache_vieja_o_danada():
+    d = loci(V7)
+    p = lc.cache_path(V7[0], V7[1], V7[2], V7[3], d["meta"]["max_delta"])
+    import pickle
+    old = pickle.load(open(p, "rb"))
+    del old["betti_version"]
+    old["betti"] = type(old["betti"])({0: 99}, {})
+    pickle.dump(old, open(p, "wb"))
+    assert dict(loci(V7)["betti"]) == dict(d["betti"])
+    open(p, "wb").write(b"basura")
+    assert loci(V7)["total"] == 6
+
+
+def test_gkm_no_aislado_usa_los_betti_correctos():
+    import gkm_kx
+    case = ([(1, 0), (2, 1), (1, 1), (0, 1), (-1, -1), (0, -1)],
+            [1, 3, 2, 1], [1, 0, 0, 0], 1)
+    with contextlib.redirect_stdout(io.StringIO()):
+        fps, ex = gkm_kx.fixed_points_from_moduli(*case, mode="bound")
+        r = gkm_kx.analyze(fps, ref_betti=ex["betti"])
+        r0 = gkm_kx.analyze(fps)
+    assert r["poincare"] == {0: 1, 2: 3, 4: 3, 6: 1} and r["pic_rank"] == 3
+    assert r0["pic_rank"] is None
+
+
+def test_todas_las_camaras():
+    """El muestreo por rejilla hallaba 4 de estas 16 camaras."""
+    from exact_chambers import exact_chambers
+    with contextlib.redirect_stdout(io.StringIO()):
+        _w, ch = exact_chambers([(1, 0), (0, 1), (-1, 3), (-2, 5), (-1, 2),
+                                 (0, -1)], [1, 1, 0, 1], 3)
+    assert len(ch) == 16 and all(H is not None for _s, H in ch)

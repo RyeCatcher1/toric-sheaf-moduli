@@ -206,7 +206,8 @@ class SearchModuliGUI:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'calculo_numeros_de_betti'))
 
-        from toric_cert import surface_data, run_case, prim, sign_vec, find_H_odd
+        from exact_chambers import chambers_by_sign
+        from toric_cert import surface_data, run_case
 
         target_dim = int(self.dim_var.get())
         min_chambers = int(self.min_chambers_var.get())
@@ -241,7 +242,9 @@ class SearchModuliGUI:
             self.root.after(0, lambda s=surf_name: self.status.config(text=f"Buscando en {s}..."))
 
             # Generate c1 values
-            c1_range = range(-3, 4)
+            # M solo depende de c1 modulo 2 Pic(X) (torcer); con rango alto se
+            # usa un representante por clase, si no son 7^k casos.
+            c1_range = range(-3, 4) if k <= 3 else range(0, 2)
             for c1t in iterproduct(c1_range, repeat=k):
                 if not self._running:
                     break
@@ -262,28 +265,15 @@ class SearchModuliGUI:
                 if all(iv(c1, [1 if j == i else 0 for j in range(k)]) % 2 == 0 for i in range(k)):
                     continue
 
-                # Paredes numericas EXHAUSTIVAS (numerical_walls_v2), no el
-                # viejo "donde se desestabiliza un fibrado".
-                from chambers_general import numerical_walls, sample_chambers
-                if k not in (2, 3):
-                    continue
-                if k == 3:
-                    from chambers_general import cone_section_rank3
-                    verts, _, _ = cone_section_rank3(sd)
-                    if not verts:
-                        continue
+                # Paredes numericas exhaustivas y TODAS las camaras, exactas
+                # (exact_chambers): sin rejilla y para cualquier rango.
                 try:
-                    relevant = numerical_walls(sd, c1, c2)
-                except Exception:
+                    relevant, chambers = chambers_by_sign(rays, c1, c2)
+                except Exception as ex:                      # noqa: BLE001
+                    self._append(f"  [error] c₁={c1} c₂={c2}: {ex}")
                     continue
-
-                if len(relevant) < min_chambers - 1:
-                    continue  # can't have enough chambers
-
-                # Sample chambers
-                facets = [tuple(sum(M[j][l]*D[i][l] for l in range(k)) for j in range(k))
-                          for i in range(e)]
-                chambers = sample_chambers(sd, c1, relevant, facets)
+                if len(chambers) < min_chambers:
+                    continue
 
                 # For each chamber, run full computation
                 nonempty, every = [], []

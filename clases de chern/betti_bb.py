@@ -128,6 +128,66 @@ def betti_dict(P):
     return {2 * i: c for i, c in enumerate(P) if c}
 
 
+def wallcrossing_betti(rays, H, c1, c2):
+    """P_t(M) by Ellingsrud-Goettsche wall-crossing from an empty chamber
+    (rigid_walls.poincare_M), as [b0, b2, ...]; None if it does not apply (no
+    ruling with odd c1.F, c1.H even, or numpy missing).
+
+    It uses neither the fixed points nor Ext^1 nor the polygon spaces, so
+    agreement with `assemble` is a real check of the whole pipeline."""
+    from betti_general import normalize_rays
+    from effective_bound import check_input, intersection_matrix
+    if check_input(rays, H, c1) % 2 == 0:
+        return None
+    import numpy as np
+    import rigid_walls as rw
+    M = intersection_matrix(normalize_rays([tuple(r) for r in rays]))
+    n = len(rays)
+    k = n - 2
+    full = [0, 0] + list(c1)
+    disc = 4 * c2 - sum(full[i] * full[j] * M[i][j]
+                        for i in range(n) for j in range(n))
+    if disc < 3:                      # dim M = disc - 3 < 0 y M es liso: vacio
+        return []
+    S = rw.Surface([M[i][i] for i in range(n)])
+    eps = tuple(x % 2 for x in c1)
+    fs = rw.anchors_for(S, eps)
+    if not fs:
+        return None
+    ell = np.array([sum(H[j] * M[i + 2][j + 2] for j in range(k))
+                    for i in range(k)])
+    P, _walls, on_wall = rw.poincare_M(S, ell, eps, disc,
+                                     S.fibrations[fs[0]][1])
+    if on_wall:
+        return None
+    P = [int(x) for x in P]
+    while P and P[-1] == 0:
+        P.pop()
+    return P
+
+
+def check_line(rays, H, c1, c2, betti, lang="es"):
+    """One line comparing `betti` ({2i: b} or [b0, b2, ...]) with the
+    wall-crossing value."""
+    es = lang == "es"
+    try:
+        W = wallcrossing_betti(rays, H, c1, c2)
+    except Exception as exc:                                  # noqa: BLE001
+        return (f"[contraste] no disponible ({type(exc).__name__}: {exc})" if es
+                else f"[check] not available ({type(exc).__name__}: {exc})")
+    if W is None:
+        return ("[contraste] no aplica: no hay reglado con c1.F impar" if es
+                else "[check] not applicable: no ruling with c1.F odd")
+    b = ({2 * i: c for i, c in enumerate(betti) if c}
+         if not isinstance(betti, dict) else {i: c for i, c in betti.items() if c})
+    if b == betti_dict(W):
+        return ("[contraste] OK: coincide con el cruce de paredes, un cálculo "
+                "independiente" if es else
+                "[check] OK: agrees with wall-crossing, an independent method")
+    return ((f"[contraste] *** DISCREPA ***: el cruce de paredes da {_fmt(W)}")
+            if es else f"[check] *** MISMATCH ***: wall-crossing gives {_fmt(W)}")
+
+
 def assemble(rays, H, c1, c2, max_delta=4, verbose=True, mode=None, md_max=14):
     """mode=None: one fixed max_delta.  Otherwise "bound", "converge" or
     "fixed" (see effective_bound.py), and the stop line is printed."""
@@ -154,6 +214,8 @@ def assemble(rays, H, c1, c2, max_delta=4, verbose=True, mode=None, md_max=14):
         if "stop" in d:
             from effective_bound import stop_line
             print("  " + stop_line(d["stop"]))
+            if not d["stop"]["even"]:
+                print("  " + check_line(rays, H, c1, c2, P))
     return P
 
 
@@ -176,6 +238,9 @@ if __name__ == "__main__":
             fx.append(argv[i]); i += 1
     a = ap.parse_args(fx)
     rays = [(int(x), int(y)) for x, y in re.findall(r"\((-?\d+),\s*(-?\d+)\)", a.rays)]
+    from effective_bound import cli_check
+    cli_check(rays, [int(x) for x in a.H.split(",")],
+              [int(x) for x in a.c1.split(",")])
     mode, md = resolve_mode(a)
     assemble(rays, [int(x) for x in a.H.split(",")],
              [int(x) for x in a.c1.split(",")], a.c2, md, mode=mode,

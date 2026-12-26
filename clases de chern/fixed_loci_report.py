@@ -171,5 +171,7 @@ if __name__ == "__main__":
     rays = [(int(x), int(y)) for x, y in re.findall(r"\((-?\d+),\s*(-?\d+)\)", a.rays)]
     H = [int(x) for x in a.H.split(",")]
     c1 = [int(x) for x in a.c1.split(",")]
+    from effective_bound import cli_check
+    cli_check(rays, H, c1)
     mode, md = resolve_mode(a)
     report(rays, H, c1, a.c2, md, mode=mode, md_max=a.md_max, json_path=a.json)

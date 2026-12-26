@@ -524,19 +524,32 @@ def analyze(fps, xi=None, log=print, ref_betti=None):
         # se calcula aunque fallen (1)/(2).  La localizacion de Atiyah-Bott
         # para (-K_M)^dim SI necesita puntos fijos aislados (prod de pesos !=0),
         # asi que esa parte sigue condicionada a (2).
+        # Con locus fijo NO aislado, bb_poincare cuenta cada ESTRATO como si
+        # fuera una componente (P^1)^{n_0}: sobrecuenta (y puede salir
+        # palindromico igual).  Los Betti correctos vienen en ref_betti, del
+        # ensamblaje por componentes conexas (betti_bb).
         poin = bb_poincare(fps, xi)
+        reliable = ok2 or ref_betti is not None
+        if not ok2 and ref_betti is not None:
+            poin = {k: v for k, v in ref_betti.items() if v}
         pal = is_palindromic(poin, dimM)
         b2 = poin.get(2, 0)
         kmt, kmt_all = (km_top_via_localization(fps, dimM, [xi, xi2])
                         if ok2 else (None, None))
-        res.update(poincare=poin, palindromic=pal, pic_rank=b2, km_top=kmt)
+        if not reliable:
+            b2 = pal = None
+        res.update(poincare=poin, palindromic=pal, pic_rank=b2, km_top=kmt,
+                   poincare_reliable=reliable)
 
         log("")
         log("invariantes globales (Bialynicki-Birula):")
-        log(f"  P_t(M)                      = {_poincare_str(poin)}")
+        log(f"  P_t(M)                      = {_poincare_str(poin)}"
+            + ("" if reliable else "   <-- NO FIABLE: suma por estratos, "
+               "sobrecuenta; usa betti_bb.py"))
         chi_top = sum(poin.values())
-        log(f"  Betti palindromico (dualidad de Poincare) : "
-            f"{'YES' if pal else 'NO  <-- ALGO ANDA MAL'}")
+        if reliable:
+            log(f"  Betti palindromico (dualidad de Poincare) : "
+                f"{'YES' if pal else 'NO  <-- ALGO ANDA MAL'}")
         if ok2:
             log(f"  chi_top(M) = sum b_2k       = {chi_top}   "
                 f"(= #puntos fijos? {'OK' if chi_top == len(fps) else 'MISMATCH'})")
@@ -546,9 +559,12 @@ def analyze(fps, xi=None, log=print, ref_betti=None):
                          else f"INCONSISTENT across xi: {kmt_all}")
                 log(f"  (-K_M)^{dimM} (Atiyah-Bott)  = {kmt_s}")
         else:
-            log(f"  (locus fijo NO aislado: rank Pic y (-K_M)^dim via "
-                f"localizacion no aplican)")
-        if ref_betti is not None:
+            if reliable:
+                log("  (locus fijo NO aislado: Betti por componentes conexas, "
+                    "betti_bb)")
+                log(f"  b_2(M)                      = {b2}   =>  rank Pic(M) = {b2}")
+            log("  ((-K_M)^dim con curvas fijas: usa normal_degrees.py)")
+        if ref_betti is not None and ok2:
             ref = {k: v for k, v in ref_betti.items() if v}
             same = ref == poin
             log(f"  cross-check vs Betti dado {ref} : "
@@ -826,6 +842,8 @@ if __name__ == "__main__":
                 for a, b in re.findall(r"\((-?\d+),\s*(-?\d+)\)", args.rays)]
         H = [int(x) for x in args.H.split(",")]
         c1 = [int(x) for x in args.c1.split(",")]
+        from effective_bound import cli_check
+        cli_check(rays, H, c1)
         mode, md = resolve_mode(args)
         fps, extra = fixed_points_from_moduli(rays, H, c1, args.c2, md,
                                               mode=mode, md_max=args.md_max)
@@ -834,5 +852,8 @@ if __name__ == "__main__":
         if fps:
             analyze(fps, ref_betti=extra["betti"])
         print(stop_line(extra["stop"], "en"))
+        if not extra["stop"]["even"]:
+            from betti_bb import check_line
+            print(check_line(rays, H, c1, args.c2, extra["betti"], "en"))
     else:
         _demo_P3()

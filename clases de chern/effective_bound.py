@@ -54,6 +54,49 @@ MODE_HELP = ("bound: llega hasta la cota demostrada N (resultado completo); "
 MAX_RAYS = 9
 
 
+# ------------------------------------------------------- datos de entrada
+class InputError(ValueError):
+    """Datos que no definen un problema de moduli, con un mensaje legible."""
+
+
+def check_input(rays, H, c1):
+    """Lanza InputError si los datos no son validos.  Devuelve c1.H."""
+    rays = [tuple(int(x) for x in r) for r in rays]
+    n = len(rays)
+    if n < 3:
+        raise InputError("hacen falta al menos 3 rayos")
+    dets = [a[0] * b[1] - a[1] * b[0]
+            for a, b in zip(rays, rays[1:] + rays[:1])]
+    for i, d in enumerate(dets):
+        if abs(d) != 1:
+            raise InputError(f"el cono de los rayos {rays[i]} y "
+                             f"{rays[(i + 1) % n]} no es liso (det = {d})")
+    if len(set(dets)) != 1:
+        raise InputError("los rayos no están en orden cíclico")
+    if len(set(rays)) != n:
+        raise InputError("hay rayos repetidos")
+    M = intersection_matrix(rays)
+    # Noether: sum D_i^2 = 12 - 3 n  si el abanico da exactamente una vuelta
+    if sum(M[i][i] for i in range(n)) != 12 - 3 * n:
+        raise InputError("los rayos dan más de una vuelta")
+    for nm, v in (("H", H), ("c1", c1)):
+        if len(v) != n - 2:
+            raise InputError(f"{nm} debe tener {n - 2} coordenadas (base "
+                             f"D3..D{n}), y tiene {len(v)}")
+    h = [sum(H[j] * M[i][j + 2] for j in range(n - 2)) for i in range(n)]
+    if min(h) <= 0:
+        raise InputError(f"H no es amplio: H.D_i = {h}")
+    return sum(c1[j] * h[j + 2] for j in range(n - 2))
+
+
+def cli_check(rays, H, c1):
+    """check_input para la linea de comandos: error de una linea, sin traza."""
+    try:
+        check_input(rays, H, c1)
+    except InputError as exc:
+        sys.exit(f"Datos no válidos: {exc}")
+
+
 # ------------------------------------------------------------- la superficie
 def intersection_matrix(rays):
     """Matriz (D_i . D_j) de una superficie torica lisa y completa."""
@@ -64,7 +107,7 @@ def intersection_matrix(rays):
         s = (a[0] + b[0], a[1] + b[1])
         k = s[0] // v[0] if v[0] else s[1] // v[1]
         if (k * v[0], k * v[1]) != s:
-            raise ValueError("el abanico no es liso, completo y ordenado")
+            raise InputError("el abanico no es liso, completo y ordenado")
         M[i][i] = -k
         M[i][(i + 1) % n] = M[(i + 1) % n][i] = 1
     return M
@@ -79,6 +122,24 @@ def _partitions(S):
         yield [[S[0]]] + p
         for j in range(len(p)):
             yield p[:j] + [[S[0]] + p[j]] + p[j + 1:]
+
+
+def _partitions3(S):
+    """Particiones de S en exactamente tres bloques."""
+    n, out = len(S), [[], [], []]
+
+    def rec(i, nb):
+        if n - i < 3 - nb:
+            return
+        if i == n:
+            yield [list(b) for b in out]
+            return
+        for k in range(min(nb + 1, 3)):
+            out[k].append(S[i])
+            yield from rec(i + 1, max(nb, k + 1))
+            out[k].pop()
+
+    yield from rec(0, 0)
 
 
 def gamma_rows(M, block, n):
@@ -142,6 +203,25 @@ def _optimize(T, d, m, obj, basis, nonb):
         basis[r], nonb[s] = nonb[s], basis[r]
 
 
+def feasible_point(A):
+    """x racional (libre) con A x >= 1, o None.  Exacto.
+
+    x = u - s (1, ..., 1) con u, s >= 0: una sola columna de mas."""
+    m, n = len(A), len(A[0])
+    T = [[-x for x in r] + [sum(r), -1, -1] for r in A] + [[0] * (n + 1) + [1, 0]]
+    basis, nonb = [n + 1 + i for i in range(m)], list(range(n + 1)) + [-1]
+    T, d = _pivot(T, 1, 0, n + 1)
+    basis[0], nonb[n + 1] = nonb[n + 1], basis[0]
+    T, d, _ = _optimize(T, d, m, m, basis, nonb)
+    if T[m][-1] < 0:
+        return None
+    val = [0] * (n + 1)
+    for i, v in enumerate(basis):
+        if 0 <= v <= n:
+            val[v] = T[i][-1]
+    return [Fraction(val[j] - val[n], d) for j in range(n)]
+
+
 def box_maxima(A, b):
     """max x_j para cada j sobre {A x <= b, x >= 0} (datos enteros), exacto.
 
@@ -178,6 +258,101 @@ def box_maxima(A, b):
 
 
 # --------------------------------------------------------------------- cota
+def gap_bounds(M, h, H2, disc, parity=None):
+    """[B_i]: |(Gamma_P Delta)_i| <= B_i para todo fibrado estable con
+    discriminante <= disc.  h = [H.D_i], H2 = H^2."""
+    B = []
+    for i in range(len(h)):
+        q = (Fraction(disc - M[i][i], 2) + Fraction((h[i] - 1) ** 2, 2 * H2))
+        q = q.numerator // q.denominator
+        if parity is not None and (q - parity[i]) % 2:
+            q -= 1
+        B.append(q)
+    return B
+
+
+def stable_data(M, h, B, top, c1D, start_parity, disc_min, disc_max):
+    """Todos los (Delta, etiquetas, q) estables con Delta_i <= top[i] y
+    disc_min <= q <= disc_max, q = 4c_2 - c_1^2.  Etiqueta -1 = rayo inactivo;
+    las demas forman una restricted growth string.
+
+    Recorre los rayos en orden ciclico.  La desigualdad del rayo i solo
+    involucra a i-1, i, i+1, asi que cada Delta_{i+1} sale de un intervalo
+    corto en vez de recorrer [0, top].  `start_parity(d0, d1)` da la paridad
+    obligada de los demas Delta."""
+    n = len(h)
+    d, lab, w = [0] * n, [-1] * n, []
+    out = []
+
+    def coef(i, j):
+        """Coeficiente de Delta_j en la fila del rayo activo i."""
+        return 0 if lab[j] < 0 else (-1 if lab[j] == lab[i] else 1)
+
+    def row(i):
+        l, r = i - 1, (i + 1) % n
+        if lab[i] >= 0:
+            return -M[i][i] * d[i] + coef(i, l) * d[l] + coef(i, r) * d[r]
+        if lab[l] >= 0 and lab[r] >= 0 and lab[l] != lab[r]:
+            return d[l] - d[r]
+        return d[l] + d[r]
+
+    def rec(i, nb, W, q, par):
+        # q: parte ya decidida de 4 * corte - R^2 (aristas entre 0..i-1)
+        if i == n:
+            if nb < 3 or any(2 * x >= W for x in w):
+                return
+            q += (2 if lab[0] != lab[n - 1] else -2) * d[0] * d[n - 1]
+            if (disc_min <= q <= disc_max and abs(row(n - 1)) <= B[n - 1]
+                    and abs(row(0)) <= B[0]):
+                out.append((tuple(d), tuple(lab), q))
+            return
+        p = i - 1
+        for v in range(-1, nb + 1):
+            lab[i] = v
+            if i < 2:
+                lo, hi = (1, top[i]) if v >= 0 else (0, 0)
+            else:                                   # la fila del rayo p
+                d[i] = 0
+                base = row(p)
+                if v < 0:
+                    if abs(base) > B[p]:
+                        continue
+                    lo = hi = 0
+                else:
+                    if lab[p] >= 0:
+                        s = -1 if v == lab[p] else 1
+                    else:
+                        s = -1 if lab[p - 1] >= 0 and lab[p - 1] != v else 1
+                    lo, hi = ((-B[p] - base, B[p] - base) if s > 0 else
+                              (base - B[p], base + B[p]))
+                    lo, hi = max(lo, 1), min(hi, top[i])
+            step = 1
+            if i >= 2:
+                step = 2
+                if (lo - par[i]) % 2:
+                    lo += 1
+            if v == nb and lo <= hi:
+                w.append(0)
+            for x in range(lo, hi + 1, step):
+                d[i] = x
+                dq = -M[i][i] * x * x
+                if i and x:
+                    dq += (2 if lab[p] != v else -2) * x * d[p]
+                if v >= 0:
+                    w[v] += h[i] * x
+                rec(i + 1, max(nb, v + 1), W + h[i] * x, q + dq,
+                    start_parity(d[0], x) if i == 1 else par)
+                if v >= 0:
+                    w[v] -= h[i] * x
+            if v == nb and lo <= hi:
+                w.pop()
+        d[i], lab[i] = 0, -1
+
+    rec(0, 0, 0, 0, None)
+    out.sort(key=lambda t: (t[0], [x for x in t[1] if x >= 0]))
+    return out
+
+
 @lru_cache(maxsize=None)
 def _ray_bounds(rays, H, disc, parity):
     """(N_1, ..., N_e) con Delta_i <= N_i.  H: un coeficiente por rayo."""
@@ -190,22 +365,21 @@ def _ray_bounds(rays, H, disc, parity):
         g = gcd(g, x)
     h = [sum(H[j] // g * M[i][j] for j in range(n)) for i in range(n)]
     if min(h) <= 0:
-        raise ValueError(f"H no es amplio: H.D_i = {h}")
+        raise InputError(f"H no es amplio: H.D_i = {h}")
     H2 = sum(H[i] // g * h[i] for i in range(n))
-    B = []
-    for i in range(n):
-        q = (Fraction(disc - M[i][i], 2) + Fraction((h[i] - 1) ** 2, 2 * H2))
-        q = q.numerator // q.denominator
-        if parity is not None and (q - parity[i]) % 2:
-            q -= 1
-        B.append(q)
+    B = gap_bounds(M, h, H2, disc, parity)
+    # Si c_1.H es impar bastan las particiones en TRES bloques: con b >= 4
+    # bloques, juntar los dos mas ligeros conserva Delta y la estabilidad
+    # (W_h + W_k <= W/2, y la igualdad exige W par), y el discriminante baja
+    # en 4 S_h.S_k >= 0.
+    odd = parity is not None and sum(x * p for x, p in zip(H, parity)) // g % 2
     best = [0] * n
     if min(B) < 0:
         return tuple(best)              # algun salto no puede existir
     for size in range(3, n + 1):
         for S in combinations(range(n), size):
             hS = [h[i] for i in S]
-            for P in _partitions(list(S)):
+            for P in (_partitions3 if odd else _partitions)(list(S)):
                 if len(P) < 3:
                     continue
                 block = {i: k for k, b in enumerate(P) for i in b}
@@ -236,7 +410,7 @@ def ray_bounds(rays, H, c1, c2):
     rays = tuple((int(x), int(y)) for x, y in rays)
     n = len(rays)
     if len(H) != n - 2 or len(c1) != n - 2:
-        raise ValueError(f"H y c1 deben tener {n - 2} coordenadas")
+        raise InputError(f"H y c1 deben tener {n - 2} coordenadas")
     M = intersection_matrix(rays)
     full = [0, 0] + [int(x) for x in c1]
     c1D = [sum(full[j] * M[i][j] for j in range(n)) for i in range(n)]
@@ -262,11 +436,13 @@ def stop_info(rays, H, c1, c2, max_delta, mode="fixed", converged=None,
     """Por que se detuvo la busqueda.  `proven` es True si y solo si
     la caja recorrida contiene a la de la cota, sea cual sea el modo.
     max_delta: un entero, o un tope por rayo (lo que usa el modo bound)."""
+    even = check_input(rays, H, c1) % 2 == 0
     if len(rays) > MAX_RAYS and mode != "bound":        # no colgar la salida
         md = max_delta if isinstance(max_delta, int) else max(max_delta)
         return dict(mode=mode, proven=False, max_delta=md, bound=None,
                     reason="converged" if converged else "not_converged"
-                    if converged is False else "fixed", empty=bool(empty))
+                    if converged is False else "fixed", empty=bool(empty),
+                    even=even)
     Ns = ray_bounds(rays, H, c1, c2)
     N = max(Ns)
     box = ((max_delta,) * len(Ns) if isinstance(max_delta, int)
@@ -279,7 +455,7 @@ def stop_info(rays, H, c1, c2, max_delta, mode="fixed", converged=None,
     reason = ("bound" if proven else "converged" if converged
               else "not_converged" if converged is False else "fixed")
     return dict(mode=mode, reason=reason, proven=proven, max_delta=max_delta,
-                bound=N, empty=bool(empty))
+                bound=N, empty=bool(empty), even=even)
 
 
 _TXT = {
@@ -293,6 +469,8 @@ _TXT = {
         "fixed": "SIN COMPROBAR: max_delta = {md} fijo, sin alcanzar la cota "
                  "teórica {N}",
         "e1": "; M es VACÍO, demostrado", "e0": "; el vacío NO está demostrado",
+        "even": ".  OJO: c1.H es PAR: puede haber semiestables estrictos y el "
+                "moduli de estables no ser compacto; P_t y el vacío no son de fiar",
     },
     "en": {
         "bound": "COMPLETE (proven): max_delta = {md} reaches the theoretical "
@@ -304,6 +482,9 @@ _TXT = {
         "fixed": "NOT CHECKED: fixed max_delta = {md}, short of the "
                  "theoretical bound {N}",
         "e1": "; M is EMPTY, proven", "e0": "; emptiness is NOT proven",
+        "even": ".  WARNING: c1.H is EVEN: strictly semistable sheaves may "
+                "exist and the stable moduli may not be compact; do not trust "
+                "P_t or emptiness",
     },
 }
 
@@ -316,7 +497,9 @@ def stop_line(stop, lang="es"):
          "(not computed: too many rays)")
     s = t[stop["reason"]].format(md=stop["max_delta"], N=N,
                                  md1=stop["max_delta"] + 1)
-    if stop["empty"]:
+    if stop.get("even"):
+        s += t["even"]
+    elif stop["empty"]:
         s += t["e1"] if stop["proven"] else t["e0"]
     return ("[búsqueda] " if lang == "es" else "[search] ") + s
 

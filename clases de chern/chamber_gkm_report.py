@@ -126,7 +126,8 @@ def analyse_chamber(rays, H, c1, c2, d, dim):
                             n_free=(e.get("config") or {}).get("n_free", 0)))
     P, comps, iso, skip = betti_bb.assemble_layers(d["layers"],
                                                    betti_bb.HD_of(rays, H))
-    out = dict(H=H, n_fixed=len(pts), points=pts, P_t=_fmt(P), chi=sum(P),
+    chk = betti_bb.check_line(rays, H, c1, c2, P)
+    out = dict(check=chk, H=H, n_fixed=len(pts), points=pts, P_t=_fmt(P), chi=sum(P),
                palindromic=_pal(P), n_components=len(comps), isolated=iso)
 
     pos = [p for p in pts if p["n_zero"] > 0]
@@ -202,6 +203,7 @@ def text_report(rays, c1, c2, mode, rows, dim, out=sys.stdout):
         w(f"\nCÁMARA {n}   H = {r['H']}\n")
         w("-" * 86 + "\n")
         w(f"  {stop_line(r['stop'])}\n")
+        w(f"  {r['check']}\n")
         w(f"  puntos fijos: {r['n_fixed']}   "
           f"(aislados {r['isolated']}, componentes {r['n_components']})\n")
         w(f"  P_t = {r['P_t']}    chi = {r['chi']}   "

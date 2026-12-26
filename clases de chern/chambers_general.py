@@ -452,8 +452,12 @@ def main():
     print()
 
     # 4. Muestrear cámaras
-    print("3) Muestreando cámaras...")
-    chambers = sample_chambers(sd, c1, relevant, facets_func)
+    print("3) Cámaras...")
+    if args.walls == "v2":                 # exactas: ninguna camara se escapa
+        from exact_chambers import chambers_by_sign
+        relevant, chambers = chambers_by_sign(rays, c1, c2)
+    else:
+        chambers = sample_chambers(sd, c1, relevant, facets_func)
     print(f"   {len(chambers)} cámaras detectadas")
     print()
 

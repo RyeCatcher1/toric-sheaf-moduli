@@ -315,8 +315,9 @@ take minutes.
 - **Classes** ($c_1$, $H$): integer vectors in the Picard basis
   $\lbrace D_3,\dots,D_e\rbrace$, where $e$ is the number of rays. So `1,1,0` means
   $D_3+D_4$. Negative entries are fine, e.g. `--c1 -1,0,1`.
-- **$c_1\cdot H$ must be odd.** The tools check this, and `exact_chambers`
-  only returns such $H$.
+- **$c_1\cdot H$ must be odd.** `exact_chambers` only returns such $H$. If you
+  pass an $H$ with $c_1\cdot H$ even, the status line warns that the result
+  cannot be trusted.
 - $\dim M = 4c_2-c_1^2-3$.
 - **`--mode`** decides how far the search for fixed sheaves goes; see the
   next section. The default is the proven bound.
@@ -339,9 +340,11 @@ Any mode reports `COMPLETE (proven)` if it happens to reach $N$. Passing
 `converge` in `chamber_gkm_report.py` and `chambers_general.py`). The windows
 have the same choice in a drop-down.
 
-The bound and its proof are in `documentos/effective_bound.tex`. It is
+The bound and its proof are in `documentos/effective_bound.tex`. A clean
+asymptotic version, $\Delta_i\le\frac D4\max_j|\det(\rho_i,\rho_j)|+c(X,H)$ with
+$D=4c_2-c_1^2$ and optimal slope, is proved in `documentos/clean_bound.tex`. It is
 computed in exact integer arithmetic, in under a second up to 7 rays; the cost
-grows quickly after that (about 10 s with 9 rays, minutes with 10). With more
+grows quickly after that (5 to 10 s with 9 rays, minutes with 10). With more
 than 9 rays it is computed only if you ask for `--mode bound`.
 
 Convergence can stop too early. Here it settles on $1+t^2+t^4$, while the
@@ -411,7 +414,7 @@ folder are scans, searches and one-off checks built on top of them.
 | `fixed_points_from_Pn(weights)` | `gkm_kx` | Fixed points of a linear torus action on $\mathbb P^n$ |
 | `analyze(fps)` | `gkm_kx` | Pairwise independence, BB Poincaré polynomial, $\rho$, GKM edges (forced or not), $K_M\cdot C$, ample/nef verdict, $(-K_M)^n$ |
 | `assemble(rays, H, c1, c2, max_delta)` | `betti_bb` | Betti numbers summed over **connected components** of $M^T$, not strata (see `documentos/de_estratos_a_componentes.html`) |
-| `polygon_poincare(n, weights)` | `polygon_space` | $P_t$ of the polygon space, the weighted GIT quotient of $(\mathbb P^1)^n$ by $PGL_2$ (exact for $n\le5$, upper bound beyond) |
+| `polygon_poincare(n, weights)` | `polygon_space` | $P_t$ of the polygon space, the weighted GIT quotient of $(\mathbb P^1)^n$ by $PGL_2$ (exact for generic weights) |
 | `report(rays, H, c1, c2)` | `normal_degrees` | Positive-dimensional fixed curves: solves for $\deg c_1(N_\chi)$, gives $\deg(-K_M\vert_F)$ and $(-K_M)^n$ |
 | `compute_betti(rays, H, c1, c2)` | `betti_general` | Older entry point to the enumeration (used by the Betti GUI); now calls `betti_bb` |
 | `is_stable`, `compute_chern_class`, `find_destabilizing_subspace` | `toric_stability` | A single toric bundle from its Klyachko filtrations |
@@ -508,6 +511,11 @@ the tool is **★ principal**, *auxiliar* or a *versión anterior*.
 - `test_effective_bound.py` checks the proven bound against brute-force
   enumeration, and the stopping modes, including a case where convergence
   gives a wrong answer.
+- **Independent check of each result.** When some ruling $F$ has $c_1\cdot F$
+  odd, the Betti tools and the chamber report also compute $P_t(M)$ by
+  Ellingsrud–Göttsche wall-crossing from an empty chamber (`rigid_walls.py`),
+  which uses neither fixed points nor $\mathrm{Ext}^1$, and print
+  `[contraste] OK` / `[check] OK` or the discrepancy.
 - Internal consistency checks are printed by the tools themselves:
   - $P_t$ is palindromic;
   - $\chi_{top}(M)$ equals the number of fixed points;
@@ -578,10 +586,10 @@ The reports and HTML notes are in Spanish.
   later steps (see the next two items). Results in modes `converge` and
   `fixed`, and those of the older exploratory scripts that pass their own
   `max_delta`, are not certified.
-- Polygon spaces with $n\ge6$ blocks: the code returns the
-  Deligne–Mumford value $P_t(\overline M_{0,n})$, an **upper bound** away
-  from that chamber, and says so in its output. Hausmann–Knutson is not
-  implemented.
+- Polygon spaces with $n\ge6$ blocks use Klyachko's formula for the weighted
+  GIT quotient (`polygon_betti_klyachko.py`), checked against two other
+  methods. The value $P_t(\overline M_{0,n})$ is only a fallback for
+  non-generic weights, and the output says so.
 - The BB component rule (which strata are the generic points of fixed
   components) is verified by `verify_bb.py` / `verify_bb_all.py` on the
   cases listed there. Regimes beyond them, such as several free Hecke

@@ -18,6 +18,11 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)),
 
 from loci_compute import precompute_all_loci
 
+# Sube este numero cuando cambie el calculo de los Betti a partir de los loci
+# (betti_bb, polygon_space): las entradas viejas se reensamblan al leerlas.
+# Los loci en si no dependen de ese codigo.
+BETTI_VERSION = 2
+
 CACHE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "_loci_cache")
 
 
@@ -38,6 +43,36 @@ def cache_path(rays, H, c1, c2, max_delta):
     return os.path.join(CACHE_DIR, _key(rays, H, c1, c2, max_delta) + ".pkl")
 
 
+def _load(p, rays, H):
+    """Entrada de la cache, o None si esta danada (se recalcula).  Los Betti
+    guardados por una version anterior del ensamblaje se rehacen."""
+    try:
+        with open(p, "rb") as f:
+            d = pickle.load(f)
+        layers = d["layers"]
+    except Exception as exc:                                  # noqa: BLE001
+        print(f"[loci_cache] {os.path.basename(p)} ilegible "
+              f"({type(exc).__name__}): se recalcula")
+        return None
+    if d.get("betti_version") != BETTI_VERSION:
+        import betti_bb
+        from loci_compute import BettiResult
+        P = betti_bb.assemble_layers(layers, betti_bb.HD_of(rays, H))[0]
+        d["betti"] = BettiResult(betti_bb.betti_dict(P),
+                                 getattr(d["betti"], "raw", {}))
+        d["betti_version"] = BETTI_VERSION
+        _dump(p, d)
+    return d
+
+
+def _dump(p, d):
+    # escritura atomica: dos barridos en paralelo comparten la cache
+    tmp = f"{p}.{os.getpid()}.tmp"
+    with open(tmp, "wb") as f:
+        pickle.dump(d, f)
+    os.replace(tmp, p)
+
+
 def get_loci(rays, H, c1, c2, max_delta, force=False, verbose=True,
              progress_cb=None):
     """Returns dict(layers, betti, exp_dim, total, meta).  Cached on disk.
@@ -46,8 +81,10 @@ def get_loci(rays, H, c1, c2, max_delta, force=False, verbose=True,
     os.makedirs(CACHE_DIR, exist_ok=True)
     p = cache_path(rays, H, c1, c2, max_delta)
     if os.path.exists(p) and not force:
-        with open(p, "rb") as f:
-            d = pickle.load(f)
+        d = _load(p, rays, H)
+    else:
+        d = None
+    if d is not None:
         if verbose:
             print(f"[loci_cache] hit  {os.path.basename(p)}  "
                   f"(c1={list(c1)} c2={c2} md={max_delta}, {d['total']} loci)")
@@ -60,13 +97,10 @@ def get_loci(rays, H, c1, c2, max_delta, force=False, verbose=True,
         list(rays), list(H), list(c1), c2, max_delta=max_delta,
         progress_cb=progress_cb)
     d = dict(layers=layers, betti=betti, exp_dim=exp_dim, total=total,
+             betti_version=BETTI_VERSION,
              meta=dict(rays=[tuple(r) for r in rays], H=list(H), c1=list(c1),
                        c2=c2, max_delta=max_delta, seconds=time.time() - t0))
-    # escritura atomica: dos barridos en paralelo comparten la cache
-    tmp = f"{p}.{os.getpid()}.tmp"
-    with open(tmp, "wb") as f:
-        pickle.dump(d, f)
-    os.replace(tmp, p)
+    _dump(p, d)
     if verbose:
         print(f"[loci_cache] wrote {os.path.basename(p)}  "
               f"({total} loci, {d['meta']['seconds']:.0f}s)")
@@ -176,6 +210,8 @@ if __name__ == "__main__":
     rays = [(int(x), int(y)) for x, y in re.findall(r"\((-?\d+),\s*(-?\d+)\)", a.rays)]
     H = [int(x) for x in a.H.split(",")]
     c1 = [int(x) for x in a.c1.split(",")]
+    from effective_bound import cli_check
+    cli_check(rays, H, c1)
     mode, md = resolve_mode(a)
     d = get_loci_mode(rays, H, c1, a.c2, mode, md, a.md_max, verbose=True,
                       force=a.force)

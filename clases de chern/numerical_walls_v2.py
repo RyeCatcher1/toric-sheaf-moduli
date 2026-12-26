@@ -290,7 +290,7 @@ def nef_extremal_rays(D: list[list[int]], Q: list[list[int]],
 # Poner en False para volver a la enumeracion en Fraction (misma salida,
 # ~100x mas lenta).  La comparacion brute-vs-fast de --method both sigue
 # siendo el control de que las paredes no cambian.
-USE_FAST_SHORT_VECTORS = False
+USE_FAST_SHORT_VECTORS = True
 
 
 def short_vectors_fast(G: list[list[int]], T: int) -> list[tuple[int, ...]]:
@@ -437,14 +437,16 @@ def T_bound(r: int, disc: int) -> int:
 def working_s(xi: list[int], r: int, c1: list[int], disc: int,
               surf: Surface) -> list[int]:
     """The set of s in {1..r-1} for which (W1) and (W2) hold for xi."""
+    # (W1) primero: es lo mas barato y descarta casi todo
+    ok = [s for s in range(1, r)
+          if all((x + s * c) % r == 0 for x, c in zip(xi, c1))]
+    if not ok:
+        return []
     xi2 = surf.sq(xi)
     if xi2 > -1:
         return []
     res = []
-    for s in range(1, r):
-        shifted = [xi[i] + s * c1[i] for i in range(surf.rho)]
-        if any(x % r != 0 for x in shifted):               # (W1)
-            continue
+    for s in ok:
         if -s * (r - s) * disc <= xi2 <= -1:               # (W2)
             res.append(s)
     return res

@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}\geometry{margin=2.5cm}
+\newtheorem{lemma}{Lemma}\newtheorem{theorem}[lemma]{Theorem}\newtheorem{proposition}[lemma]{Proposition}
+\theoremstyle{definition}\newtheorem{remark}[lemma]{Remark}
+\newcommand{\E}{\mathcal E}\newcommand{\Pt}{\mathcal P}\newcommand{\RR}{\mathbb R}\newcommand{\ZZ}{\mathbb Z}\renewcommand{\O}{\mathcal O}
+\begin{document}
+\begin{center}\Large A linear bound for the filtration jumps of stable toric rank $2$ bundles\end{center}
+
+\noindent\textbf{Notation.} $X$ is a smooth projective toric surface with rays $\rho_1,\dots,\rho_e$ (primitive, in cyclic order), $H$ is ample and integral, $h_i=H\cdot D_i$. A toric rank $2$ bundle $\E$ has jumps $\Delta_i\ge0$, active set $S=\{i:\Delta_i>0\}$, and a partition $\Pt$ of $S$ by equality of lines. For $v\in\RR^S_{\ge0}$ put
+\[ S_g=\sum_{i\in g}v_iD_i,\quad R=\sum_{g\in\Pt}S_g,\quad \xi_g=R-2S_g,\quad x_g(v)=H\cdot\xi_g,\quad q(v)=R^2-2\sum_gS_g^2 . \]
+Then $\E$ is $\mu_H$-stable iff $x_g(\Delta)>0$ for all $g$ (the triangle inequalities; they force $|\Pt|\ge3$), and $4c_2(\E)-c_1(\E)^2=q(\Delta)$. Let $B$ be the bilinear form with $B(v,v)=q(v)$. Directly from the definitions,
+\begin{gather}
+B(v,e_i)=\xi_g(v)\cdot D_i\quad(i\in g),\qquad q(v)=\sum_iv_i\,B(v,e_i),\label{a}\\
+q(v)=4\sum_{\{h,h'\}\not\ni g}S_h\cdot S_{h'}-\xi_g^2\qquad\text{for each }g.\label{b}
+\end{gather}
+Different blocks share no component, so $S_h\cdot S_{h'}\ge0$ for $h\ne h'$.
+
+\begin{theorem}\label{main}
+Let $\mu_i=\max_j|\det(\rho_i,\rho_j)|$. There is a constant $c=c(X,H)$ such that every $\mu_H$-stable toric rank $2$ bundle with $4c_2-c_1^2=D$ satisfies
+\[ \Delta_i\ \le\ \frac{\mu_i}{4}\,D+c\qquad\text{for all }i. \]
+The coefficient $\mu_i/4$ is optimal, for every $H$.
+\end{theorem}
+
+Fix $\Pt$ with $|\Pt|\ge3$, and let $C=\{v\in\RR^S_{\ge0}:x_g(v)\ge0\ \forall g\}$. If $C$ has empty interior there is no stable bundle of type $\Pt$, so assume it does not.
+
+\begin{lemma}\label{pos} $q\ge0$ on $C$. \end{lemma}
+\begin{proof}
+An integral vector in the interior of $C$ is the vector $\Delta$ of a stable bundle (take all $A_i=0$), so $q\ge0$ there by Bogomolov. Scale to rational vectors and pass to the closure.
+\end{proof}
+
+\begin{lemma}\label{null}
+Let $0\ne v\in C$ with $q(v)=0$. Then there are two blocks $g,h$ and a ray $\rho_j$ in a third block such that $v$ is a positive multiple of $z_j:=(|\det(\rho_j,\rho_i)|)_i$; the rays with $\det(\rho_j,\cdot)>0$ all lie in $h$, those with $\det(\rho_j,\cdot)<0$ all lie in $g$, and every other block is contained in $\{\rho_j,-\rho_j\}$. Moreover, for $w\in\RR^S$,
+\[ B(z_j,w)=2\sum_{i\notin g\cup h}w_i . \]
+\end{lemma}
+\begin{proof}
+\emph{Case 1: $x_g(v)>0$ for all $g$.} Then $v+\varepsilon e_i\in C$ for small $\varepsilon>0$, so Lemma \ref{pos} and $q(v)=0$ give $B(v,e_i)\ge0$ for all $i\in S$. By \eqref{a}, $\xi_g\cdot D_i=0$ whenever $i\in g$ and $v_i>0$; hence $\xi_g\cdot S_g=0$, that is, $S_g^2=S_g\cdot(R-S_g)\ge0$. By \eqref{b}, $\xi_g^2\ge0$, and $\xi_g\not\equiv0$. The Hodge index theorem makes $S_g$ numerically proportional to $\xi_g$, hence $S_g\equiv\lambda_gR$, with $\sum\lambda_g=1$ and $0\le\lambda_g<\frac12$. So at least three blocks $g,h,k$ have positive $\lambda$. As $\lambda_hS_g-\lambda_gS_h\equiv0$, there is a linear function $m\neq0$ on the fan's plane with $m(\rho_i)=\lambda_hv_i$ on $g$, $-\lambda_gv_i$ on $h$, and $0$ on all other rays. Take $i\in k$ with $v_i>0$. Since $m(\rho_i)=0$, the two neighbours of $\rho_i$ lie on opposite sides of $\ker m$, so one of them is some $a\in g$ with $v_a>0$ and the other lies in $h$. Therefore $\lambda_gR\cdot D_i=S_g\cdot D_i=v_a>0$, and $\xi_k\cdot D_i=(1-2\lambda_k)R\cdot D_i>0$. This contradicts $\xi_k\cdot D_i=0$.
+
+\emph{Case 2: $x_g(v)=0$ for some $g$.} Then $\xi_g^2\le0$ by Hodge, so both terms of \eqref{b} are $\ge0$ and vanish: $\xi_g\equiv0$, and $S_h\cdot S_{h'}=0$ for $h,h'\ne g$. Now $\xi_g\equiv0$ says that there is a linear $m\ne0$ with $m(\rho_i)=-v_i$ on $g$, $v_i$ on the other blocks, and $0$ on inactive rays. The rays with $m>0$ are consecutive in an open half plane. If they met two blocks, two adjacent ones would lie in different blocks $h,h'$ and give $S_h\cdot S_{h'}>0$. So they lie in one block $h$, and those with $m<0$ lie in $g$. All remaining active rays, in particular the third block, lie on $\ker m$. If $\rho_j$ is one of them, $m$ is a multiple of $\det(\rho_j,\cdot)$. A ray of $h$ or $g$ on $\ker m$ is not excluded; it is simply counted in its block.
+
+For the last formula, let $N=S_h(z_j)\equiv S_g(z_j)$, so $R(z_j)\equiv2N$ and
+\[B(z_j,w)=2N\cdot R(w)-2N\cdot(S_g(w)+S_h(w))=2\sum_{i\notin g\cup h}w_i\,N\cdot D_i .\]
+Such $\rho_i$ equals $\pm\rho_j$; exactly one of its neighbours is on the side of $h$, and there $|\det(\rho_j,\cdot)|=1$ because the cone is smooth. As $\rho_i\notin h$, $N\cdot D_i=1$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{main}: upper bound]
+There are finitely many $\Pt$, so fix one, and let $K=\{w\in C:w_i\ge1,\ x_g(w)\ge1\}$. It contains all $\Delta$ of type $\Pt$. We show that $F(w)=w_i-\frac{\mu_i}4q(w)$ is bounded above on $K$. Suppose $F(w_n)\to\infty$. Then $|w_n|\to\infty$ and $q(w_n)\le\frac4{\mu_i}|w_n|$, so a subsequence of $w_n/|w_n|$ converges to some $v\in C$ with $q(v)=0$. By Lemma \ref{null}, $v$ is a multiple of some $z=z_j$. Write $w_n=t_nz+y_n$ with $y_n$ orthogonal to $z$ in $\RR^S$; then $t_n\to\infty$ and $|y_n|=o(t_n)$. Put $\beta(y)=B(z,y)$. As $B(z,z)=0$, Lemma \ref{null} gives $\beta_n:=\beta(y_n)=B(z,w_n)\ge2$.
+
+Let $T$ be the closed polyhedral cone of $y\perp z$ with $z+\varepsilon y\in C$ for small $\varepsilon>0$. It contains the $y_n$. On $T$ we have $\beta\ge0$ by Lemma \ref{pos}. If $y\in T$ and $\beta(y)=0$, then $\varepsilon^2q(y)=q(z+\varepsilon y)\ge0$; equality would put the whole segment $z+\varepsilon y$ in the null set, which is a finite union of rays, so $y=0$. By compactness of the unit sphere of $T$ there are $a,b>0$ with
+\[ q(y)\ \ge\ a|y|^2-b\,\beta(y)\,|y|\qquad(y\in T). \]
+Since $z_i\le\mu_i$ and $q(w_n)=2t_n\beta_n+q(y_n)$,
+\[ F(w_n)\le-\frac{\mu_it_n}2(\beta_n-2)+|y_n|-\frac{\mu_i}4a|y_n|^2+\frac{\mu_i}4b\beta_n|y_n| . \]
+Split $\beta_n=2+(\beta_n-2)$ in the last term. For large $n$, $b|y_n|\le2t_n$, so the part with $\beta_n-2$ is absorbed by the first term, and
+$F(w_n)\le(1+\frac{\mu_i}2b)|y_n|-\frac{\mu_i}4a|y_n|^2$ is bounded. Contradiction.
+\end{proof}
+
+\begin{proposition}[Optimality]\label{opt}
+Fix a ray $\rho_j$ and let $\Pt$ have the three blocks $\{\det(\rho_j,\cdot)>0\}$, $\{\det(\rho_j,\cdot)<0\}$, $\{\rho_j\}$. For $t\gg0$ the vector $\Delta=t\,z_j+e_j$ is that of a $\mu_H$-stable bundle, with
+\[ D=4t-D_j^2,\qquad \Delta_i=|\det(\rho_i,\rho_j)|\,\frac{D+D_j^2}4\quad(i\ne j). \]
+\end{proposition}
+\begin{proof}
+With $N$ as above, $x_g=x_h=h_j>0$ and $x_{\{j\}}=2t\,N\cdot H-h_j>0$ for $t\gg0$. And $q(\Delta)=2tB(z_j,e_j)+q(e_j)=4t-D_j^2$.
+\end{proof}
+
+\begin{remark}[$\mathbb P^2$]
+Here $\mu_i=1$, and the bound is $\Delta_i\le(D+1)/4$, which is sharp. Indeed, put $x_1=\Delta_2+\Delta_3-\Delta_1$, etc. Then $x_i\ge1$ and $D=x_1x_2+x_2x_3+x_3x_1\ge(x_2+x_3-1)+(x_2+x_3)=4\Delta_1-1$.
+\end{remark}
+
+\begin{remark}[What is used]
+Only the triangle inequalities, the value of $D$, Bogomolov's inequality, the Hodge index theorem, and the fan. In particular this reproves that finitely many $\Delta$ occur for given $D$, without the gap inequalities of \texttt{effective\_bound.tex}. The proof does not give the constant $c(X,H)$ explicitly: it comes from a compactness argument. For a certified number for given $(X,H,D)$, use \texttt{effective\_bound.tex}.
+\end{remark}
+\end{document}

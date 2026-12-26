@@ -72,6 +72,7 @@ For $X=\mathbb P^2$ and $H=\O(1)$ the inequalities read $|\Delta_j+\Delta_k-\Del
 
 \begin{remark}
 The code (\texttt{effective\_bound.py}) uses two harmless sharpenings. The gap $a-b$ is an integer and $a+b=c_1\cdot D_i$, so $B_i$ may be replaced by the largest integer $\le B_i$ congruent to $c_1\cdot D_i$ modulo $2$. This is valid for all $\E^{\vee\vee}$ in the corollary, since they have the same $c_1$. Also $H$ is replaced by its primitive multiple, which defines the same stability. The maximum is recorded separately for each ray, and the linear programs are solved in exact integer arithmetic.
+When $c_1\cdot H$ is odd (for the primitive $H$), only partitions with exactly three blocks are needed. If $|\mathcal P|\ge4$, merge the two blocks $g,h$ of smallest $W$: then $W_g+W_h\le W/2$, with equality only if $W$ is even, whereas $W\equiv c_1\cdot H$ is odd. So the merged datum is stable with the same $\Delta$ and $c_1$, and its discriminant drops by $4S_g\cdot S_h\ge0$.
 \end{remark}
 
 \begin{remark}

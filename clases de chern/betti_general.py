@@ -349,6 +349,38 @@ def search_stable(fan,D_in_basis,int_matrix,target_c1,H_basis,max_delta=10,
     cones=[tuple(c) for c in fan.cones]
 
     results=[]; t0=time.time()
+    if c2_keep is not None and c2_keep:
+        # Con el discriminante acotado, cada rayo cumple una desigualdad que
+        # solo involucra a sus dos vecinos (effective_bound.gap_bounds): el
+        # recorrido por rayos evita casi todos los vectores Delta.
+        from effective_bound import gap_bounds, intersection_matrix, stable_data
+        from math import gcd
+        M=intersection_matrix([tuple(r) for r in fan.rays])
+        g=0
+        for x in h_weights: g=gcd(g,x)
+        hw=[x//g for x in h_weights]
+        H2=Fraction(ivec(H_basis,H_basis),g*g)
+        c1D=[ivec(target_c1,D_in_basis[i]) for i in range(e)]
+        c1sq=ivec(target_c1,target_c1)
+        top=(max_delta,)*e if isinstance(max_delta,int) else tuple(max_delta)
+        dmax=4*max(c2_keep)-c1sq
+        B=gap_bounds(M,hw,H2,dmax,c1D)
+        par=lambda d0,d1:[0,0]+[(target_c1[j]+d0*D_in_basis[0][j]+d1*D_in_basis[1][j])%2
+                                for j in range(k)]
+        data=([] if dmax<0 or min(B)<0 else
+              stable_data(M,hw,B,top,c1D,par,max(0,4*min(c2_keep)-c1sq),dmax))
+        for deltas,lab,q in data:
+            c2=(q+c1sq)//4
+            if (q+c1sq)%4 or c2 not in c2_keep:continue
+            A_vals=(0,0)+tuple(-(target_c1[j]+deltas[0]*D_in_basis[0][j]
+                                 +deltas[1]*D_in_basis[1][j]+deltas[j+2])//2 for j in range(k))
+            active=[i for i in range(e) if deltas[i]>0]
+            rg=[lab[i] for i in active]
+            la=[L[x] if x>=0 else None for x in lab]
+            results.append({'A':A_vals,'deltas':deltas,
+                            'pattern':rgs_to_pattern(rg,max(rg)+1,active),'c2':c2,'lines':la})
+        print(f"    Found {len(results)} total ({time.time()-t0:.1f}s)"); sys.stdout.flush()
+        return results
     for deltas in delta_vectors_parity(e,k,max_delta,target_c1,D_in_basis):
         if sum(deltas)==0:continue
         A_vals=[0,0]+[0]*(e-2); valid=True
@@ -573,6 +605,8 @@ def compute_betti(rays,H_basis,target_c1,c2_target,max_delta=10,show_loci=False,
     if stop is not None:
         from effective_bound import stop_line
         print("  "+stop_line(stop,lang))
+        if not stop['even']:
+            print("  "+betti_bb.check_line(rays,H_basis,target_c1,c2_target,betti,lang))
     print(f"{'='*60}"); sys.stdout.flush()
     return betti
 
@@ -597,6 +631,8 @@ if __name__=="__main__":
     rays=[(int(x),int(y)) for x,y in re.findall(r'\((-?\d+),\s*(-?\d+)\)',args.rays)]
     H=[int(x) for x in args.H.split(',')]
     c1=[int(x) for x in args.c1.split(',')]
+    from effective_bound import cli_check
+    cli_check(rays,H,c1)
     mode,md=resolve_mode(args)
     compute_betti(rays,H,c1,args.c2,md,show_loci=args.show_loci,mode=mode,
                   md_max=args.md_max)
