@@ -340,9 +340,8 @@ Any mode reports `COMPLETE (proven)` if it happens to reach $N$. Passing
 `converge` in `chamber_gkm_report.py` and `chambers_general.py`). The windows
 have the same choice in a drop-down.
 
-The bound and its proof are in `documentos/effective_bound.tex`. A clean
-asymptotic version, $\Delta_i\le\frac D4\max_j|\det(\rho_i,\rho_j)|+c(X,H)$ with
-$D=4c_2-c_1^2$ and optimal slope, is proved in `documentos/clean_bound.tex`. It is
+The inequalities behind the bound are stated at the top of `effective_bound.py`;
+the proof will appear in the thesis and is not part of this repository. $N$ is
 computed in exact integer arithmetic, in under a second up to 7 rays; the cost
 grows quickly after that (5 to 10 s with 9 rays, minutes with 10). With more
 than 9 rays it is computed only if you ask for `--mode bound`.

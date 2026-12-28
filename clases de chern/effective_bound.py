@@ -3,7 +3,7 @@ effective_bound.py -- cota DEMOSTRADA para los Delta_i de la enumeracion de
 haces toricos de rango 2 mu_H-estables, y la linea de estado que dice por que
 se detuvo una busqueda.
 
-QUE SE DEMUESTRA (documentos/effective_bound.tex).  Sea E un fibrado torico de
+QUE SE DEMUESTRA (la prueba aparecera en la tesis).  Sea E un fibrado torico de
 rango 2, mu_H-estable, con 4c_2 - c_1^2 <= D, y P la particion de los rayos
 activos (Delta_i > 0) segun su recta.  Entonces el vector Delta cumple
 
